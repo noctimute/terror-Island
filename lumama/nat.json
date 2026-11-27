@@ -5,6 +5,33 @@
  "updated": "2026-10-24",
  "records": [
   {
+   "id": "n-agcc",
+   "title": "神岡酒商涉租中資伺服器算力 登記地址竟是民宅",
+   "date": "2026-11-27",
+   "place": "神岡",
+   "summary": "美國 CBS 調查報導指出，一家登記在神岡、以進口威士忌為主的納斯達克上市酒商，涉嫌與母公司在深圳、高層具解放軍指揮學院學歷的中資企業簽約，租用 300 台搭載輝達 B300 晶片的伺服器，合約金額約 1.2 億美元；記者走訪其神岡、豐原登記地址，都是一般民宅，公司未回應。",
+   "fear": [
+    "N"
+   ],
+   "sources": [
+    {
+     "title": "獨家／爆租共軍算力！台中公司業務竟是「賣酒」",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/582739"
+    },
+    {
+     "title": "台中酒商疑簽49億輝達大單?直擊登記地竟是無人老宅 屋主已輕生年餘",
+     "outlet": "自由時報",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5655320"
+    },
+    {
+     "title": "2 California companies are buying Nvidia's most advanced chips. Those companies are actually Chinese-owned, a CBS News investigation reveals.",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+    }
+   ]
+  },
+  {
    "id": "n-align",
    "title": "國軍無人機涉用中國晶片 遙控直升機大廠創辦人夫妻羈押",
    "date": "2026-10-30",
