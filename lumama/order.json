@@ -5,20 +5,5673 @@
  "updated": "2026-12-02",
  "records": [
   {
-   "id": "g-waipu-bats",
-   "title": "外埔 10 多人持球棒砸車 疑債務糾紛",
+   "id": "z-20261202a",
+   "title": "台中外埔驚傳「球棒隊」出現！　10多人持棒砸車",
    "date": "2026-12-02",
    "place": "外埔",
+   "summary": "外埔區甲后路三段晚間有10多人持球棒聚集，疑因債務糾紛砸毀1輛汽車，網路傳言有人持槍；警方到場時人已離開，未發現傷者，追查中。",
    "fear": [
     "G"
    ],
-   "summary": "外埔區甲后路三段晚間有 10 多人手持球棒聚集砸車，疑似因債務糾紛鬧事；警方接獲報案到場時，這些人已經離開，現場沒有人受傷，車上和地上的紅色液體初步判定是油漆。網路傳出有人持槍，仍待警方查證。警方已調閱監視器鎖定特定對象追緝中。",
    "sources": [
     {
      "title": "台中外埔驚傳「球棒隊」出現！　10多惡煞砸車大衝刺",
      "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20261202/3282473.htm"
+     "url": "https://www.ettoday.net/news/20261203/3282473.htm"
     }
+   ]
+  },
+  {
+   "id": "z-20261126a",
+   "title": "台中夜市爆酒後亂鬥！酒瓶啤酒杯狂砸 4男掛彩2人頭破血流",
+   "date": "2026-11-26",
+   "place": "大里",
+   "summary": "大里區勝利夜市晚間多名酒客因口角互毆，持酒瓶與啤酒杯互砸，4名男子受傷、其中2人頭部掛彩送醫；警方將4人依傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中夜市爆酒後亂鬥！酒瓶啤酒杯狂砸 4男掛彩2人頭破血流",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4056749"
+    },
+    {
+     "title": "台中大里勝利夜市爆全武行！4男酒後互毆 2人受傷送醫全遭法辦",
+     "outlet": "leho.com.tw",
+     "url": "https://leho.com.tw/archives/438533"
+    }
+   ],
+   "injured": 4
+  },
+  {
+   "id": "z-20261124a",
+   "title": "男大生持刀恐嚇教師 中檢聲請預防性羈押獲准",
+   "date": "2026-11-24",
+   "place": "西區",
+   "summary": "台中教育大學1名吳姓大一學生在課堂上持美工刀作勢刺向女老師頸部；台中地檢署拘提後，依強制、恐嚇危害安全罪嫌聲請預防性羈押獲准。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "男大生持刀恐嚇教師 中檢聲請預防性羈押獲准",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20261126-167inv-222123"
+    },
+    {
+     "title": "持刀抵頸揚言滅師！台中教大學生遭預防性羈押",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%8C%81%E5%88%80%E6%8A%B5%E9%A0%B8%E6%8F%9A%E8%A8%80%E6%BB%85%E5%B8%AB-%E5%8F%B0%E4%B8%AD%E6%95%99%E5%A4%A7%E5%AD%B8%E7%94%9F%E9%81%AD%E9%A0%90%E9%98%B2%E6%80%A7%E7%BE%88%E6%8A%BC-054215692.html"
+    },
+    {
+     "title": "中教大男學生持刀嗆「滅了老師」恐遭退學 中檢預防性羈押",
+     "outlet": "中天新聞",
+     "url": "https://ctinews.com/news/items/vNWOGpv7Ww"
+    },
+    {
+     "title": "中檢聲押獲准！中教大男大生持刀嗆師危害校安 下場恐不只退學",
+     "outlet": "鏡報",
+     "url": "https://www.mirrordaily.news/story/100433"
+    },
+    {
+     "title": "亮刀恐嚇女老師 中檢用這招聲押男大生獲准",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20261126-161inv-220226"
+    },
+    {
+     "title": "台中教育大學驚傳老師遭學生持刀抵脖 生揚言：把老師滅了",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9898442"
+    },
+    {
+     "title": "台中教育大學驚悚衝突！男學生持刀抵女師脖子「把她滅了」 不後悔拒道歉",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%B8%E9%A9%9A%E6%82%9A%E8%A1%9D%E7%AA%81-%E7%94%B7%E5%AD%B8%E7%94%9F%E6%8C%81%E5%88%80%E6%8A%B5%E5%A5%B3%E5%B8%AB%E8%84%96%E5%AD%90-%E6%8A%8A%E5%A5%B9%E6%BB%85%E4%BA%86-%E4%B8%8D%E5%BE%8C%E6%82%94%E6%8B%92%E9%81%93%E6%AD%89-023300439.html"
+    },
+    {
+     "title": "持刀抵女師脖子！台中教育大學男學生拒道歉 喊「不後悔」",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261125001072-260402"
+    },
+    {
+     "title": "台中教育大學男學生持刀威脅女師嗆「把老師滅了」 校方發聲",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261124003343-260405"
+    }
+   ]
+  },
+  {
+   "id": "z-20261117a",
+   "title": "債務糾紛凌晨埋伏砍人台中2嫌涉殺人未遂遭羈押",
+   "date": "2026-11-17",
+   "place": "沙鹿",
+   "summary": "沙鹿區凌晨1名男子因債務糾紛遭2名男子埋伏持刀攻擊，腹部重傷送醫救回；警方拘提2人，檢方依殺人未遂罪嫌聲押獲准。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "債務糾紛凌晨埋伏砍人台中2嫌涉殺人未遂遭羈押",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202611180250.aspx"
+    },
+    {
+     "title": "快訊／台中沙鹿2煞「石塊裝塑膠袋」埋伏砍人！被害人臟器外露險喪命",
+     "outlet": "FTNN",
+     "url": "https://www.ftnn.com.tw/news/597012"
+    },
+    {
+     "title": "快訊／2惡徒暗夜持刀、「塑膠袋裝石」突擊 台中男臟器外露險死",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4052565"
+    },
+    {
+     "title": "台中驚傳砍人案！被害男腹部被刺臟器外露 雙煞羈押禁見",
+     "outlet": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/local/20261118/4837B4A0F6E3816B7A266EC4DBA2108D"
+    },
+    {
+     "title": "沙鹿債務糾紛塑膠袋裝石塊及持刀攻擊！ 被害人臟器外露喪命",
+     "outlet": "new-reporter.com",
+     "url": "https://new-reporter.com/news/334045/"
+    },
+    {
+     "title": "台中38歲男遭砍殺肚破臟器外露險喪命　2惡煞討債埋伏行兇收押",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1941439"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20261116a",
+   "title": "台中跳蚤市場20萬買2把槍！男入獄仍藏另一把 出獄持槍恐嚇再判5年4月",
+   "date": "2026-11-16",
+   "place": "東區",
+   "summary": "南投1名黃姓男子多年前在東區東光路一處跳蚤市場以20萬元買下2把改造手槍，其中1把被查獲後入獄，另1把藏在工寮；再被查獲後，法院依非法持有非制式手槍罪判處5年4月。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中跳蚤市場20萬買2把槍！男入獄仍藏另一把 出獄持槍恐嚇再判5年4月",
+     "outlet": "taiwanhot.net",
+     "url": "https://www.taiwanhot.net/news/1154192/%E5%8F%B0%E4%B8%AD%E8%B7%B3%E8%9A%A4%E5%B8%82%E5%A0%B420%E8%90%AC%E8%B2%B72%E6%8A%8A%E6%A7%8D%EF%BC%81%E7%94%B7%E5%85%A5%E7%8D%84%E4%BB%8D%E8%97%8F%E5%8F%A6%E4%B8%80%E6%8A%8A+%E5%87%BA%E7%8D%84%E6%8C%81%E6%A7%8D%E6%81%90%E5%9A%87%E5%86%8D%E5%88%A45%E5%B9%B44%E6%9C%88"
+    }
+   ]
+  },
+  {
+   "id": "z-20261114a",
+   "title": "台中男涉酒後持刀恐嚇　鄰居「擔心家中老人安危」報警",
+   "date": "2026-11-14",
+   "place": "大安",
+   "summary": "大安區1名李姓男子疑長期酗酒，多次持刀在社區巷弄徘徊並揚言殺人，住戶不敢出門；警方通知他到案，將依恐嚇罪及社維法送辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男涉酒後持刀恐嚇　鄰居「擔心家中老人安危」報警",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261115/3272593.htm"
+    },
+    {
+     "title": "影音／台中醉男持刀徘徊社區「揚言殺人」 鄰居嚇壞不敢出門報警求助",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4050830"
+    }
+   ]
+  },
+  {
+   "id": "z-20261110a",
+   "title": "【警察】想讓警察對自己開槍！台中男拿「35公分長刀」衝派出所　下場曝",
+   "date": "2026-11-10",
+   "place": "東勢",
+   "summary": "吳姓男子因對生活不滿，帶著約35公分長的水果刀到東勢派出所對員警揮舞，員警噴辣椒水、擊落刀子將他壓制；檢方依妨害公務罪起訴，台中地院判處6月、緩刑2年，並須接受精神治療。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "【想讓警察對自己開槍！台中男拿「35公分長刀」衝派出所 下場曝】 到底在想什麼 ...  （#豬頭皮）",
+     "outlet": "facebook.com",
+     "url": "https://www.facebook.com/ETtoday/posts/%E6%83%B3%E8%AE%93%E8%AD%A6%E5%AF%9F%E5%B0%8D%E8%87%AA%E5%B7%B1%E9%96%8B%E6%A7%8D%E5%8F%B0%E4%B8%AD%E7%94%B7%E6%8B%BF35%E5%85%AC%E5%88%86%E9%95%B7%E5%88%80%E8%A1%9D%E6%B4%BE%E5%87%BA%E6%89%80-%E4%B8%8B%E5%A0%B4%E6%9B%9D-%E5%88%B0%E5%BA%95%E5%9C%A8%E6%83%B3%E4%BB%80%E9%BA%BC-%E8%B1%AC%E9%A0%AD%E7%9A%AE/1624851976340548/"
+    },
+    {
+     "title": "想讓警察對自己開槍！台中男拿「35公分長刀」衝派出所　下場曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261111/3270263.htm"
+    },
+    {
+     "title": "台中男拿35公分長刀衝派出所 作勢攻擊還揚言：想引警察對他開槍",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9871021"
+    },
+    {
+     "title": "警察難當！台中男持刀闖派出所猛揮 稱想「洗淨世人的罪」求開槍",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261111002877-260402"
+    }
+   ]
+  },
+  {
+   "id": "z-20261109a",
+   "title": "借7000元只拿4200！台中里長家人遭網貸逼債　2個月被榨近200萬、恐嚇騷擾沒完沒了",
+   "date": "2026-11-09",
+   "place": "西屯",
+   "summary": "西屯區1名里長的家人透過網路廣告借款7000元，實拿4200元，之後遭連環催款、恐嚇，2個月內匯出近200萬元；警方成立專案小組追查。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "借7000元只拿4200！台中里長家人遭網貸逼債　2個月被榨近200萬、恐嚇騷擾沒完沒了",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/505927/"
+    }
+   ]
+  },
+  {
+   "id": "z-20261101a",
+   "title": "台中男發酒瘋！拿安全帽亂砸車、狂飆三字經　車主氣炸要告",
+   "date": "2026-11-01",
+   "place": "南屯",
+   "summary": "南屯區1名男子凌晨在KTV喝醉後，走出店外拿安全帽砸路邊轎車車窗並辱罵車內的人；警方掌握身分，依毀損罪嫌送辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男發酒瘋！拿安全帽亂砸車、狂飆三字經　車主氣炸要告",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261101/3264465.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20261102a",
+   "title": "小糾紛引發大場面！台中兩男烤肉喝酒起衝突互毆 警消大陣仗出動",
+   "date": "2026-11-01",
+   "place": "西屯",
+   "summary": "西屯區烈美街晚間2名男子烤肉喝酒時起衝突互毆，警方出動大批警力與救護車到場處理。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "小糾紛引發大場面！台中兩男烤肉喝酒起衝突互毆 警消大陣仗出動",
+     "outlet": "leho.com.tw",
+     "url": "https://leho.com.tw/archives/417544"
+    }
+   ]
+  },
+  {
+   "id": "z-20261101b",
+   "title": "台中大慶夜市大亂鬥！女客拿塑膠椅敲頭不夠 竟抄牛排刀刺人釀多人掛彩",
+   "date": "2026-10-31",
+   "place": "南區",
+   "summary": "南區大慶夜市晚間何姓女子與鄭姓男子因身體碰撞口角，何女與同行林姓男子持塑膠椅砸人，何女再拿牛排刀刺向鄭男，被奪下，多人受傷，勸架的攤商員工也被波及；4人依傷害、恐嚇及毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中大慶夜市大亂鬥！女客拿塑膠椅敲頭不夠 竟抄牛排刀刺人釀多人掛彩",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%A4%A7%E6%85%B6%E5%A4%9C%E5%B8%82%E5%A4%A7%E4%BA%82%E9%AC%A5-%E5%A5%B3%E5%AE%A2%E6%8B%BF%E5%A1%91%E8%86%A0%E6%A4%85%E6%95%B2%E9%A0%AD%E4%B8%8D%E5%A4%A0-%E7%AB%9F%E6%8A%84%E7%89%9B%E6%8E%92%E5%88%80%E5%88%BA%E4%BA%BA%E9%87%80%E5%A4%9A%E4%BA%BA%E6%8E%9B%E5%BD%A9-043600434.html"
+    },
+    {
+     "title": "台中大慶夜市3男2女大亂鬥！吃牛排翻桌抄刀刺人　多人掛彩",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261103/3265199.htm"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20261029a",
+   "title": "光天化日2男持鐵鎚砸店！台中生醫公司疑捲債權糾紛 老闆被嗆「斷一手一腳」",
+   "date": "2026-10-29",
+   "place": "西屯",
+   "summary": "西屯區一家生醫公司白天遭2名男子持鐵鎚砸店，老闆被恐嚇「斷一手一腳」，疑與債權糾紛有關。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "光天化日2煞持鐵鎚砸店！台中生醫公司疑捲債權糾紛 老闆被嗆「斷一手一腳」",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%85%89%E5%A4%A9%E5%8C%96%E6%97%A52%E7%85%9E%E6%8C%81%E9%90%B5%E9%8E%9A%E7%A0%B8%E5%BA%97-%E5%8F%B0%E4%B8%AD%E7%94%9F%E9%86%AB%E5%85%AC%E5%8F%B8%E7%96%91%E6%8D%B2%E5%82%B5%E6%AC%8A%E7%B3%BE%E7%B4%9B-%E8%80%81%E9%97%86%E8%A2%AB%E5%97%86-%E6%96%B7-%E6%89%8B-042700137.html"
+    }
+   ]
+  },
+  {
+   "id": "z-20261026a",
+   "title": "新歡舊愛談判！台中2男街頭揮刀 雙雙濺血送醫",
+   "date": "2026-10-25",
+   "place": "北屯",
+   "summary": "北屯區柳陽東街深夜1名女子的前男友與現任男友談判起爭執，葉姓男子持美工刀攻擊，2人扭打都被割傷送醫；2人依傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "新歡舊愛談判！台中2男街頭揮刀 雙雙濺血慘送醫",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4041290"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20261021a",
+   "title": "台中霧峰男持刀街頭遊蕩嚇壞居民 警強制送醫法辦",
+   "date": "2026-10-21",
+   "place": "霧峰",
+   "summary": "霧峰區中正路巷弄晚間1名疑似精神不穩定的男子持水果刀遊蕩；警方到場時刀已不在手上，會同救護人員將他強制送醫，出院後依社維法處置。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中霧峰男持刀街頭遊蕩嚇壞居民 警強制送醫法辦",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9829713"
+    }
+   ]
+  },
+  {
+   "id": "z-20261019a",
+   "title": "台中遶境驚魂！橘衣男牌樓前「右手持刀左手拿鞘」狂揮繞圈",
+   "date": "2026-10-17",
+   "place": "豐原",
+   "summary": "豐原區鎮天宮晚間遶境時，1名男子在廟前牌樓持長刀揮舞、繞圈咆哮；警方主動立案，鎖定特定團體通知到案。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中遶境驚魂！橘衣男牌樓前「右手持刀左手拿鞘」狂揮繞圈",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1924740"
+    }
+   ]
+  },
+  {
+   "id": "z-20261011a",
+   "title": "台中男子酒後「打死鄰桌客人」被羈押",
+   "date": "2026-10-10",
+   "place": "豐原",
+   "summary": "豐原區一家小吃店潘姓男子與鄰桌客人口角互毆，將對方打倒在地後離開，對方送醫不治；警方逮捕潘男，檢方依傷害致死罪嫌聲請羈押獲准。",
+   "fear": [
+    "G",
+    "D"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中男子酒後「打死鄰桌客人」被羈押",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261011/3252840.htm"
+    },
+    {
+     "title": "快訊／命喪小吃店！台中男酒後遭鄰桌活活打死　兇煞落網遭聲押",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261011/3252805.htm"
+    },
+    {
+     "title": "台中豐原驚傳命案 小吃店酒後口角鬥毆打死人...嫌犯遭聲押",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9807845"
+    },
+    {
+     "title": "台中小吃店爆鬥毆喋血命案 5旬翁活活打死鄰桌酒客",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20261011-171soc-212852"
+    },
+    {
+     "title": "國慶連假爆血案！台中55歲男打死鄰桌酒客遭羈押",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/575241"
+    },
+    {
+     "title": "連假出事！台中豐原小吃店爆鬥毆 64歲男慘遭鄰桌酒客打死",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4034766"
+    }
+   ],
+   "deaths": 1
+  },
+  {
+   "id": "z-20261009a",
+   "title": "台中兩男持球棒亮刀砸車 車行「賠60萬」",
+   "date": "2026-10-08",
+   "place": "西區",
+   "summary": "1名男子與1名少年和網友在網路上口角，相約在西區一家租賃車行前談判，對方沒現身，2人懷疑對方躲在車行內，持球棒、亮刀闖入砸毀2輛車，損失近60萬元；警方查獲2人，依毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "獨家／台中兩男持球棒亮刀砸車 車行「慘賠60萬」",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/574963"
+    }
+   ]
+  },
+  {
+   "id": "z-20261006a",
+   "title": "先前曾多次糾紛…台中回收男亮刀與攤商互毆",
+   "date": "2026-10-05",
+   "place": "豐原",
+   "summary": "豐原區廟東夜市下午1名撿回收的崔姓男子疑多次騷擾攤商，雙方口角後亮刀扭打，2人都受傷；警方以恐嚇、傷害罪嫌將2人逮捕。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "先前曾多次糾紛…台中50歲回收男亮刀與攤商互毆",
+     "outlet": "台視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2026-10-06/2487352.html"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20261003a",
+   "title": "台中綠園道爆衝突！網紅遭毆腦震盪　警方回應",
+   "date": "2026-10-03",
+   "place": "西區",
+   "summary": "西區英才路綠園道下午1名網紅與莊姓男子起衝突，網紅腦震盪，表示將提告傷害；警方將2人帶回民權派出所釐清。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中綠園道爆衝突！網紅「戰鬥茶師」遭毆腦震盪　警方回應",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261003/3248582.htm"
+    },
+    {
+     "title": "館長遊台中開直播引發衝突！ 網紅「茶老闆」控遭疑似館粉毆打",
+     "outlet": "new-reporter.com",
+     "url": "https://new-reporter.com/news/280381/"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260921a",
+   "title": "台中大甲和外埔連續砸車引恐慌 警方查出財務糾紛逮5人",
+   "date": "2026-09-21",
+   "place": "大甲",
+   "summary": "大甲區與外埔區連續發生砸車案，警方查出起因是財務糾紛，逮捕5名嫌犯並查扣木棒，全案移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中大甲和外埔連續砸車引恐慌 警方查出財務糾紛逮5人",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9767250"
+    }
+   ]
+  },
+  {
+   "id": "z-20260914a",
+   "title": "薪資+口角糾紛? 台中工人遭10多人圍毆眼瘀傷",
+   "date": "2026-09-14",
+   "place": "台中",
+   "summary": "1名工人疑因薪資與口角糾紛，遭10多人圍毆，眼部瘀傷。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "薪資+口角糾紛? 台中工人遭10多人圍毆眼瘀傷",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/videos/gJ0QHqTugUY"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260913a",
+   "title": "台中2千元債務糾紛拘禁凌虐男子10小時　主嫌二審維持10年3月",
+   "date": "2026-09-13",
+   "place": "台中",
+   "summary": "劉姓男子介入1筆2千元債務糾紛，找人把1名男子帶到租屋處，多人以球棒、電擊棒輪流毆打，拘禁約10小時，逼他簽下300萬元本票並凌虐、拍攝私密影像；二審駁回上訴，劉男維持10年3月，其餘5人5月至4年6月。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "「肛門插仙女棒」逼吃屎凌虐！台中極惡團拍私密照　最新下場曝光",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260913/3236771.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260913b",
+   "title": "台中街友抓狂攻擊！清潔員四肢擦挫傷、耳朵撕裂傷",
+   "date": "2026-09-13",
+   "place": "南區",
+   "summary": "南區五權南路、忠明南路口一間土地公廟下午1名街友不滿清潔人員清走他的物品，徒手攻擊清潔人員，造成四肢擦挫傷與耳朵撕裂傷；警方將依妨害公務及傷害罪嫌偵辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中街友抓狂攻擊！清潔員四肢擦挫傷、耳朵撕裂傷",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260913/3236700.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260903a",
+   "title": "台中羊乳配送員戰鬥中！遭保全持球棒痛毆「腦震盪」 網友傻眼：蛤？",
+   "date": "2026-09-03",
+   "place": "南屯",
+   "summary": "1名羊乳配送員在南屯區一棟大樓遭保全持球棒打到後腦勺，腦震盪送醫。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中羊乳配送員戰鬥中！遭保全持球棒痛毆「腦震盪」 網友傻眼：蛤？",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%BE%8A%E4%B9%B3%E9%85%8D%E9%80%81%E5%93%A1%E6%88%B0%E9%AC%A5%E4%B8%AD-%E9%81%AD%E4%BF%9D%E5%85%A8%E6%8C%81%E7%90%83%E6%A3%92%E7%97%9B%E6%AF%86-%E8%85%A6%E9%9C%87%E7%9B%AA-%E7%B6%B2%E5%8F%8B%E5%82%BB%E7%9C%BC-%E8%9B%A4-075050044.html"
+    },
+    {
+     "title": "影/台中羊乳外送員與保全爆衝突 遭球棒攻擊腦震盪",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%BD%B1-%E5%8F%B0%E4%B8%AD%E7%BE%8A%E4%B9%B3%E5%A4%96%E9%80%81%E5%93%A1%E8%88%87%E4%BF%9D%E5%85%A8%E7%88%86%E8%A1%9D%E7%AA%81-%E9%81%AD%E7%90%83%E6%A3%92%E6%94%BB%E6%93%8A%E8%85%A6%E9%9C%87%E7%9B%AA-095128327.html"
+    },
+    {
+     "title": "羊乳沒送達… 台中民眾收致歉文曝「配送員遭保全持球棒K」",
+     "outlet": "eracom.com.tw",
+     "url": "https://www.eracom.com.tw/EraNews/Home/Society/2026-09-03/2456533.html"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260904a",
+   "title": "一中商圈車內直播亮槍　台中男嗆「關17年都不怕了」遭火速收押",
+   "date": "2026-09-03",
+   "place": "北區",
+   "summary": "江姓男子凌晨在北區一中商圈車內直播時亮槍並出言恐嚇，警方晚間在北屯區拘捕2人，查扣改造衝鋒槍、手槍各1支；檢方依槍砲、恐嚇公眾罪嫌聲請羈押獲准。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "一中商圈車內直播亮槍　台中男嗆「關17年都不怕了」遭火速收押",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260904/3231849.htm"
+    },
+    {
+     "title": "直播主亮衝鋒槍恐嚇酸民！囂張遊車河逛一中商圈　台中警說話了",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260904/3231417.htm"
+    },
+    {
+     "title": "台中賣佛具男直播亮槍恐嚇遭警送辦扣衝鋒槍收押",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202609040341.aspx"
+    },
+    {
+     "title": "直播主亮友人槍恐嚇公眾 中檢火速聲押獲准",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260904-167inv-000425"
+    },
+    {
+     "title": "影音／賣佛具槓上網友！ 台中男開車直播亮衝鋒槍 嗆聲13hr後落網",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4017777"
+    },
+    {
+     "title": "直播賣佛具竟亮槍恐嚇 台中刑大科技偵查逮獲2嫌",
+     "outlet": "contentplatform.info",
+     "url": "https://www.contentplatform.info/articles/505610/tiktok-live-modified-gun-taichung-police-arrest/"
+    },
+    {
+     "title": "直播嗆帶網友去地府！台中男秀軍火遭押 MP9衝鋒槍、貝瑞塔手槍畫面曝",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E7%9B%B4%E6%92%AD%E5%97%86%E5%B8%B6%E7%B6%B2%E5%8F%8B%E5%8E%BB%E5%9C%B0%E5%BA%9C-%E5%8F%B0%E4%B8%AD%E7%94%B7%E7%A7%80%E8%BB%8D%E7%81%AB%E9%81%AD%E6%8A%BC-mp9%E8%A1%9D%E9%8B%92%E6%A7%8D-%E8%B2%9D%E7%91%9E%E5%A1%94%E6%89%8B%E6%A7%8D%E7%95%AB%E9%9D%A2%E6%9B%9D-010800700.html"
+    },
+    {
+     "title": "台中男直播掏2把真槍囂張慶聲 下場馬上遭逮…檢方聲押獲准",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9735562"
+    },
+    {
+     "title": "台中男直播掏2把槍嗆聲...警追上門抓人 赫見2把都是真槍",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9734834"
+    }
+   ]
+  },
+  {
+   "id": "z-20260907a",
+   "title": "遭七期知名社區保全持棍、掐脖攻擊！女監工秀驗傷單　雙方互告",
+   "date": "2026-09-03",
+   "place": "西屯",
+   "summary": "1名地板工程監工到西屯區七期一處社區施工時，與何姓保全起爭執，被持棍棒攻擊、掐脖，鼻樑與眼窩受傷；雙方互告傷害。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "遭七期知名社區保全持棍、掐脖攻擊！女監工秀驗傷單　雙方互告",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260907/3233041.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260902a",
+   "title": "行人地獄？ 台中行人險遭撞理論 「3男子」當街圍毆路人頭",
+   "date": "2026-09-02",
+   "place": "西屯",
+   "summary": "西屯區凌晨1名男子過馬路時疑因休旅車未禮讓起糾紛，車上3人下車徒手圍毆他，男子頭部紅腫；警方已掌握涉案人身分。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "行人地獄？ 台中行人險遭撞理論 「3惡煞」當街圍毆路人頭",
+     "outlet": "台視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2026-09-02/2455479.html"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260825a",
+   "title": "台中驚傳槍響！警追捕犯人開16槍 男臀部中彈",
+   "date": "2026-08-25",
+   "place": "東區",
+   "summary": "第六分局員警跨區追捕1名開車逃逸的男子，上午在東區開槍制伏，至少開16槍，男子臀部中彈送醫。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中驚傳槍響！警追捕犯人開16槍 40歲男臀部中彈",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4012299"
+    },
+    {
+     "title": "快訊／台中驚傳槍響！警跨區追捕至少開16槍",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/568012"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260813a",
+   "title": "不滿「逆向」火大亮球棒！台中男當街敲擋風玻璃、狂飆髒話 女子嚇爛警方要辦他",
+   "date": "2026-08-13",
+   "place": "北區",
+   "summary": "北區1名林姓男子不滿女駕駛逆向，持球棒敲擊對方擋風玻璃並辱罵；雙方未受傷，女駕駛不提告，警方仍依妨害自由罪嫌函送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "不滿「逆向」火大亮球棒！台中男當街敲擋風玻璃、狂飆髒話 女子嚇爛警方要辦他",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E4%B8%8D%E6%BB%BF-%E9%80%86%E5%90%91-%E7%81%AB%E5%A4%A7%E4%BA%AE%E7%90%83%E6%A3%92-%E5%8F%B0%E4%B8%AD%E7%94%B7%E7%95%B6%E8%A1%97%E6%95%B2%E6%93%8B%E9%A2%A8%E7%8E%BB%E7%92%83-%E7%8B%82%E9%A3%86%E9%AB%92%E8%A9%B1-025400704.html"
+    }
+   ]
+  },
+  {
+   "id": "z-20260812b",
+   "title": "討債？ 鐵捲門才修好又被撞破台中房地產公司二度遭撞- 綜合",
+   "date": "2026-08-11",
+   "place": "北區",
+   "summary": "北區一間房地產公司凌晨鐵捲門遭休旅車連續倒車撞破，距上次被貨車撞破鐵門不到1個月；警方查緝林姓駕駛到案，釐清是否涉及債務糾紛。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "討債？ 鐵捲門才修好又被撞破台中房地產公司二度遭撞- 綜合",
+     "outlet": "華視",
+     "url": "https://news.cts.com.tw/cts/general/202608/202608123066532.html"
+    }
+   ]
+  },
+  {
+   "id": "z-20260806a",
+   "title": "台中行車糾紛 持刀老翁反遭打倒送醫5天不治",
+   "date": "2026-08-06",
+   "place": "北屯",
+   "summary": "北屯區中清路二段、同榮路口上午2名駕駛發生行車糾紛，李姓男子持摺疊刀割傷對方手臂，對方反擊將他打倒，李男送醫5天後不治。",
+   "fear": [
+    "G",
+    "D"
+   ],
+   "sources": [
+    {
+     "title": "台中驚悚行車糾紛！阿北拿刀攻擊遭打趴　耳滲血、眼凸躺地昏迷",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260806/3214448.htm"
+    },
+    {
+     "title": "【台中驚悚行車糾紛！阿北拿刀攻擊遭打趴 耳滲血、眼凸躺地昏迷】 （圖／民眾提供）",
+     "outlet": "facebook.com",
+     "url": "https://www.facebook.com/ETtoday/posts/%E5%8F%B0%E4%B8%AD%E9%A9%9A%E6%82%9A%E8%A1%8C%E8%BB%8A%E7%B3%BE%E7%B4%9B%E9%98%BF%E5%8C%97%E6%8B%BF%E5%88%80%E6%94%BB%E6%93%8A%E9%81%AD%E6%89%93%E8%B6%B4-%E8%80%B3%E6%BB%B2%E8%A1%80%E7%9C%BC%E5%87%B8%E8%BA%BA%E5%9C%B0%E6%98%8F%E8%BF%B7%E5%9C%96%E6%B0%91%E7%9C%BE%E6%8F%90%E4%BE%9B/1516974740461606/"
+    },
+    {
+     "title": "台中行車糾紛！老伯持刀砍人反遭K.O 網：打得太嚴重了",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%A1%8C%E8%BB%8A%E7%B3%BE%E7%B4%9B-%E8%80%81%E4%BC%AF%E6%8C%81%E5%88%80%E7%A0%8D%E4%BA%BA%E5%8F%8D%E9%81%ADk-o-%E7%B6%B2-%E6%89%93%E5%BE%97%E5%A4%AA%E5%9A%B4%E9%87%8D%E4%BA%86-075140561.html"
+    },
+    {
+     "title": "台中爆行車糾紛！老翁持刀挑釁被打趴「口鼻滲血」 身分竟是老闆",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%88%86%E8%A1%8C%E8%BB%8A%E7%B3%BE%E7%B4%9B-%E8%80%81%E7%BF%81%E6%8C%81%E5%88%80%E6%8C%91%E9%87%81%E8%A2%AB%E6%89%93%E8%B6%B4-%E5%8F%A3%E9%BC%BB%E6%BB%B2%E8%A1%80-%E8%BA%AB%E5%88%86%E7%AB%9F%E6%98%AF%E8%80%81%E9%97%86-080500844.html"
+    },
+    {
+     "title": "台中行車糾紛升級！68歲阿伯持刀砍人遭反擊 倒地耳滲血昏迷",
+     "outlet": "中天新聞",
+     "url": "https://ctinews.com/news/items/4bnbjqGenP"
+    },
+    {
+     "title": "台中行車糾紛！68歲阿伯持刀砍人 男反擊狂揍到凸眼滲血",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4003156"
+    },
+    {
+     "title": "持刀砍人遭反擊…送醫5天亡！台中阿北起底「27年前行糾揮鐵鋸」",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260811/3217417.htm"
+    },
+    {
+     "title": "獨／行車糾紛拿刀攻擊反被打趴　台中阿北今晨搶救不治身亡",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260811/3217329.htm"
+    },
+    {
+     "title": "行車糾紛持刀反被打趴 台中老翁搶救5天亡",
+     "outlet": "台視",
+     "url": "https://news.ttv.com.tw/news/11508110027900N"
+    },
+    {
+     "title": "行車糾紛持刀攻擊「反被打趴口吐血沫」 台中老翁搶救5天仍不治身亡",
+     "outlet": "華視",
+     "url": "https://news.cts.com.tw/cts/society/202608/202608113066025.html"
+    },
+    {
+     "title": "台中阿北不治！行車糾紛持刀反遭打倒 Cheap挺黑衣男：被砍不能還手？",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E9%98%BF%E5%8C%97%E4%B8%8D%E6%B2%BB-%E8%A1%8C%E8%BB%8A%E7%B3%BE%E7%B4%9B%E6%8C%81%E5%88%80%E5%8F%8D%E9%81%AD%E7%88%86%E9%A0%AD-cheap%E6%8C%BA%E9%BB%91%E8%A1%A3%E7%94%B7-%E8%A2%AB%E7%A0%8D%E4%B8%8D%E8%83%BD%E9%82%84%E6%89%8B-132348859.html"
+    },
+    {
+     "title": "台中男持刀遭打趴不治！家屬怒提告　網紅挺駕駛：難道被砍還不能還手？",
+     "outlet": "三立新聞網",
+     "url": "https://star.setn.com/news/1887849"
+    },
+    {
+     "title": "台中阿伯持刀傷人被打趴不治！家屬怒提告 網紅：被砍不能還手？",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20260811005039-260405"
+    },
+    {
+     "title": "行車糾紛持刀砍人反遭重拳打倒 台中68歲翁住院5天不治 家屬告殺人",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E8%A1%8C%E8%BB%8A%E7%B3%BE%E7%B4%9B%E6%8C%81%E5%88%80%E7%A0%8D%E4%BA%BA%E5%8F%8D%E9%81%AD%E9%87%8D%E6%8B%B3%E6%89%93%E5%80%92-%E5%8F%B0%E4%B8%AD68%E6%AD%B2%E7%BF%81%E4%BD%8F%E9%99%A25%E5%A4%A9%E4%B8%8D%E6%B2%BB-%E5%AE%B6%E5%B1%AC%E5%91%8A%E6%AE%BA%E4%BA%BA-031236157.html"
+    },
+    {
+     "title": "持刀砍人反遭打趴！台中阿北5天後亡 家屬告殺人罪「還原真相」控：對方先出手",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260812edi001"
+    },
+    {
+     "title": "台中持刀伯劃傷對方手臂遭打趴！搶救5天不治亡 家屬提告：事前遭逼車",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%8C%81%E5%88%80%E4%BC%AF%E5%8A%83%E5%82%B7%E5%B0%8D%E6%96%B9%E6%89%8B%E8%87%82%E9%81%AD%E6%89%93%E8%B6%B4-%E6%90%B6%E6%95%915%E5%A4%A9%E4%B8%8D%E6%B2%BB%E4%BA%A1-%E5%AE%B6%E5%B1%AC%E6%8F%90%E5%91%8A-%E4%BA%8B%E5%89%8D%E9%81%AD%E9%80%BC%E8%BB%8A-012800513.html"
+    },
+    {
+     "title": "持刀砍人反遭打趴！台中阿北5天後亡 起底27年前也曾揮鐵鋸",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%8C%81%E5%88%80%E7%A0%8D%E4%BA%BA%E5%8F%8D%E9%81%AD%E6%89%93%E8%B6%B4-%E5%8F%B0%E4%B8%AD%E9%98%BF%E5%8C%975%E5%A4%A9%E5%BE%8C%E4%BA%A1-%E8%B5%B7%E5%BA%9527%E5%B9%B4%E5%89%8D%E4%B9%9F%E6%9B%BE%E6%8F%AE%E9%90%B5%E9%8B%B8-091035291.html"
+    },
+    {
+     "title": "行車糾紛變丟命慘案！台中阿北拿刀傷人反遭打死　今解剖追死因",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260812/3217725.htm"
+    },
+    {
+     "title": "台中阿北被打死今解剖！仍無法判斷死因　年輕男維持5萬交保",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260812/3217991.htm"
+    },
+    {
+     "title": "痛毆台中持刀路怒翁意外釀命案！壯年男首度發聲了",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E7%97%9B%E6%AF%86%E5%8F%B0%E4%B8%AD%E6%8C%81%E5%88%80%E8%B7%AF%E6%80%92%E7%BF%81%E6%84%8F%E5%A4%96%E9%87%80%E5%91%BD%E6%A1%88-%E5%A3%AF%E5%B9%B4%E7%94%B7%E9%A6%96%E5%BA%A6%E7%99%BC%E8%81%B2%E4%BA%86-233118297.html"
+    }
+   ],
+   "deaths": 1,
+   "injured": 1
+  },
+  {
+   "id": "z-20260806b",
+   "title": "男駕車至議員服務處外揚言開槍台中警逮人法辦",
+   "date": "2026-08-06",
+   "place": "大里",
+   "summary": "1名男子下午開貨車經過大里區一處議員服務處，開窗比出開槍手勢並大喊「要開槍」；服務處報案，警方循監視器追查，將他逮捕法辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "男駕車至議員服務處外揚言開槍台中警逮人法辦",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9675914"
+    },
+    {
+     "title": "快訊／台中市議員服務處遭嗆「要開槍！」 警方追緝1貨車駕駛",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4003302"
+    }
+   ]
+  },
+  {
+   "id": "z-20260807a",
+   "title": "台中女里長拜票被潑糞！全身沾滿穢物...警現行犯逮捕男",
+   "date": "2026-08-06",
+   "place": "霧峰",
+   "summary": "霧峰區1名女里長晚間在街頭拜票時，被1名李姓男子潑糞並叫囂；李男疑因先前請託未成心生不滿，警方以現行犯逮捕，依違反選罷法、妨害名譽等罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中女里長拜票被潑糞！全身沾滿穢物...警現行犯逮捕52歲男",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260807/3215188.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20260805a",
+   "title": "台中40年泡沫紅茶老店淪格鬥場 客人邊吃邊看男子砸車逞凶",
+   "date": "2026-08-05",
+   "place": "北區",
+   "summary": "北區精武路一家泡沫紅茶店深夜兩派人馬為工作債務談判破局，有人持球棒揮打並砸毀1輛轎車，2名男子受傷送醫；警方掌握6人身分追緝中。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中40年泡沫紅茶老店慘淪格鬥場 客人邊吃邊看惡煞砸車逞凶",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD40%E5%B9%B4%E6%B3%A1%E6%B2%AB%E7%B4%85%E8%8C%B6%E8%80%81%E5%BA%97%E6%85%98%E6%B7%AA%E6%A0%BC%E9%AC%A5%E5%A0%B4-%E5%AE%A2%E4%BA%BA%E9%82%8A%E5%90%83%E9%82%8A%E7%9C%8B%E6%83%A1%E7%85%9E%E7%A0%B8%E8%BB%8A%E9%80%9E%E5%87%B6-030000499.html"
+    },
+    {
+     "title": "台中一中街\"紅茶店鬥毆\" 6惡煞持球棒砸車討債│中視新聞 20260806",
+     "outlet": "ctv.com.tw",
+     "url": "https://www.ctv.com.tw/Article/%E5%8F%B0%E4%B8%AD%E4%B8%80%E4%B8%AD%E8%A1%97-%E7%B4%85%E8%8C%B6%E5%BA%97%E9%AC%A5%E6%AF%86-6%E6%83%A1%E7%85%9E%E6%8C%81%E7%90%83%E6%A3%92%E7%A0%B8%E8%BB%8A%E8%A8%8E%E5%82%B5-%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9E-20260806"
+    },
+    {
+     "title": "一中街深夜鬥毆！男遭球棒攻擊 友人助陣「砸毀路邊車」揚長而去",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4002898"
+    },
+    {
+     "title": "疑債務糾紛！一中街知名紅茶店鬥毆 6嫌持球棒砸車",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/564942"
+    },
+    {
+     "title": "台中泡沫紅茶店內狹路相逢！男遭球棒打頭 怒吼：一個都別跑",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4003331"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20260731a",
+   "title": "疑不滿被按喇叭！ 台中騎士停等路邊撿石頭怒砸車",
+   "date": "2026-07-31",
+   "place": "龍井",
+   "summary": "龍井區向上路六段晚間1名機車騎士疑不滿被按喇叭，停在路口等轎車通過後撿石頭砸向車道；警方主動追查。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "疑不滿被按喇叭！ 台中騎士停等路邊撿石頭怒砸車",
+     "outlet": "華視",
+     "url": "https://news.cts.com.tw/cts/society/202608/202608013062387.html"
+    }
+   ]
+  },
+  {
+   "id": "z-20260726a",
+   "title": "「大甲盃格鬥賽」開打！未讓行人當街互毆",
+   "date": "2026-07-26",
+   "place": "大甲",
+   "summary": "大甲區鎮瀾宮前傍晚1輛休旅車右轉時疑未禮讓行人，與1對徒步的夫妻起口角，雙方當街互毆；雙方互告，全案移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "「大甲盃格鬥賽」開打！未讓行人當街互毆",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1879054"
+    },
+    {
+     "title": "大甲鎮瀾宮前民眾鬥毆遭送辦 疑車輛未禮讓行人引發糾紛",
+     "outlet": "公視",
+     "url": "https://news.pts.org.tw/article/819496"
+    }
+   ]
+  },
+  {
+   "id": "z-20260726b",
+   "title": "一中商圈大亂鬥！3男互毆摔進施工區 警前囂張互嗆下場曝",
+   "date": "2026-07-26",
+   "place": "北區",
+   "summary": "北區一中商圈晚間1對雙胞胎兄弟過馬路時與1名呂姓男子碰撞，3人當街互毆；雙方互告，警方以準現行犯逮捕3人，依傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "一中商圈大亂鬥！3男互毆摔進施工區 警前囂張互嗆下場曝",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3268015"
+    }
+   ]
+  },
+  {
+   "id": "z-20260726c",
+   "title": "台中小吃店全武行！老闆酒後「1打4」大亂鬥 2掛彩送醫",
+   "date": "2026-07-25",
+   "place": "中區",
+   "summary": "中區一家小吃店晚間張姓老闆酒後與4名客人爭執互毆，老闆與1名客人頭臉受傷送醫，無大礙；依傷害及聚眾鬥毆罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中小吃店全武行！老闆酒後「1打4」大亂鬥 2掛彩送醫",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3267966"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20260723a",
+   "title": "台中清晨傳槍響！台灣大道商業大樓遭掃射10槍 槍手苗栗投案",
+   "date": "2026-07-24",
+   "place": "西區",
+   "summary": "西區台灣大道二段一棟商辦大樓清晨大門玻璃遭掃射約10槍，槍手約1小時後帶槍到苗栗頭份分局投案，台中警方將他帶回偵訊。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中清晨傳槍響！台灣大道商業大樓遭掃射10槍 槍手苗栗投案",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%B8%85%E6%99%A8%E5%82%B3%E6%A7%8D%E9%9F%BF-%E5%8F%B0%E7%81%A3%E5%A4%A7%E9%81%93%E5%95%86%E6%A5%AD%E5%A4%A7%E6%A8%93%E9%81%AD%E6%8E%83%E5%B0%8410%E6%A7%8D-%E6%A7%8D%E6%89%8B%E8%8B%97%E6%A0%97%E6%8A%95%E6%A1%88-013500955.html"
+    },
+    {
+     "title": "台中槍擊！台灣大道商辦遭「連開10槍」 槍手清晨投案",
+     "outlet": "上報",
+     "url": "https://www.upmedia.mg/tw/focus/society/264448"
+    },
+    {
+     "title": "快訊／開槍掃射台中商辦大樓！ 犯嫌赴苗栗帶槍投案",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3266230"
+    },
+    {
+     "title": "苗栗男朝台中商辦狂掃射13槍 動機只因酒後衝突",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9649193"
+    },
+    {
+     "title": "苗栗男台中商辦狂轟13槍 疑幫派背景曾捲暴力討債逼人上絕路",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9648180"
+    },
+    {
+     "title": "台中市商業大廈發生槍擊案 槍手到苗栗警局投案",
+     "outlet": "news.now.com",
+     "url": "https://news.now.com/home/international/player"
+    },
+    {
+     "title": "台中勤美旁商辦傳槍響！男持MP5衝鋒槍狂轟10多槍",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%8B%A4%E7%BE%8E%E6%97%81%E5%95%86%E8%BE%A6%E5%82%B3%E6%A7%8D%E9%9F%BF-%E7%94%B7%E6%8C%81mp5%E8%A1%9D%E9%8B%92%E6%A7%8D%E7%8B%82%E8%BD%9F10%E5%A4%9A%E6%A7%8D-115415989.html"
+    },
+    {
+     "title": "台中市商辦槍擊案嫌犯北返苗栗投案 原因曝「有信得過的員警」",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9648385"
+    },
+    {
+     "title": "台中治安亮紅燈？西區商辦槍擊案引發民怨，市議員陳俞融籲盧市長正視民生",
+     "outlet": "ccss3172.blogspot.com",
+     "url": "https://ccss3172.blogspot.com/2026/07/blog-post_669.html"
+    },
+    {
+     "title": "台中一早驚傳槍響！市區商辦1樓遭人持槍掃射 現場慘況曝",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9647838"
+    },
+    {
+     "title": "酒後敬酒引口角 37歲男台中開槍洩憤苗栗投案",
+     "outlet": "cnews.com.tw",
+     "url": "https://cnews.com.tw/204260724a03/"
+    },
+    {
+     "title": "持MP5衝鋒槍狂轟台中商辦 苗黑幫男起訴",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1943488"
+    },
+    {
+     "title": "招待所起衝突埋殺機！男持MP5衝鋒槍狂掃台中商辦13槍遭起訴",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4054780"
+    },
+    {
+     "title": "敬酒鬥毆！持MP5衝鋒槍狂轟台中商辦13槍洩憤　苗栗黑幫男依殺人罪起訴",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1943488"
+    }
+   ]
+  },
+  {
+   "id": "z-20260716a",
+   "title": "豐原廟東夜市大亂鬥！攤商發文致歉：昨晚在場客人全退費",
+   "date": "2026-07-15",
+   "place": "豐原",
+   "summary": "豐原區廟東夜市2名攤商因擺攤越界起衝突，翻桌、砸店，用餐民眾驚慌閃避，2人受傷；雙方互告，警方以傷害現行犯逮捕2人移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "豐原廟東夜市大亂鬥！攤商發文致歉：昨晚在場客人全退費",
+     "outlet": "新頭殼",
+     "url": "https://newtalk.tw/news/view/2026-07-16/1047523"
+    },
+    {
+     "title": "豐原廟東夜市大亂鬥！翻桌砸店嚇壞客 店家致歉提退費",
+     "outlet": "中天新聞",
+     "url": "https://ctinews.com/news/items/qXWQmmwjWR"
+    },
+    {
+     "title": "「東山鴨頭 VS. 蒜肉飯」台中廟東夜市爆全武行　2攤商互毆遭送辦",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/489527/"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20260713a",
+   "title": "台中醉男「熱炒店」搜刀恐嚇！遭提告「殺人未遂」",
+   "date": "2026-07-12",
+   "place": "豐原",
+   "summary": "豐原區一家熱炒店晚間吳姓男子在他人上台點歌時推擠叫囂，從店家儲藏室拿出水果刀威嚇，對方慌亂中跌倒、腳部挫傷；吳男依殺人未遂、恐嚇罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中醉男「熱炒店」搜刀恐嚇！遭提告「殺人未遂」",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/561007"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260709a",
+   "title": "台中街頭「狂暴戰士」有原因！男按喇叭遭揍持刀逼近",
+   "date": "2026-07-09",
+   "place": "北區",
+   "summary": "中清路1起變換車道引發的行車糾紛，一方亮出登山小刀，另一方持鐵鎚砸車，雙方都依恐嚇、傷害及毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "獨／台中街頭「狂暴戰士」有原因！男按喇叭遭揍持刀逼近",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3253197"
+    }
+   ]
+  },
+  {
+   "id": "z-20260707a",
+   "title": "影音／台中砸店！通訊行遭同行女連丟三角錐「畫面曝」",
+   "date": "2026-07-05",
+   "place": "豐原",
+   "summary": "豐原區一家通訊行深夜遭1名女子以三角錐砸向鐵門並踢踹，店家指稱對方疑為隔壁同業；女子搭車離開。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "影音／台中砸店！通訊行遭同行女連丟三角錐「畫面曝」",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/life/3250794"
+    }
+   ]
+  },
+  {
+   "id": "z-20260705a",
+   "title": "后里小吃部爆衝突！男遭控持刀嗆聲+欲開車衝撞　警調監視器釐清",
+   "date": "2026-07-02",
+   "place": "后里",
+   "summary": "后里區一家小吃部深夜陳姓男子與有官司糾紛的男子起爭執，被指控持刀恐嚇並試圖開車衝撞；無人受傷，對方提告恐嚇、殺人未遂，警方調閱監視器調查。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "后里小吃部爆衝突！男遭控持刀嗆聲+欲開車衝撞　警調監視器釐清",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260705/3195514.htm"
+    },
+    {
+     "title": "影／后里酒後鬧事持刀恐嚇還開車要衝撞？ 警方受理報案追查",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9607770"
+    }
+   ]
+  },
+  {
+   "id": "z-20260625a",
+   "title": "打球變打架！大雅公園籃球場鬥毆 兩男遭警方移送法辦",
+   "date": "2026-06-24",
+   "place": "大雅",
+   "summary": "大雅區中清路一處公園籃球場晚間1名李姓男子推擠少年，在旁的張姓男子不滿，與他在場外互毆；2人依社維法及傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "打球變打架！大雅公園籃球場鬥毆 兩男遭警方移送法辦",
+     "outlet": "new-reporter.com",
+     "url": "https://new-reporter.com/news/217571/"
+    }
+   ]
+  },
+  {
+   "id": "z-20260620a",
+   "title": "台中廟會全武行！騎士遭轎班圍毆1打6趴地",
+   "date": "2026-06-20",
+   "place": "梧棲",
+   "summary": "梧棲區一間宮廟晚間辦廟會時，1名機車騎士不滿轎班人員擋路起口角，遭6人圍毆、以塑膠椅毆打倒地，送醫無大礙；6人到案，依聚眾鬥毆罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中廟會全武行！騎士遭轎班圍毆1打6趴地",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1859773"
+    },
+    {
+     "title": "台中梧棲廟會活動全武行！男不滿轎班擋路起口角…慘遭圍毆1打6被打趴",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1859773"
+    },
+    {
+     "title": "台中廟會大亂鬥6打1 被打男子拿到安全帽反擊眾人全後退",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9578712"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260616a",
+   "title": "台中隨機攻擊! 男持\"鑰匙\"猛刺雜貨店闆造成面部濺血",
+   "date": "2026-06-16",
+   "place": "中區",
+   "summary": "中區1名黃姓男子持鑰匙刺傷雜貨店老闆的鼻樑，並將他打倒在地，路過民眾上前壓制；黃男被強制送醫，家屬暫未提告，警方依社維法移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中隨機攻擊! 男持\"鑰匙\"猛刺雜貨店闆造成面部濺血",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E9%9A%A8%E6%A9%9F%E6%94%BB%E6%93%8A-%E7%94%B7%E6%8C%81-%E9%91%B0%E5%8C%99-%E7%8C%9B%E5%88%BA%E9%9B%9C%E8%B2%A8%E5%BA%97%E9%97%86%E9%80%A0%E6%88%90%E9%9D%A2%E9%83%A8%E6%BF%BA%E8%A1%80-094003579.html"
+    },
+    {
+     "title": "台中隨機追殺！雜貨店老翁倒垃圾遭「鑰匙狂刺」 一隻眼慘瞎了慘況曝",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/mirrordaily_67387"
+    },
+    {
+     "title": "中市傳恐怖攻擊！ 7旬雜貨店老闆慘遭惡男持鑰匙插鼻、狂打斷肋骨送醫",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3232563"
+    },
+    {
+     "title": "隨機攻擊！台中68歲翁遭暴力男「鑰匙狂刺臉」痛毆　打到肋骨斷1眼失明",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1856565"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260615a",
+   "title": "台中清水「招牌豬腦湯」太夯！台中3醉男太早到吃嘸…爆怒砸店下場曝",
+   "date": "2026-06-15",
+   "place": "清水",
+   "summary": "3名酒醉男子晚間到清水區一家小吃店，因店家尚未開始供餐而暴怒，徒手砸毀店內設備與食材，員警以辣椒水將3人壓制逮捕，依法移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中清水「招牌豬腦湯」太夯！台中3醉男太早到吃嘸…爆怒砸店下場慘了",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1855950"
+    }
+   ]
+  },
+  {
+   "id": "z-20260614a",
+   "title": "10多名印尼移工台中火車站酒後大亂鬥　路過女子驚嚇狂逃",
+   "date": "2026-06-14",
+   "place": "中區",
+   "summary": "10多名印尼籍移工下午在中區台中火車站外喝酒後起衝突、相互追打，警方帶回4人，依聚眾鬥毆罪嫌移送，並擴大追查其他參與者。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "10多名印尼移工台中火車站酒後大亂鬥　路過女子驚嚇狂逃",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260614/3183373.htm"
+    },
+    {
+     "title": "近60名移工台中車站大亂鬥！警逮4嫌擴大追",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E8%BF%9160%E5%90%8D%E7%A7%BB%E5%B7%A5%E5%8F%B0%E4%B8%AD%E8%BB%8A%E7%AB%99%E5%A4%A7%E4%BA%82%E9%AC%A5-%E8%AD%A6%E9%80%AE4%E5%AB%8C%E6%93%B4%E5%A4%A7%E8%BF%BD-015500589.html"
+    },
+    {
+     "title": "影音／台中車站爆發「移工大亂鬥」！ 路人尖叫奔逃",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3230948"
+    },
+    {
+     "title": "台中火車站印尼移工群毆！10多人大亂鬥 女子尖叫逃竄",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%81%AB%E8%BB%8A%E7%AB%99%E5%8D%B0%E5%B0%BC%E7%A7%BB%E5%B7%A5%E7%BE%A4%E6%AF%86-10%E5%A4%9A%E4%BA%BA%E5%A4%A7%E4%BA%82%E9%AC%A5-%E5%A5%B3%E5%AD%90%E5%B0%96%E5%8F%AB%E9%80%83%E7%AB%84-034444513.html"
+    },
+    {
+     "title": "台中車站大亂鬥！11移工「酒後出拳互毆」通通被抓回：竟7人不合法",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1855495"
+    }
+   ]
+  },
+  {
+   "id": "z-20260613b",
+   "title": "「好多鐵鎚」！台中女騎士隨機攻擊 衰男遭猛力敲背…警5小時逮人",
+   "date": "2026-06-13",
+   "place": "大雅",
+   "summary": "大雅區晚間1名男子騎車停等紅燈時，被許姓女子持鐵鎚從背後敲打，許女隨後離開；警方5小時後將她帶回，因她無法說明動機，依傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "「好多鐵鎚」！台中女騎士隨機攻擊 衰男遭猛力敲背…警5小時逮人",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%A5%BD%E5%A4%9A%E9%90%B5%E9%8E%9A-%E5%8F%B0%E4%B8%AD%E5%A5%B3%E9%A8%8E%E5%A3%AB%E9%9A%A8%E6%A9%9F%E6%94%BB%E6%93%8A-%E8%A1%B0%E7%94%B7%E9%81%AD%E7%8C%9B%E5%8A%9B%E6%95%B2%E8%83%8C-%E8%AD%A65%E5%B0%8F%E6%99%82%E9%80%AE%E4%BA%BA-051405998.html"
+    },
+    {
+     "title": "台中女持鐵鎚隨機攻擊！騎士後背遭打忍痛報案　警5小時後逮人",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260614/3183116.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260604a",
+   "title": "台中車站上演格鬥盃！前科男為買菸毆街友 他倒地遭狂踹",
+   "date": "2026-06-04",
+   "place": "中區",
+   "summary": "中區台中車站一帶1名男子為買菸與街友起衝突，將街友打倒在地並踹踢，雙方都受輕傷；2人互告，依傷害罪嫌函送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中車站上演格鬥盃！前科男為買菸毆街友 他倒地遭狂踹",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3221259"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20260602a",
+   "title": "台中隨機砸車！男搬磚石猛K 5車「車窗大破洞」車主傻眼",
+   "date": "2026-06-01",
+   "place": "大甲",
+   "summary": "大甲區大甲郵局旁清晨5輛車的擋風玻璃被1名男子以巨石、磚塊砸碎；警方逮捕白姓男子，依毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中隨機砸車！37歲男搬磚石猛K 5車「車窗大破洞」車主傻眼",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3220113"
+    }
+   ]
+  },
+  {
+   "id": "z-20260529a",
+   "title": "台中國家歌劇院驚傳炸彈恐嚇 歹徒揚言放置10顆爆炸物",
+   "date": "2026-05-29",
+   "place": "西屯",
+   "summary": "台中市1999專線接獲留言，恐嚇要在台中國家歌劇院引爆10顆炸彈；警方查出IP來自境外，用字與過去多次跨海恐嚇的中國籍男子相似，透過跨境管道追查。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中國家歌劇院驚傳炸彈恐嚇 歹徒揚言放置10顆爆炸物",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%9C%8B%E5%AE%B6%E6%AD%8C%E5%8A%87%E9%99%A2%E9%A9%9A%E5%82%B3%E7%82%B8%E5%BD%88%E6%81%90%E5%9A%87-%E6%AD%B9%E5%BE%92%E6%8F%9A%E8%A8%80%E6%94%BE%E7%BD%AE10%E9%A1%86%E7%88%86%E7%82%B8%E7%89%A9-093009785.html"
+    },
+    {
+     "title": "台中連2日爆驚擾事件！歌劇院遭恐嚇放10顆炸彈　警急追境外IP",
+     "outlet": "NOWnews",
+     "url": "https://www.nownews.com/news/6841290"
+    },
+    {
+     "title": "台中歌劇院驚現炸彈恐嚇訊息 境外IP曝光手法疑似「他」再犯案",
+     "outlet": "上報",
+     "url": "https://www.upmedia.mg/tw/focus/society/259982"
+    },
+    {
+     "title": "台中市府遭攻擊、歌劇院被恐嚇引爆10顆炸彈 情緒不穩男送暫行安置",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9534352"
+    },
+    {
+     "title": "快訊／台中國家歌劇院遭「炸彈恐嚇」！留言1999嗆放「10顆塑膠炸彈」 警急清查",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/mirrordaily_63926"
+    }
+   ]
+  },
+  {
+   "id": "z-20260529b",
+   "title": "醫院亮槍、甩尾燒胎還持刀恐嚇 台中賓士男路邊發限動遭潑漆",
+   "date": "2026-05-29",
+   "place": "南屯",
+   "summary": "凌晨1名男子在南屯區忠勇路路邊車內時，賓士車遭騎機車的人潑灑白漆；警方查獲潑漆者，依妨害自由及毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "醫院亮槍、甩尾燒胎還持刀恐嚇 台中賓士男路邊發限動慘遭潑漆",
+     "outlet": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/local/20260529/DCE1FA4A2A08E5D582137C5A82595603"
+    }
+   ]
+  },
+  {
+   "id": "z-20260528a",
+   "title": "男闖中市府「球棒狂砸整排電腦螢幕」！　遭警壓制帶回",
+   "date": "2026-05-28",
+   "place": "西屯",
+   "summary": "1名董姓男子下午持球棒闖入西屯區台中市政府文心樓聯合服務中心，砸毀社會局櫃檯電腦螢幕與壓克力隔板，警方當場壓制逮捕；檢方向法院聲請暫行安置獲准。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／男闖中市府「球棒狂砸整排電腦螢幕」！　遭警壓制帶回",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260528/3173851.htm"
+    },
+    {
+     "title": "男子持球棒闖台中市府聯合服務中心 狂砸櫃檯電腦遭壓制",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E7%94%B7%E5%AD%90%E6%8C%81%E7%90%83%E6%A3%92%E9%97%96%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%BA%9C%E8%81%AF%E5%90%88%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83-%E7%8B%82%E7%A0%B8%E6%AB%83%E6%AA%AF%E9%9B%BB%E8%85%A6%E9%81%AD%E5%A3%93%E5%88%B6-091100308.html"
+    },
+    {
+     "title": "(影)台中市府驚傳暴力攻擊！男子持球棒闖社會局狂砸設備現場民眾嚇壞",
+     "outlet": "新頭殼",
+     "url": "https://newtalk.tw/news/view/2026-05-28/1038007"
+    },
+    {
+     "title": "男子持球棒闖台中市府1樓砸電腦遭警壓制帶回",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202605280289.aspx"
+    },
+    {
+     "title": "壓制畫面曝光！男持球棒闖台中市府逞凶 「面露詭笑」狂砸服務中心櫃檯被捕",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/mirrordaily_63779"
+    },
+    {
+     "title": "快訊／台中市府傳暴力！男持球棒 砸服務中心螢幕",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/553816"
+    },
+    {
+     "title": "台中市政府遭暴力攻擊 失控男持球棒狂砸 眾人四散逃離",
+     "outlet": "hk01.com",
+     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60354572/%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%94%BF%E5%BA%9C%E9%81%AD%E6%9A%B4%E5%8A%9B%E6%94%BB%E6%93%8A-%E5%A4%B1%E6%8E%A7%E7%94%B7%E6%8C%81%E7%90%83%E6%A3%92%E7%8B%82%E7%A0%B8-%E7%9C%BE%E4%BA%BA%E5%9B%9B%E6%95%A3%E9%80%83%E9%9B%A2-%E6%9C%89%E7%89%87"
+    },
+    {
+     "title": "影/台中市府驚傳暴力攻擊！ 失控男持球棒狂砸社會局",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%BA%9C%E9%A9%9A%E5%82%B3%E6%9A%B4%E5%8A%9B%E6%94%BB%E6%93%8A-%E5%A4%B1%E6%8E%A7%E7%94%B7%E6%8C%81%E7%90%83%E6%A3%92%E7%8B%82%E7%A0%B8%E7%A4%BE%E6%9C%83%E5%B1%80-092338344.html"
+    },
+    {
+     "title": "快訊／台中又現球棒隊！男子衝進台中市政府打爆一排電腦",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3215996"
+    },
+    {
+     "title": "球棒男攻擊台中市府動機曝光...見不到市長失控 情緒不穩暫行安置6月",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9774758"
+    }
+   ]
+  },
+  {
+   "id": "z-20260524a",
+   "title": "台中男持空氣槍拍打醫院急診大門！自淋液體...開車落跑遭圍捕",
+   "date": "2026-05-24",
+   "place": "豐原",
+   "summary": "何姓男子下午持玩具槍到豐原醫院急診室外叫囂、拍打大門，並朝自己潑灑液體（後查為水），隨後開車逆向逃逸，在豐原水源路被警方圍捕；無人受傷。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男持空氣槍拍打醫院急診大門！自淋液體...開車落跑遭圍捕",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260524/3171311.htm"
+    },
+    {
+     "title": "男疑持槍闖豐原醫院大鬧 一路逆向逃遭警圍捕",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/553211"
+    }
+   ]
+  },
+  {
+   "id": "z-20260603a",
+   "title": "網紅遭兩人潑漆　驚悚畫面曝光",
+   "date": "2026-05-23",
+   "place": "北屯",
+   "summary": "1名格鬥賽網紅下午在北屯區葳格國際會議中心參加賽事前，遭2名男子潑灑橘色油漆，全身與臉部大面積沾染，送醫治療；主辦單位鎖定2名嫌疑人，警方到場調查。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "獨家／「台灣燒打雞」韓森台中遇襲突遭兩人潑漆　驚悚畫面曝光",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/483641/"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260519a",
+   "title": "金錢豹袁姓創辦人遭控毆打、恐嚇包商 中檢偵辦",
+   "date": "2026-05-19",
+   "place": "台中",
+   "summary": "台中地檢署表示，金錢豹與葳格高中袁姓創辦人等人恐嚇電商部分已偵結起訴；另有包商指控今年初遭恐嚇、傷害，案件仍由轄區警方調查中。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "金錢豹袁昶平如台中土皇帝　他遭毆報警竟接「神祕電話」",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260519/3168143.htm"
+    },
+    {
+     "title": "金錢豹創辦人袁昶平涉掏空葳格校產 又遭控毆打包商 中檢回應了",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20260519002011-260402"
+    },
+    {
+     "title": "金錢豹創辦人袁昶平涉恐嚇電商掏空葳格校產 中檢：已起訴或偵辦中",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9511398"
+    },
+    {
+     "title": "影音／電商控金錢豹創辦人勒索！遭毆逼簽本票 還遭嗆「台中警誰敢辦」",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3210203"
+    },
+    {
+     "title": "金錢豹暴力恐嚇案中檢受理偵辦 廠商：他「養、套、殺」",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260519-167inv-000834"
+    }
+   ]
+  },
+  {
+   "id": "z-20260510a",
+   "title": "酒後吵架又巧遇　4移工台中火車站前廣場鬥毆！1人摔破頭",
+   "date": "2026-05-10",
+   "place": "中區",
+   "summary": "4名移工酒後吵架，凌晨在中區台中火車站前廣場又碰面，再度口角推擠，1人摔傷頭部；警方將4人依傷害、違反社維法罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "酒後吵架又巧遇　4移工台中火車站前廣場鬥毆！1人摔破頭",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260510/3163517.htm"
+    },
+    {
+     "title": "【4移工台中火車站前廣場鬥毆！1人摔破頭】 （圖／截取自社會事新聞影音） 不要再打了，要打去練舞室打。(#起啵)",
+     "outlet": "facebook.com",
+     "url": "https://www.facebook.com/ETtoday/posts/4%E7%A7%BB%E5%B7%A5%E5%8F%B0%E4%B8%AD%E7%81%AB%E8%BB%8A%E7%AB%99%E5%89%8D%E5%BB%A3%E5%A0%B4%E9%AC%A5%E6%AF%861%E4%BA%BA%E6%91%94%E7%A0%B4%E9%A0%AD%E5%9C%96%E6%88%AA%E5%8F%96%E8%87%AA%E7%A4%BE%E6%9C%83%E4%BA%8B%E6%96%B0%E8%81%9E%E5%BD%B1%E9%9F%B3%E4%B8%8D%E8%A6%81%E5%86%8D%E6%89%93%E4%BA%86%E8%A6%81%E6%89%93%E5%8E%BB%E7%B7%B4%E8%88%9E%E5%AE%A4%E6%89%93%E8%B5%B7%E5%95%B5/1429020245923723/"
+    },
+    {
+     "title": "深夜街頭大亂鬥!台中\"東協廣場\" 10多名移工酒後衝突鬧事",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%B7%B1%E5%A4%9C%E8%A1%97%E9%A0%AD%E5%A4%A7%E4%BA%82%E9%AC%A5-%E5%8F%B0%E4%B8%AD-%E6%9D%B1%E5%8D%94%E5%BB%A3%E5%A0%B4-10%E5%A4%9A%E5%90%8D%E7%A7%BB%E5%B7%A5%E9%85%92%E5%BE%8C%E8%A1%9D%E7%AA%81%E9%AC%A7%E4%BA%8B-094902576.html"
+    },
+    {
+     "title": "影／台中東協廣場移工大亂鬥 警：酒後鬧事爆衝發突",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9493516"
+    },
+    {
+     "title": "影音／10多名移工酒後大亂鬥「飛踢踹頭」！台中東協廣場成戰場",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3200500"
+    },
+    {
+     "title": "影／台中車站移工酒後大亂鬥 18名員警趕赴現場逮4人擴大查處送辦",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9565938"
+    },
+    {
+     "title": "台中火車站外籍移工酒後大亂鬥 警到場逮4人送辦",
+     "outlet": "台視",
+     "url": "https://news.ttv.com.tw/news/11506140024800L"
+    },
+    {
+     "title": "台中火車站移工酒後大亂鬥警逮11人送辦",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202606150062.aspx"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260509a",
+   "title": "台中行車糾紛爆發肢體鬥毆 2男分持小刀、榔頭全遭逮",
+   "date": "2026-05-09",
+   "place": "北區",
+   "summary": "北區發生行車糾紛，2名男子分持小刀、榔頭互毆，警方將2人逮捕。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中行車糾紛爆發肢體鬥毆 2男分持小刀、榔頭全遭逮",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%A1%8C%E8%BB%8A%E7%B3%BE%E7%B4%9B%E7%88%86%E7%99%BC%E8%82%A2%E9%AB%94%E9%AC%A5%E6%AF%86-2%E7%94%B7%E5%88%86%E6%8C%81%E5%B0%8F%E5%88%80-%E6%A6%94%E9%A0%AD%E5%85%A8%E9%81%AD%E9%80%AE-071449888.html"
+    }
+   ]
+  },
+  {
+   "id": "z-20260426a",
+   "title": "疑攔車談判破局怒開槍！台中男腹部中彈　槍手住家被逮",
+   "date": "2026-04-26",
+   "place": "西區",
+   "summary": "西區台中地院後方下午發生槍擊，1名男子腹部中彈送醫，張姓男子開槍後逃逸，3小時後在住處被捕；雙方為舊識，檢警暫依殺人未遂罪偵辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／疑攔車談判破局怒開槍！台中男腹部中彈　槍手住家被逮",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260426/3155745.htm"
+    },
+    {
+     "title": "抓到了！台中地院旁槍響一人腹部中彈 涉案槍手住家落網",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9465454"
+    },
+    {
+     "title": "台中法院旁傳槍響！27歲男腹部中彈 犯嫌落網疑為「熟人」",
+     "outlet": "台視",
+     "url": "https://news.ttv.com.tw/news/11504260002600W"
+    },
+    {
+     "title": "台中地院旁槍擊案男子腹部中彈警逮涉案人調查",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202604260162.aspx"
+    },
+    {
+     "title": "台中西區府後街傳槍響...槍手逃逸 一人腹部中彈送醫急救中",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9465332"
+    },
+    {
+     "title": "台中地院後方槍響！兇嫌上車近距離開槍　駕駛腹部中彈下車求救",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260426/3155751.htm"
+    },
+    {
+     "title": "快訊／台中地院後方傳槍響！1男中彈送醫　槍手逃逸中",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260426/3155715.htm"
+    },
+    {
+     "title": "台中法院後方爆槍響！1男中彈倒地 警火速緝凶「1槍手落網」",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260426edi032"
+    },
+    {
+     "title": "台中地院後方驚傳槍擊案！熟人糾紛警鎖定凶嫌追緝中",
+     "outlet": "新頭殼",
+     "url": "https://newtalk.tw/news/view/2026-04-26/1031847"
+    },
+    {
+     "title": "台中地方法院後方驚傳槍響！1男中彈送醫…槍手逃逸中",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E4%B8%AD%E5%9C%B0%E6%96%B9%E6%B3%95%E9%99%A2%E5%BE%8C%E6%96%B9%E9%A9%9A%E5%82%B3%E6%A7%8D%E9%9F%BF-1%E7%94%B7%E4%B8%AD%E5%BD%88%E9%80%81%E9%86%AB-%E6%A7%8D%E6%89%8B%E9%80%83%E9%80%B8%E4%B8%AD-075300029.html"
+    },
+    {
+     "title": "台中休旅車內槍擊1重傷…槍手今移送中檢 預備槍支到場啟人疑竇",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9467333"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260419a",
+   "title": "【警察】台中男闖紅燈遭開單　罵警「去死+五字經」還奪安全帽攻擊",
+   "date": "2026-04-19",
+   "place": "西屯",
+   "summary": "1名林姓男子晚間在西屯區路口徒步闖紅燈，員警上前開單時他拒絕出示證件並辱罵，逮捕過程中搶走員警安全帽攻擊，造成員警頭部受傷；林男依傷害、妨害公務、公然侮辱罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男闖紅燈遭開單　罵警「去死+五字經」還奪安全帽攻擊",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260420/3152174.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260418a",
+   "title": "少年戴「笑臉面具」持刀現蹤台中大里 警民合力壓制：不願張文案悲劇重演",
+   "date": "2026-04-18",
+   "place": "大里",
+   "summary": "大里區東文街晚間1名戴笑臉面具的少年持刀走在路上，民眾與警方合力將他壓制，無人受傷。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "少年戴「笑臉面具」持刀現蹤台中大里 警民合力壓制：不願張文案悲劇重演",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%B0%91%E5%B9%B4%E6%88%B4-%E7%AC%91%E8%87%89%E9%9D%A2%E5%85%B7-%E6%8C%81%E5%88%80%E7%8F%BE%E8%B9%A4%E5%8F%B0%E4%B8%AD%E5%A4%A7%E9%87%8C-%E8%AD%A6%E6%B0%91%E5%90%88%E5%8A%9B%E5%A3%93%E5%88%B6-%E4%B8%8D%E9%A1%98%E5%BC%B5%E6%96%87%E6%A1%88%E6%82%B2%E5%8A%87%E9%87%8D%E6%BC%94-050200874.html"
+    }
+   ]
+  },
+  {
+   "id": "z-20260415a",
+   "title": "台中男社宅多次持刀放火鬼吼　住戶嚇到「連出門倒垃圾都不敢」",
+   "date": "2026-04-15",
+   "place": "東區",
+   "summary": "東區台中公園一期社會住宅晚間1名馬姓男子持刀揮舞、在走廊點火，住戶不敢外出；警消到場將他強制送醫。市府表示他已終止租約仍不搬離，已訴請法院強制遷讓。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男社宅多次持刀放火鬼吼　住戶嚇到「連出門倒垃圾都不敢」",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260415/3149636.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20260413a",
+   "title": "台中好市多驚傳暴力事件！男為追債拎球棒打人警積極追查",
+   "date": "2026-04-12",
+   "place": "北屯",
+   "summary": "北屯區好市多停車場晚間蔡姓男子疑為追債持球棒朝1名男子揮打數下，雙方隨後離開；警方鎖定涉案人，依傷害、毀損罪嫌偵辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中好市多驚傳暴力事件！男為追債拎球棒打人警積極追查",
+     "outlet": "新頭殼",
+     "url": "https://newtalk.tw/news/view/2026-04-13/1029469"
+    },
+    {
+     "title": "煞氣騰騰！台中好市多停車場男拎鋁棒「現場開打」 客全看傻",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3176574"
+    },
+    {
+     "title": "台中美式賣場男持球棒開打 客人全看傻",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/546691"
+    }
+   ]
+  },
+  {
+   "id": "z-20260410a",
+   "title": "台中事務所遭潑漆！嫌犯蒙面「邊灑邊錄影」 業者：沒跟人結仇",
+   "date": "2026-04-10",
+   "place": "西屯",
+   "summary": "西屯區一間建築師事務所遭1名蒙面女子潑灑白色油漆，對方邊潑邊錄影；警方已掌握身分，將依毀損罪函送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中事務所遭潑漆！嫌犯蒙面「邊灑邊錄影」 業者：沒跟人結仇",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3174507"
+    }
+   ]
+  },
+  {
+   "id": "z-20260409a",
+   "title": "談賠償談到翻臉！台中男爆氣跳車 徒手砸破車窗想毆駕駛",
+   "date": "2026-04-09",
+   "place": "西屯",
+   "summary": "西屯區下午1名男子與開車載他的友人為先前車禍賠償談不攏，在車上口角後跳車，徒手打破車窗想毆打對方；雙方都沒有受傷，也未提告。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "談賠償談到翻臉！台中男爆氣跳車 徒手砸破車窗想毆駕駛",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3173948"
+    }
+   ]
+  },
+  {
+   "id": "z-20260407a",
+   "title": "台中3男鬥毆亮刀攻擊　2人負傷到案1在逃",
+   "date": "2026-04-07",
+   "place": "大里",
+   "summary": "大里區金山街凌晨3名男子疑持刀互相攻擊，其中2人輕微刺傷，自行到仁化派出所後送醫；警方將張姓男子依傷害罪嫌移送，並追緝在逃的田姓男子。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中3男鬥毆亮刀攻擊　2人負傷到案1在逃",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260407/3144875.htm"
+    },
+    {
+     "title": "台中大里電子遊藝場鬥毆！2人遭刺傷送醫 警逮凶嫌到案",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20260407003543-260402"
+    },
+    {
+     "title": "台中電玩場凌晨爆衝突！3男持刀互砍濺血",
+     "outlet": "pinview.com.tw",
+     "url": "https://www.pinview.com.tw/News/56851.html"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20260327a",
+   "title": "台中火力發電廠大亂鬥！包商「廠外開戰」瘋狂互毆畫面曝…3人掛彩送醫",
+   "date": "2026-03-27",
+   "place": "龍井",
+   "summary": "龍井區台中電廠兩家分包商的工人疑因作業問題起衝突，收工後在廠區外互毆，3人受傷送醫。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中火力發電廠大亂鬥！包商「廠外開戰」瘋狂互毆畫面曝…3人掛彩送醫",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%81%AB%E5%8A%9B%E7%99%BC%E9%9B%BB%E5%BB%A0%E5%A4%A7%E4%BA%82%E9%AC%A5-%E5%8C%85%E5%95%86-%E5%BB%A0%E5%A4%96%E9%96%8B%E6%88%B0-%E7%98%8B%E7%8B%82%E4%BA%92%E6%AF%86%E7%95%AB%E9%9D%A2%E6%9B%9D-3%E4%BA%BA%E6%8E%9B%E5%BD%A9%E9%80%81%E9%86%AB-101600143.html"
+    }
+   ],
+   "injured": 3
+  },
+  {
+   "id": "z-20260325a",
+   "title": "影音／台中3男深夜街頭互毆！警電擊槍一出秒趴地 導火線只為5千元耳機",
+   "date": "2026-03-25",
+   "place": "霧峰",
+   "summary": "霧峰區深夜3名男子為一副5千元耳機起糾紛在街頭互毆，員警到場亮出電擊槍才將他們壓制；全案依社維法移送裁罰。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "影音／台中3男深夜街頭互毆！警電擊槍一出秒趴地 導火線只為5千元耳機",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3160748"
+    }
+   ]
+  },
+  {
+   "id": "z-20260322a",
+   "title": "影音／逢甲夜市驚傳持刀攻擊！男疑不滿服務態度 口袋藏水果刀報復",
+   "date": "2026-03-22",
+   "place": "西屯",
+   "summary": "黃姓男子疑不滿逢甲夜市一家印度料理餐廳員工的服務態度，下午帶水果刀到店將員工壓制在地，附近居民合力奪刀制伏；黃男依傷害、恐嚇罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "影音／逢甲夜市驚傳持刀攻擊！男疑不滿服務態度 口袋藏水果刀報復",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3158321"
+    },
+    {
+     "title": "逢甲商圈騷動！22歲男巧遇仇家　掏水果刀恐嚇拉扯遭移送",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260323/3136800.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260320a",
+   "title": "台中男大鬧頭牙「持刀攻擊」逃逸！民眾中刀濺血　警追兇中",
+   "date": "2026-03-20",
+   "place": "太平",
+   "summary": "太平區大興二十二街晚間1名賴姓男子酒後闖入廟會頭牙宴席挑釁，被民眾制止後持蝴蝶刀攻擊，3名男子受傷；賴男棄車逃逸，警方已掌握身分追查中。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中男大鬧頭牙「持刀攻擊」逃逸！民眾中刀濺血　警追兇中",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260320/3136002.htm"
+    },
+    {
+     "title": "台中男大鬧頭牙「持刀攻擊」逃逸！民眾中刀濺血　警追兇中 影音來源：Threads／郝衍善@haohan1391、小蝦老師@gary.foodie 授權",
+     "outlet": "facebook.com",
+     "url": "https://www.facebook.com/ETtoday/videos/%E5%8F%B0%E4%B8%AD%E7%94%B7%E5%A4%A7%E9%AC%A7%E9%A0%AD%E7%89%99%E6%8C%81%E5%88%80%E6%94%BB%E6%93%8A%E9%80%83%E9%80%B8%E6%B0%91%E7%9C%BE%E4%B8%AD%E5%88%80%E6%BF%BA%E8%A1%80-%E8%AD%A6%E8%BF%BD%E5%85%87%E4%B8%AD/3680690805407260/"
+    },
+    {
+     "title": "快訊／揚言「要捅10人」！台中男廟會持刀行兇 3人受傷嫌犯在逃",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3157098"
+    },
+    {
+     "title": "影／台中太平醉男亂入「頭牙」持刀砍傷3人棄車逃山區 警漏夜搜捕中",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9393773"
+    },
+    {
+     "title": "台中酒醉男持刀闖廟會刺傷3人！嫌犯棄車逃往山區　警方追緝中",
+     "outlet": "NOWnews",
+     "url": "https://www.nownews.com/news/6798331"
+    },
+    {
+     "title": "土地公生日濺血！男持刀砍3人烙跑 台中百警徹夜搜山13hrs",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3157292"
+    },
+    {
+     "title": "台中廟會砍人案告破！54歲男重傷躲深山3天 痛到受不了現身",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3159038"
+    }
+   ],
+   "injured": 3
+  },
+  {
+   "id": "z-20260320b",
+   "title": "台中半夜棍棒塑膠椅大亂鬥！8男全被壓制　饕客淡定吃雞肉飯",
+   "date": "2026-03-20",
+   "place": "西屯",
+   "summary": "西屯區凌晨兩群互不相識的男子先在夜店門口酒後互看不順眼，到附近火雞肉飯店又遇上，持棍棒、塑膠椅互毆，1人頭臉擦挫傷；警方出動16名警力壓制，8人全帶回偵辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中半夜棍棒塑膠椅大亂鬥！8男全被壓制　饕客淡定吃雞肉飯",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260320/3135646.htm"
+    },
+    {
+     "title": "台中二選區大亂鬥 8人表態搶5席",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E4%BA%8C%E9%81%B8%E5%8D%80%E5%A4%A7%E4%BA%82%E9%AC%A5-8%E4%BA%BA%E8%A1%A8%E6%85%8B%E6%90%B65%E5%B8%AD-201000725.html"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260317a",
+   "title": "台中地院半年內二度爆攻擊律師 女子遭羈押",
+   "date": "2026-03-18",
+   "place": "西區",
+   "summary": "先前因攻擊律師被起訴的林姓女子，開庭時又在台中地院內出手打律師公會理事長一巴掌，並持續叫囂近1小時；台中地檢署傳訊後向法院聲請羈押獲准，律師全聯會發聲明要求法院強化維安。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "全律會怒了！台中地院半年內二度爆攻擊律師　執業安全受威脅",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260317/3134043.htm"
+    },
+    {
+     "title": "快訊／林姓女子在台中地院攻擊律師 裁定羈押",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260320edi065"
+    },
+    {
+     "title": "台中悍女連續大鬧台中地院、攻擊律師 再遭延長羈押2月",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9573702"
+    },
+    {
+     "title": "一再攻擊律師！中檢出手了 今下午逮捕台中惡女「預防性聲押」",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260320inv003"
+    },
+    {
+     "title": "台中女法庭外「掌摑律師」攻擊記者 6罪起訴建請重判 法官裁定羈押",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3157041"
+    },
+    {
+     "title": "台中悍女已攻擊、恐嚇6名律師 囂張行為全曝光...檢起訴建請繼續羈押",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9418554"
+    },
+    {
+     "title": "不只呼巴掌！台中悍女痛毆律師還嗆要殺人 檢建請續押",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3167955"
+    },
+    {
+     "title": "13天偵結…台中女掌摑律師 恐嚇罪起訴",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9419969"
+    },
+    {
+     "title": "台中掌摑律師惡女一審判傷害罪1年2月、恐嚇罪1年 律師公會擬將法官送評鑑",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260421inv003"
+    },
+    {
+     "title": "快訊／台中悍女攻擊女律師2罪合判2年2月　打理事長巴掌案明開庭",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260421/3152878.htm"
+    },
+    {
+     "title": "台中悍女恐嚇追打3女律師...傷害罪判年2月 中律公會反應曝",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9455084"
+    },
+    {
+     "title": "不滿打官司竟潑液毆律師　台中婦嗆「殺人直播」重判2年2月",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/478097/"
+    },
+    {
+     "title": "台中多名女律師遭襲恐嚇案涉案女一審被判刑",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202604210226.aspx"
+    },
+    {
+     "title": "法庭賞律師巴掌又恐嚇 台中女5罪合計被判6年9月",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%B3%95%E5%BA%AD%E8%B3%9E%E5%BE%8B%E5%B8%AB%E5%B7%B4%E6%8E%8C%E5%8F%88%E6%81%90%E5%9A%87-%E5%8F%B0%E4%B8%AD%E5%A5%B35%E7%BD%AA%E5%90%88%E8%A8%88%E8%A2%AB%E5%88%A46%E5%B9%B49%E6%9C%88-045900078.html"
+    },
+    {
+     "title": "惡女大鬧台中地院、狠甩律師巴掌 恐嚇罪重判…刑度接近進天花板",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9643122"
+    },
+    {
+     "title": "涉攻擊恐嚇律師一審遭判刑台中女上訴緩刑被駁需服刑",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202609050151.aspx"
+    },
+    {
+     "title": "台中悍女大鬧法院！恐嚇、攻擊掌摑律師 挨告判賠8萬元",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4039184"
+    },
+    {
+     "title": "台中悍女大鬧法院…她「經濟狀況富裕」 恐嚇女律師判賠8萬元",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9828190"
+    }
+   ]
+  },
+  {
+   "id": "z-20260314a",
+   "title": "台中年輕女半夜扛空心磚猛砸車 力大網友驚嘆…自曝通緝身分落網",
+   "date": "2026-03-14",
+   "place": "北區",
+   "summary": "北區中華路凌晨1名酒醉的林姓女子扛起空心磚、石塊砸毀路邊車輛，警方查出她是通緝犯，強制送醫後逮捕。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中年輕女半夜扛空心磚猛砸車 力大網友驚嘆…自曝通緝身分落網",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9379855"
+    }
+   ]
+  },
+  {
+   "id": "z-20260307a",
+   "title": "肩膀碰一下就開戰！台中3男持球棒圍毆 被害人頭部腫脹送醫",
+   "date": "2026-03-07",
+   "place": "北區",
+   "summary": "北區清晨許姓男子與人擦身時肩膀碰撞，心生不滿找來同夥持球棒圍毆對方，對方頭部與雙手肘腫脹送醫；警方通知3名男子到案說明。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "肩膀碰一下就開戰！台中3男持球棒圍毆 被害人頭部腫脹送醫",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3145109"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260227a",
+   "title": "台中鬧區深夜驚傳鬥毆！欠45萬賭債不還　男遭5人球棒痛毆",
+   "date": "2026-02-26",
+   "place": "南屯",
+   "summary": "南屯區晚間林姓男子帶4名友人向1名男子討45萬元賭債，5人持球棒當街毆打後離去，男子渾身是傷送醫；警方凌晨逮捕5人，依傷害、妨害自由及妨害秩序罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中鬧區深夜驚傳鬥毆！欠45萬賭債不還　男慘遭5人球棒痛毆",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260227/3123928.htm"
+    },
+    {
+     "title": "友欠45萬賭債裝死！台中男球棒伺候欠錢仔 5扁1動私刑慘了",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3137615"
+    },
+    {
+     "title": "影／台中驚傳亂棍圍毆討債...他哀嚎「腳要斷了」 5惡煞半夜全落網",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9348057"
+    },
+    {
+     "title": "台中爆圍毆討債案5嫌凌晨落網",
+     "outlet": "新頭殼",
+     "url": "https://newtalk.tw/news/view/2026-02-27/1021765"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260224a",
+   "title": "台中捷運驚傳炸彈恐嚇！IP顯示來自新加坡 疑是他再次跨海滋擾",
+   "date": "2026-02-24",
+   "place": "台中",
+   "summary": "台中市1999專線接獲留言，揚言在捷運沿線及車廂放置炸彈，IP位址顯示在新加坡，內容與過去多次跨海恐嚇的中國籍男子相似；警方追查中。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中捷運驚傳炸彈恐嚇！IP顯示來自新加坡 疑是他再次跨海滋擾",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260225edi034"
+    },
+    {
+     "title": "快訊／台中捷運遭恐嚇「沿線放炸彈」　警全面加強戒備巡邏",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260225/3122847.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20260210a",
+   "title": "台中七期傳暴力事件！男疑遭空氣槍射「臉留2彈孔」　2嫌當場落網",
+   "date": "2026-02-10",
+   "place": "西屯",
+   "summary": "西屯區七期傍晚1名男子與張姓、廖姓男子起衝突，遭2人持空氣槍射擊臉部、肩部受傷；警方當場逮捕2人並查扣空氣槍，移送地檢署。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中七期傳暴力事件！男疑遭空氣槍射「臉留2彈孔」　2嫌當場落網",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260210/3116863.htm"
+    },
+    {
+     "title": "影音／2打1還開槍！台中街頭驚見圍毆 包商老闆「滿臉血」送醫",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3125360"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260205a",
+   "title": "台中少年把茶行「打成蜂窩」 連轟20槍動機曝光",
+   "date": "2026-02-05",
+   "place": "太平",
+   "summary": "太平區中山路三段一間茶行上午大門遭連開20多槍，店家未營業無人受傷；1名李姓少年到第四分局投案，供稱因與茶行人員酒後糾紛開槍洩憤。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中17歲少年把茶行「打成蜂窩」 連轟20槍動機曝光",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD17%E6%AD%B2%E5%B0%91%E5%B9%B4%E6%8A%8A%E8%8C%B6%E8%A1%8C-%E6%89%93%E6%88%90%E8%9C%82%E7%AA%A9-%E9%80%A3%E8%BD%9F20%E6%A7%8D%E5%8B%95%E6%A9%9F%E6%9B%9D%E5%85%89-052900264.html"
+    },
+    {
+     "title": "遭開20多槍！台中太平茶行玻璃門佈滿彈孔 17歲少年帶槍自行投案",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20260205edi035"
+    },
+    {
+     "title": "快訊／台中太平茶行遭開20多槍！玻璃門佈滿彈孔 未成年槍手自行投案",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%B9%B3%E8%8C%B6%E8%A1%8C%E9%A9%9A%E5%82%B3%E6%A7%8D%E9%9F%BF-%E7%96%91%E9%85%92%E5%BE%8C%E7%B3%BE%E7%B4%9B%E9%81%AD%E6%81%90%E5%9A%87-%E6%A7%8D%E6%89%8B%E8%87%AA%E8%A1%8C%E6%8A%95%E6%A1%88%E8%AD%A6%E5%81%B5%E8%A8%8A%E4%B8%AD-044100190.html"
+    },
+    {
+     "title": "不是放鞭炮慶過年...台中茶行挨轟20多槍　鄰居：嚇死人了",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260205/3113812.htm"
+    },
+    {
+     "title": "快訊／台中某茶行大門被掃射10多槍慘成蜂窩　17歲少年帶槍投案",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260205/3113799.htm"
+    },
+    {
+     "title": "台中少年開槍掃射20多槍！黑道潛規則曝光：「藏鏡人」才是狠角色",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%B0%91%E5%B9%B4%E9%96%8B%E6%A7%8D%E6%8E%83%E5%B0%8420%E5%A4%9A%E6%A7%8D-%E9%BB%91%E9%81%93%E6%BD%9B%E8%A6%8F%E5%89%87%E6%9B%9D%E5%85%89-%E8%97%8F%E9%8F%A1%E4%BA%BA-%E6%89%8D%E6%98%AF%E7%8B%A0%E8%A7%92%E8%89%B2-021700795.html"
+    },
+    {
+     "title": "「太平茶行」槍擊案目擊者：嫌犯打完彈匣再換一個 子彈用完才離開",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9311332"
+    },
+    {
+     "title": "太平茶行傳槍響，警方已查獲犯嫌將追查原因依法嚴辦！（天地傳媒，通天透地，貫穿古今）",
+     "outlet": "tdns.net.tw",
+     "url": "https://tdns.net.tw/news_view.php"
+    }
+   ]
+  },
+  {
+   "id": "z-20260204a",
+   "title": "台中爆利剪傷人！男吃蒸餃遭隔壁桌攻擊「右肩鎖骨刺傷」",
+   "date": "2026-02-04",
+   "place": "北區",
+   "summary": "北區漢口路三段一家蒸餃店晚間1名男子用餐時，被林姓男子持剪刀從背後刺傷右肩近頸部，傷者表示雙方並無糾紛；警方隔天凌晨在林男住處將他逮捕。台中地院依傷害、恐嚇罪判處3年6月，可上訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中爆利剪傷人！40歲男吃蒸餃遭隔壁桌攻擊「右肩鎖骨刺傷」",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3120033"
+    },
+    {
+     "title": "台中蒸餃店傳砍人！男遭剪刀刺脖 凶嫌抓到了",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/536205"
+    },
+    {
+     "title": "台中驚傳隨機攻擊…剪刀狠刺脖 還狂嗆法官「不懂法律」遭重判3年半",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9650415"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260130a",
+   "title": "台中人力工程行命案…5男女圍毆、煙灰缸狠K打死人 將由國民法庭審理",
+   "date": "2026-01-30",
+   "place": "東區",
+   "summary": "東區一間人力工程行的黃姓女員工與謝姓男子等5人，半夜到公司圍毆1名男同事、以煙灰缸砸頭，男同事頭部重傷住院4天後身亡；檢方依傷害致死罪起訴5人，將由國民法庭審理。",
+   "fear": [
+    "G",
+    "D"
+   ],
+   "sources": [
+    {
+     "title": "台中人力工程行命案…5男女圍毆、煙灰缸狠K打死人 將由國民法庭審理",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9297987"
+    }
+   ],
+   "deaths": 1
+  },
+  {
+   "id": "z-20260129a",
+   "title": "台中大雅爆砍人！1女「遭割頸10cm」送醫　警調監視器緝凶中",
+   "date": "2026-01-29",
+   "place": "大雅",
+   "summary": "大雅區龍善二街上午1名女子遭人持刀攻擊，頸部有10公分刀傷，意識清楚送醫；警方調閱監視器追緝。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中大雅爆砍人！1女「遭割頸10cm」送醫　警調監視器緝凶中",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260129/3109570.htm"
+    },
+    {
+     "title": "台中大雅驚傳當街砍人！婦頸部被砍10cm刀傷 疑被嫌「跳舞太吵」",
+     "outlet": "華視",
+     "url": "https://news.cts.com.tw/cts/society/202601/202601292557379.html"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260121a",
+   "title": "台中男酒後持立牌砸飲料店警依恐嚇毀損罪嫌送辦",
+   "date": "2026-01-21",
+   "place": "太平",
+   "summary": "楊姓男子酒後在太平區一家飲料店消費時不滿店家應對，持店外立牌砸毀招牌後離去，事後在友人陪同下投案，依恐嚇、毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男酒後持立牌砸飲料店警依恐嚇毀損罪嫌送辦",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202601220034.aspx"
+    }
+   ]
+  },
+  {
+   "id": "z-20260124a",
+   "title": "台中學生出租套房驚傳遭槍擊！陽台玻璃碎滿地畫面曝　車也留彈孔",
+   "date": "2026-01-19",
+   "place": "西屯",
+   "summary": "西屯區一棟學生出租套房的3樓、7樓陽台玻璃被擊破，2輛汽車擋風玻璃也有彈孔，現場查獲2顆鋼珠彈；警方研判可能以空氣槍或彈弓犯案，已鎖定特定對象。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中學生出租套房驚傳遭槍擊！陽台玻璃碎滿地畫面曝　車也留彈孔",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260124/3106741.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20260113a",
+   "title": "台中地院前爆衝突！美籍男檢舉違停「遭亮刀恐嚇」",
+   "date": "2026-01-13",
+   "place": "西區",
+   "summary": "西區台中地院前下午1名美籍男子檢舉違停與駕駛起衝突，林姓男子亮刀恐嚇，警方以準現行犯將他逮捕移送；美籍男子涉公然侮辱部分一併移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中地院前爆衝突！美籍男檢舉違停「遭亮刀恐嚇」",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260113/3100578.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20251231a",
+   "title": "亂打人？台中西屯文修公園傳民眾遭不明人士毆打 警：查緝中",
+   "date": "2025-12-30",
+   "place": "西屯",
+   "summary": "西屯區文修公園傍晚1名民眾遭穿黑衣外套的男子攻擊，男子在員警到場前逃離，警方追查中。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "亂打人？台中西屯文修公園傳民眾遭不明人士毆打 警：查緝中",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9238003"
+    },
+    {
+     "title": "台中西屯傳隨機攻擊！公園內運動突遭黑衣男毆打警趕抵已逃逸",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1774424"
+    }
+   ]
+  },
+  {
+   "id": "z-20251227a",
+   "title": "台中男「追不到垃圾車」持刀追清潔隊員理論　殺人未遂移送地檢",
+   "date": "2025-12-27",
+   "place": "清水",
+   "summary": "清水區蔡姓男子前一天追垃圾車跌倒，上午持刀等候並追趕清潔隊員，隊員躲回車上未受傷；蔡男以現行犯被捕，檢方依妨害公務、恐嚇罪嫌聲請羈押獲准。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男「追不到垃圾車」持刀追清潔隊員理論　殺人未遂移送地檢",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251227/3091208.htm"
+    },
+    {
+     "title": "台中男持刀追砍清潔隊員 遭法院裁定羈押",
+     "outlet": "公視",
+     "url": "https://news.pts.org.tw/article/787960"
+    }
+   ]
+  },
+  {
+   "id": "z-20251225a",
+   "title": "險撞人還亮刀恐嚇！台中男竟隨身塞11把刀 瞎扯要自保",
+   "date": "2025-12-25",
+   "place": "北屯",
+   "summary": "歐陽姓男子在北屯區開車險撞行人，起爭執後亮刀恐嚇，警方查出他身上藏有11把刀；檢方依恐嚇罪起訴，台中地院判處拘役30日，可易科罰金。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "險撞人還亮刀恐嚇！台中男竟隨身塞11把刀 瞎扯要自保",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9225334"
+    }
+   ]
+  },
+  {
+   "id": "z-20251224a",
+   "title": "台中男討債持刀刺傷前老闆頸部逃逸2小時落網",
+   "date": "2025-12-24",
+   "place": "豐原",
+   "summary": "張姓男子與前老闆有債務糾紛，上午持刀到豐原區前老闆父親家，刺傷前老闆頸部後逃逸，傷者一度失去呼吸心跳，送醫後恢復生命徵象；警方2小時內逮捕張男。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男討債持刀刺傷前老闆頸部逃逸2小時落網",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202512240196.aspx"
+    },
+    {
+     "title": "抓到了！豐原男遭「持刀砍頸」命危 25歲狠嫌神岡落網",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%B1%90%E5%8E%9F%E7%94%B7%E9%81%AD%E7%86%9F%E4%BA%BA-%E6%8C%81%E5%88%80%E7%A0%8D%E9%A0%B8-%E5%91%BD%E5%8D%B1-%E7%B7%8A%E6%80%A5%E9%80%81%E9%86%AB%E6%90%B6%E6%95%91-030114177.html"
+    },
+    {
+     "title": "影／豐原發生砍人案男子命危 警鎖定25歲男子涉案",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9223198"
+    },
+    {
+     "title": "豐原砍人案件警方迅速逮到兇嫌 兩人熟識疑因恩怨引發衝突",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9223317"
+    },
+    {
+     "title": "豐原砍人兇殺案 男子頸部中刀送醫急救中",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9223105"
+    },
+    {
+     "title": "台中男「持刀抵脖」威脅前老闆出面　刺頸險奪命！殺人未遂起訴",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260424/3154689.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251210a",
+   "title": "台中驚爆開槍砍人！欠債男遭「剁手射背」　噴血四濺現場曝",
+   "date": "2025-12-09",
+   "place": "大甲",
+   "summary": "大甲區深夜1名男子因債務糾紛與人談判破局，被持刀砍傷右手、額頭，背部也遭空氣槍射擊；警方隔天逮捕朱姓、王姓2名男子，依恐嚇、傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中驚爆開槍砍人！欠債男遭「剁手射背」　噴血四濺現場曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251210/3081750.htm"
+    },
+    {
+     "title": "台中爆砍人槍響！31歲男欠債談判1打2 砍手射背血濺滿地",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3068428"
+    },
+    {
+     "title": "大甲深夜爆發持刀鬥毆 2嫌犯持刀及空氣槍傷人落網",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9194217"
+    },
+    {
+     "title": "大甲追債變血案！疑欠4萬5男先動手反被砍 砍人被砍都有前科",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3068964"
+    },
+    {
+     "title": "債務糾紛淪暴力討債！大甲男遭「刀砍14公分」 樓梯滿是血跡",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3068861"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251203a",
+   "title": "台中汽車美容廠深夜鬥毆7打3　警察一到「秒關鐵門」靜悄悄",
+   "date": "2025-12-03",
+   "place": "東區",
+   "summary": "東區一間汽車美容廠凌晨因46萬元債務糾紛爆發鬥毆，7人持鋁棒、木棒毆打上門談判的3人，3人頭、臉受傷送醫；警方到場時大門緊閉，破門後查扣棍棒及毒品，依妨害自由、聚眾鬥毆等罪嫌將7人移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中汽車美容廠深夜鬥毆7打3　警察一到「秒關鐵門」靜悄悄",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251203/3077540.htm"
+    },
+    {
+     "title": "影／台中洗車場半夜驚傳暴力討債 6男1女拿鋁棒痛毆3男",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9178443"
+    }
+   ],
+   "injured": 3
+  },
+  {
+   "id": "z-20251130a",
+   "title": "台中NPC闖按摩店打店員！「借錢被揭」惱羞成怒恐嚇",
+   "date": "2025-11-30",
+   "place": "西屯",
+   "summary": "有詐欺前科的林姓男子不滿按摩店員工在網路留言揭露他的行蹤，清晨闖入西屯區寧夏路該店毆打店員，並持電擊棒恐嚇；員工合力壓制，警方將他移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中NPC闖按摩店打店員！「借錢被揭」惱羞成怒恐嚇",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3058994"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251123a",
+   "title": "豐原驚傳黝黑男隨機攻擊！持美工刀抓女頭髮喊要殺人　警追查中",
+   "date": "2025-11-23",
+   "place": "豐原",
+   "summary": "1名女子在豐原區翁明公園遭騎黑色腳踏車的男子抓頭髮，對方持美工刀喊要殺人；警方調閱監視器追查。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "豐原驚傳黝黑男隨機攻擊！持美工刀抓女頭髮喊要殺人　警追查中",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251123/3072232.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20251122a",
+   "title": "台中酒後口角「6打3大亂鬥」1人躺路邊　8人打完回包廂繼續喝",
+   "date": "2025-11-22",
+   "place": "西屯",
+   "summary": "9名男子凌晨在西屯區福星北路一家居酒屋喝酒時因舊怨爭吵，6人對3人在馬路上拉扯推擠，1人被打傷倒地送醫，其餘8人回包廂繼續喝酒；警方依聚眾鬥毆罪嫌將9人移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中酒後口角「6打3大亂鬥」1人躺路邊　8人打完回包廂繼續喝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251122/3071781.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251116a",
+   "title": "不滿改裝車炸街討債！台中男噴滅火器驅離 遭球棒隊「6打1」狠K倒地",
+   "date": "2025-11-17",
+   "place": "西屯",
+   "summary": "西屯區西屯路二段凌晨3輛改裝車沿路炸街、放鞭炮，1名男子上前勸阻並拿滅火器驅離，遭6名男子持球棒圍毆倒地送醫；警方陸續逮捕8人。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "不滿改裝車炸街討債！台中男噴滅火器驅離 遭球棒隊「6打1」狠K倒地",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%94%B9%E8%A3%9D%E8%BB%8A%E5%87%8C%E6%99%A8%E7%82%B8%E8%A1%97%E6%94%BE%E9%9E%AD%E7%82%AE%E7%96%91-%E8%A8%8E%E5%82%B5-%E5%8B%87%E7%94%B7%E5%99%B4%E6%BB%85%E7%81%AB%E5%99%A8%E9%A9%85%E9%9B%A2-%E9%81%AD%E7%90%83%E6%A3%92%E9%9A%8A%E7%8B%A0k%E5%80%92%E5%9C%B0-022700642.html"
+    },
+    {
+     "title": "西屯深夜聚眾鬥毆釀傷 快打警力火速壓制 盧市長：強力執法、決不寬貸",
+     "outlet": "taichung.gov.tw",
+     "url": "https://www.taichung.gov.tw/8868/8872/9962/3144905"
+    },
+    {
+     "title": "台中西屯8惡煞「炸街」 住戶持滅火器勸阻遭圍毆重傷",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3047280"
+    },
+    {
+     "title": "台中深夜鬥毆！他不滿炸街持滅火器狂噴 慘遭圍毆「頭破血流」",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3046591"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251121a",
+   "title": "網路揪輸贏！台中太平區爆發大規模談判 7車+20人大陣仗、畫面壯觀...",
+   "date": "2025-11-12",
+   "place": "太平",
+   "summary": "李姓與洪姓男子在網路上起口角，深夜相約到太平區921公園談判，雙方各自召集人手，現場超過20人、7輛車；警方將13人依聚眾鬥毆、傷害罪嫌移送，並追查其他助勢者。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "網路揪輸贏！台中太平區爆發大規模談判 7車+20人大陣仗、畫面壯觀...",
+     "outlet": "basketballtop5.com",
+     "url": "https://basketballtop5.com/news/detail/32653"
+    }
+   ]
+  },
+  {
+   "id": "z-20251111a",
+   "title": "台中男要小吃店「請吃飯」被拒絕！ 竟丟菜刀砸店3人受傷",
+   "date": "2025-11-11",
+   "place": "東區",
+   "summary": "東區東英路、十甲路口一家自助餐店晚間1名楊姓男子要求免費用餐被拒，辱罵店員後毆打客人與店員、掀翻菜盤，3人受傷；楊男以傷害、毀損現行犯被逮捕移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男要小吃店「請吃飯」被拒絕！ 竟丟菜刀砸店3人受傷",
+     "outlet": "pinview.com.tw",
+     "url": "https://www.pinview.com.tw/News/51223.html"
+    },
+    {
+     "title": "討免錢飯吃被拒！台中男「餓到抓狂」砸店丟菜刀釀4傷…超失控畫面曝光",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1750017"
+    },
+    {
+     "title": "想白吃清粥小菜遭拒！台中男怒砸店、飛菜刀遭逮",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%83%B3%E7%99%BD%E5%90%83%E6%B8%85%E7%B2%A5%E5%B0%8F%E8%8F%9C%E9%81%AD%E6%8B%92-%E5%8F%B0%E4%B8%AD%E7%94%B7%E6%80%92%E7%A0%B8%E5%BA%97-%E9%A3%9B%E8%8F%9C%E5%88%80%E9%81%AD%E9%80%AE-024500457.html"
+    }
+   ],
+   "injured": 3
+  },
+  {
+   "id": "z-20251108a",
+   "title": "台中男酒後持刀狂捅友人騎車逃逸30分鐘後落網",
+   "date": "2025-11-08",
+   "place": "大里",
+   "summary": "大里區李姓男子與友人在家中飲酒後起口角，持水果刀朝友人連捅多刀後騎車逃逸，友人臟器外露送醫；警方30分鐘後逮捕李男。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男酒後持刀狂捅友人騎車逃逸30分鐘後落網",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202511080201.aspx"
+    },
+    {
+     "title": "台中大里持刀傷人案！男遭友人持刀刺穿下腹…「臟器外露」急送醫",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1748461"
+    },
+    {
+     "title": "台中豐原驚傳持刀傷人案！男遭砍傷左頸無生命跡象…凶嫌神岡落網",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E4%B8%AD%E8%B1%90%E5%8E%9F%E9%A9%9A%E5%82%B3%E6%8C%81%E5%88%80%E5%82%B7%E4%BA%BA%E6%A1%88-%E7%94%B7%E9%81%AD%E7%A0%8D%E5%82%B7%E5%B7%A6%E9%A0%B8%E7%84%A1%E7%94%9F%E5%91%BD%E8%B7%A1%E8%B1%A1-%E5%87%B6%E5%AB%8C%E9%80%83%E4%BA%A1%E4%B8%AD-022300658.html"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "q-dm231",
+   "title": "台中驚悚命案 21歲男遭刀刺死",
+   "date": "2025-10-24",
+   "place": "大雅",
+   "summary": "大雅路邊發生命案，一名男子遇害身亡，警方偵辦中。",
+   "sources": [
+    {
+     "title": "台中驚悚命案 21歲男遭刀刺死",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E9%A9%9A%E6%82%9A%E5%91%BD%E6%A1%88-21%E6%AD%B2%E7%94%B7%E9%81%AD%E5%88%80%E5%88%BA%E6%AD%BB-081447637.html"
+    },
+    {
+     "title": "移工宿舍衝突釀命案！32歲越籍男持刀刺死同鄉遭羈押禁見",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/453760/"
+    },
+    {
+     "title": "台中驚悚命案 21歲男遭刀刺死",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/GgzarOP"
+    },
+    {
+     "title": "台中驚悚命案 21歲男遭刀刺死 |",
+     "outlet": "太報",
+     "url": "https://www.taisounds.com/news/content/0/221356"
+    },
+    {
+     "title": "台中大雅移工命案 越籍男持刀砍死同鄉遭聲押禁見",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9095144"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20251019a",
+   "title": "沙鹿疑街頭鬥毆影片瘋傳 清水警追查強調零容忍",
+   "date": "2025-10-18",
+   "place": "沙鹿",
+   "summary": "網路流傳沙鹿區一段多人圍打少數人的鬥毆影片，可見有人拿啤酒罐砸人；清水分局主動追查。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "沙鹿疑街頭鬥毆影片瘋傳 清水警追查強調零容忍",
+     "outlet": "cdns.com.tw",
+     "url": "https://www.cdns.com.tw/articles/1304106"
+    }
+   ]
+  },
+  {
+   "id": "z-20251016a",
+   "title": "台中恐怖男砍殺2鄰居「全身血衣」進警局　呆坐現場畫面曝",
+   "date": "2025-10-16",
+   "place": "霧峰",
+   "summary": "霧峰區下午林姓男子疑不滿鄰居噪音，持刀闖入鄰居家砍人，另1名鄰居出手解圍也被砍傷，2人受傷；林男留在現場被捕，檢方以他曾持刀傷人、有反覆實施之虞聲請羈押。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中恐怖男砍殺2鄰居「全身血衣」進警局　呆坐現場畫面曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251016/3051388.htm"
+    },
+    {
+     "title": "快訊／台中恐怖男砍殺鄰居不是第一次！　殺人未遂罪聲押",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251017/3051544.htm"
+    },
+    {
+     "title": "快訊／台中驚悚砍殺！2人「胸、頸」中刀...血噴滿地送醫搶救",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251016/3051296.htm"
+    },
+    {
+     "title": "台中男疑不滿鄰居噪音持刀砍人遭逮2人送醫搶救",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202510160250.aspx"
+    },
+    {
+     "title": "二度因噪音持刀傷鄰居 台中男遭檢方聲押",
+     "outlet": "公視",
+     "url": "https://news.pts.org.tw/article/775491"
+    },
+    {
+     "title": "台中23歲男嫌鄰居吵 竟持刀追砍釀老翁命危",
+     "outlet": "台視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2025-10-16/2149599.html"
+    },
+    {
+     "title": "快訊／台中砍殺鄰居慣犯「又被噪音激怒」　殺人未遂裁定收押",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251017/3051768.htm"
+    },
+    {
+     "title": "台中男稱鄰居電視聲音太大持刀砍人 殺人未遂判８年４月",
+     "outlet": "cdns.com.tw",
+     "url": "https://www.cdns.com.tw/articles/1380877"
+    },
+    {
+     "title": "台中男稱鄰居電視噪音持刀傷人 一審判8年4月",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202603310075.aspx"
+    },
+    {
+     "title": "自認聽到隔壁噪音！台中男持刀闖門見人就捅 鄰居勸架也被砍",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3166101"
+    },
+    {
+     "title": "嫌鄰太吵！台中男持刀怒刺7旬婦、勸架翁 殺人未遂判8年4月",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/4011444"
+    },
+    {
+     "title": "不爽看電視太吵！台中23歲男「持刀猛刺2鄰居」遭判8年4月　再賠107萬",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1934469"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20251016b",
+   "title": "台中西屯泰式餐廳被砸店！3黑衣人狂噴滅火器 店家低調急停業1日",
+   "date": "2025-10-16",
+   "place": "西屯",
+   "summary": "西屯區一家泰式餐廳上午遭3名黑衣人闖入噴灑滅火器、推倒招牌，約20秒後逃逸，店家停業1天。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中西屯泰式餐廳慘被砸店！3黑衣人狂噴滅火器 店家低調急停業1日",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%A5%BF%E5%B1%AF%E6%B3%B0%E5%BC%8F%E9%A4%90%E5%BB%B3%E6%85%98%E8%A2%AB%E7%A0%B8%E5%BA%97-3%E9%BB%91%E8%A1%A3%E4%BA%BA%E7%8B%82%E5%99%B4%E6%BB%85%E7%81%AB%E5%99%A8-%E5%BA%97%E5%AE%B6%E4%BD%8E%E8%AA%BF%E6%80%A5%E5%81%9C%E6%A5%AD1%E6%97%A5-102300136.html"
+    },
+    {
+     "title": "台中西屯泰式餐廳遭砸店！蒙面人持滅火器狂噴、丟擲",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/517353"
+    }
+   ]
+  },
+  {
+   "id": "z-20251009a",
+   "title": "台中看夜景變球棒上陣 年輕人「互看不順眼」深夜7打2",
+   "date": "2025-10-09",
+   "place": "太平",
+   "summary": "太平區凌晨兩群互不相識的年輕人在咬人狗坑山區看夜景時互看不順眼，7人尾隨2人到山下超商，持球棒威嚇並徒手打人，2人輕傷；警方查獲7人，依妨害秩序、傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中看夜景變球棒上陣 年輕人「互看不順眼」深夜7打2",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3011496"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20261101c",
+   "title": "台中 假賣幣真強盜集團 二審改判",
+   "date": "2025-10",
+   "place": "太平",
+   "summary": "王姓男子找來4人組成集團，在網路假賣虛擬貨幣，趁買家帶244萬元現金到太平區交易時行搶，因買家反抗未得手；一審依三人以上攜帶兇器強盜未遂罪判處5人3年10月至5年，二審改判。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中 假賣幣真強盜集團 二審改判",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD-%E5%81%87%E8%B3%A3%E5%B9%A3%E7%9C%9F%E5%BC%B7%E7%9B%9C%E9%9B%86%E5%9C%98-%E4%BA%8C%E5%AF%A9%E6%94%B9%E5%88%A4-201000180.html"
+    }
+   ]
+  },
+  {
+   "id": "q-r202510a",
+   "title": "霧峰山區殺人棄屍 同事借款糾紛",
+   "date": "2025-10",
+   "place": "霧峰",
+   "summary": "霧峰一名男子涉嫌因借款糾紛殺害同事、棄屍山區產業道路，遺體被釣客聞屍臭發現。",
+   "sources": [
+    {
+     "title": "同事借25萬裝死！台中男狠綁、保鮮膜封眼 勒斃棄屍剩白骨",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3107644"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20250927a",
+   "title": "台中5男凌晨砸車打人！4輛進口車遭毀損 疑「網路嗆聲」引暴力衝突",
+   "date": "2025-09-27",
+   "place": "北屯",
+   "summary": "北屯區南興東二街凌晨5名男子疑因網路嗆聲，砸毀4輛進口車並毆打2名車主，車主頭部與手腳擦挫傷；警方逮捕5人，依聚眾鬥毆、傷害及毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中5男凌晨砸車打人！4輛進口車慘遭毀損 疑「網路嗆聲」引暴力衝突",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3001697"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250925a",
+   "title": "台中梧棲KTV外口角開槍 1名酒客中彈身亡",
+   "date": "2025-09-25",
+   "place": "梧棲",
+   "summary": "梧棲區一間KTV外凌晨吳姓男子與另1名酒客互看不順眼拉扯，吳男掏槍朝對方胸口開槍，對方送醫不治；吳男棄槍逃逸，當天上午在律師陪同下投案。",
+   "fear": [
+    "G",
+    "D"
+   ],
+   "sources": [
+    {
+     "title": "衝突畫面曝！台中男KTV口角開槍「對準心臟」釀1死　人群慌亂逃竄",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250925/3040156.htm"
+    },
+    {
+     "title": "台中KTV驚傳槍擊命案！男子左胸部中彈亡 嫌逃逸又折返投案",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2999497"
+    },
+    {
+     "title": "台中KTV外凌晨傳槍響釀1死　2男衝突畫面流出！群眾慌亂逃竄",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/448037/"
+    },
+    {
+     "title": "只因「看不順眼」台中男KTV外槍斃酒客 殺人罪聲押",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2999950"
+    },
+    {
+     "title": "台中梧棲KTV爆致命槍擊！23歲男持槍轟41歲男 涉嫌殺人罪且有逃亡事實",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%A2%A7%E6%A3%B2ktv%E7%88%86%E8%87%B4%E5%91%BD%E6%A7%8D%E6%93%8A-23%E6%AD%B2%E7%94%B7%E6%8C%81%E6%A7%8D%E8%BD%9F41%E6%AD%B2%E7%94%B7-%E6%B6%89%E5%AB%8C%E6%AE%BA%E4%BA%BA%E7%BD%AA%E4%B8%94%E6%9C%89%E9%80%83%E4%BA%A1%E4%BA%8B%E5%AF%A6-043800693.html"
+    },
+    {
+     "title": "嗆「軟爛囡仔」惹殺機！台中男被激怒開槍殺人 2同夥送槍遞子彈被起訴",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%97%86-%E8%BB%9F%E7%88%9B%E5%9B%A1%E4%BB%94-%E6%83%B9%E6%AE%BA%E6%A9%9F-%E5%8F%B0%E4%B8%AD%E7%94%B7%E8%A2%AB%E6%BF%80%E6%80%92%E9%96%8B%E6%A7%8D%E6%AE%BA%E4%BA%BA-2%E5%90%8C%E5%A4%A5%E9%80%81%E6%A7%8D%E9%81%9E%E5%AD%90%E5%BD%88%E8%A2%AB%E8%B5%B7%E8%A8%B4-054000777.html"
+    },
+    {
+     "title": "台中男被嗆「軟爛囡仔」不爽就殺人　同夥送槍遞子彈也被起訴",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260122/3105509.htm"
+    },
+    {
+     "title": "台中KTV酒後爭執釀命案男開槍打死顧客遭起訴",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202601220345.aspx"
+    },
+    {
+     "title": "台中男KTV「互看不順眼」開槍殺人！ 友提供彈匣涉嫌幫助殺人",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9281454"
+    },
+    {
+     "title": "台中槍殺案內幕！他消氣又被路人罵「軟爛孩」 拿友槍狠射穿心",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/3107566"
+    },
+    {
+     "title": "被路人罵「軟爛囡仔」！台中男拿槍射穿心逃亡 遺孀：不敢讓孩知道",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20260522002612-260402"
+    },
+    {
+     "title": "台中梧棲KTV槍擊命案 男子擊斃酒客一審判15年",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202611040263.aspx"
+    },
+    {
+     "title": "台中KTV命案…1槍擊斃判15年 朋友供應彈匣幫助殺人也判5年10月",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9856745"
+    },
+    {
+     "title": "KTV外互看不順眼！台中男索討彈匣「1槍轟死酒客」　法院判15年",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261105/3266578.htm"
+    }
+   ],
+   "deaths": 1
+  },
+  {
+   "id": "z-20250924a",
+   "title": "台中男嗆帶槍到市府「殺人」特警攻堅逮人　結局讓大家傻眼",
+   "date": "2025-09-24",
+   "place": "北區",
+   "summary": "市府話務中心上午接到電話，揚言要帶槍到市府殺人；警方查出是北區進化路1名張姓男子撥打，到他住處逮人，因他有自傷傷人之虞先強制送醫，後續依恐嚇罪嫌送辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男嗆帶槍到市府「殺人」特警攻堅逮人　結局讓大家傻眼",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250924/3039291.htm"
+    },
+    {
+     "title": "恐嚇闖市府開槍 台中警二分局全副武裝速捕嫌犯",
+     "outlet": "taichung.gov.tw",
+     "url": "https://www.taichung.gov.tw/8868/8872/9962/3101249"
+    },
+    {
+     "title": "台中男子酒醉！恐嚇市府「要開槍殺人」 警逮人送醫偵辦",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2998425"
+    }
+   ]
+  },
+  {
+   "id": "z-20250921a",
+   "title": "台中深夜砍人案！移工疑被嫌音樂太大聲　持刀殺傷3同事逃逸",
+   "date": "2025-09-20",
+   "place": "烏日",
+   "summary": "烏日區1名越南籍移工深夜在宿舍疑因被嫌音樂太大聲與同事爭執，持刀揮砍，2名泰國籍與1名越南籍移工手臂、腳掌受傷送醫，行兇者逃逸。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中深夜砍人案！移工疑被嫌音樂太大聲　持刀殺傷3同事逃逸",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250921/3037257.htm"
+    }
+   ],
+   "injured": 3
+  },
+  {
+   "id": "q-r20250906a",
+   "title": "潭子街頭移工持刀殺人 1死",
+   "date": "2025-09-06",
+   "place": "潭子",
+   "summary": "潭子潭興路深夜發生街頭持刀殺人案，一名男子身亡，一名移工涉案。",
+   "sources": [
+    {
+     "title": "惡霸住院竟遭亂刀殺死「已回歸正常生活」家屬盼不要國審",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260530/3174701.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20250901a",
+   "title": "台中男砸親友3台車「隔日遭7人圍毆」 車內布滿血跡玻璃碎片",
+   "date": "2025-09-01",
+   "place": "新社",
+   "summary": "新社區1名男子砸毀親友3輛車，隔天凌晨遭7、8人持棍棒圍毆，頭部撕裂傷、手腳骨折；東勢分局通知涉案人到案。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男砸親友3台車「隔日遭7人圍毆」 車內布滿血跡玻璃碎片",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2976876"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250824a",
+   "title": "台中驚爆街頭持刀攻擊 男女騎假車牌機車還變裝逃亡仍落網",
+   "date": "2025-08-24",
+   "place": "潭子",
+   "summary": "潭子區清晨1名男子在便利商店前遭騎變造車牌機車的一男一女持刀與辣椒水攻擊，右手多處受傷；2人變裝搭捷運逃逸，上午在南屯區文心森林公園被捕，依殺人未遂、傷害等罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中驚爆街頭持刀攻擊 男女騎假車牌機車還變裝逃亡仍落網",
+     "outlet": "cdns.com.tw",
+     "url": "https://www.cdns.com.tw/articles/1274266"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250823a",
+   "title": "台中騎士不滿超車不順尾隨毆打公車駕駛遭送辦",
+   "date": "2025-08-23",
+   "place": "中區",
+   "summary": "陳姓男子騎車與公車有行車糾紛，尾隨到中區台中車站公車月台，敲壞後照鏡並毆打駕駛，駕駛脖子擦挫傷、手部骨折；陳男到案後依傷害等罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中騎士不滿超車不順尾隨毆打公車駕駛遭送辦",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202508230111.aspx"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250821a",
+   "title": "一中商圈隨機攻擊！女遭半裸男「玉米罐狠砸頭」　恐怖畫面曝光",
+   "date": "2025-08-21",
+   "place": "北區",
+   "summary": "北區一中商圈小巷深夜1名婦人騎車買宵夜返家途中，被1名上身赤裸的男子持罐頭砸頭與身體，多處擦挫傷；里長批評警方未當場將人帶回。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "一中商圈隨機攻擊！女遭半裸男「玉米罐狠砸頭」　恐怖畫面曝光",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250821/3019191.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250817a",
+   "title": "台中凌晨爆街頭亂鬥！東協廣場保全「神級霸氣」一人擋百人",
+   "date": "2025-08-17",
+   "place": "中區",
+   "summary": "中區東協廣場附近凌晨兩派人馬從騎樓打到馬路，保全出面後眾人散去；警方追查後在台中、彰化、新北逮捕4人，依聚眾鬥毆罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中凌晨爆街頭亂鬥！東協廣場保全「神級霸氣」一人擋百人",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2963581"
+    },
+    {
+     "title": "台中「東協廣場」深夜大亂鬥！　4移工慶印尼國慶鬥毆",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250819/3017691.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250806a",
+   "title": "台中行車糾紛「雙鋸男」揮鐵條嗆聲　野馬轎跑車嚇到往後嚕",
+   "date": "2025-08-05",
+   "place": "北屯",
+   "summary": "北屯區東山路、松竹路口晚間2輛車險些擦撞，許姓男子攔車後持鐵條逼近並辱罵對方駕駛；對方提告，全案依恐嚇、妨害自由罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中行車糾紛「雙鋸男」揮鐵條嗆聲　野馬轎跑車嚇到往後嚕",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250806/3010025.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20260603b",
+   "title": "台中爆隨機攻擊...狠男揮刀割頸濺血 街友遇害「只敢找監視器路邊睡」",
+   "date": "2025-08-05",
+   "place": "中區",
+   "summary": "李姓男子半夜在中區台灣大道騎樓，持美工刀割傷1名熟睡街友的脖子，街友因戴著脖套傷勢減輕；台中地院依傷害罪判處1年，可上訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中爆隨機攻擊...狠男揮刀割頸濺血 街友遇害「只敢找監視器路邊睡」",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9542337"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "q-dm179",
+   "title": "快訊／埋伏超商外襲擊！台中57歲男手腳多處遭刺傷重不治 兇嫌落網",
+   "date": "2025-08-04",
+   "place": "豐原",
+   "summary": "豐原一處超商發生命案，一名男子遇害身亡，警方偵辦中。",
+   "sources": [
+    {
+     "title": "快訊／埋伏超商外襲擊！台中57歲男手腳多處遭刺傷重不治 兇嫌落網",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E8%B6%85%E5%95%86%E8%B3%BC%E7%89%A9%E9%81%AD%E5%9F%8B%E4%BC%8F%E6%94%BB%E6%93%8A-%E5%8F%B0%E4%B8%AD%E7%94%B7%E5%85%A8%E8%BA%AB%E5%88%BA%E5%82%B7%E5%91%BD%E5%8D%B1%E6%90%B6%E6%95%91%E4%B8%AD-%E8%AD%A6%E5%85%A8%E5%8A%9B%E8%BF%BD%E7%B7%9D%E5%85%87%E5%AB%8C-034600239.html"
+    },
+    {
+     "title": "魂斷超商！台中57歲男子結帳後遇刺 傷重不治",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/5131495"
+    },
+    {
+     "title": "台中57歲男超商購物被砍死 41歲凶嫌投案！控死者性騷女友",
+     "outlet": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/local/20250804/CA885F33F00AB326943A1937DEC9E0C2"
+    },
+    {
+     "title": "快訊／豐原超商驚傳凶殺！57歲男遭埋伏猛刺身亡 砍人嫌犯自行投案",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20250804edi036"
+    },
+    {
+     "title": "快訊／豐原超商砍死啦啦隊女神老闆 主嫌收押禁見",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2951457"
+    },
+    {
+     "title": "「我剛在超商砍人了！」台中豐原超商爆命案 男行兇後自動投案 -",
+     "outlet": "上報",
+     "url": "https://www.upmedia.mg/tw/focus/society/236633"
+    },
+    {
+     "title": "台中豐原超商命案死者身分曝光！竟是啦啦隊女神河智媛、禹洙漢老闆",
+     "outlet": "Newtalk 新聞",
+     "url": "https://newtalk.tw/news/view/2025-08-04/985799"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20250802a",
+   "title": "台中拖吊場槍擊犯抓到了！不滿半年前機車被拖吊挾怨報復",
+   "date": "2025-08-02",
+   "place": "南屯",
+   "summary": "南屯區文心拖吊場中午遭1名陳姓男子持瓦斯空氣槍朝警衛室射擊，1名女保全手肘受傷；陳男疑不滿半年前機車被拖吊，警方已將他逮捕。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中拖吊場槍擊犯抓到了！不滿半年前機車被拖吊挾怨報復",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250802/3008001.htm"
+    },
+    {
+     "title": "台中拖吊場遭槍擊！受傷女保全到職才半年「沒和人結怨」",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250802/3007934.htm"
+    },
+    {
+     "title": "台中拖吊場傳槍擊！女保全手肘受傷　現場留2顆鋼珠彈畫面曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250802/3007879.htm"
+    },
+    {
+     "title": "快訊／台中南屯拖吊場驚傳槍擊　女警衛左手中彈送醫急救",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250802/3007855.htm"
+    },
+    {
+     "title": "台中拖吊場槍擊！24歲女保全中彈 37歲男落網「只因不滿被拖吊」",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20250802edi024"
+    },
+    {
+     "title": "台中拖吊場槍擊案　24歲受傷女保全到職僅半年稱「沒與人結怨」",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/435812/"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250802b",
+   "title": "台中疑債務糾紛爆衝突！2人遭攻擊「1人被潑硫酸」緊急送醫",
+   "date": "2025-08-02",
+   "place": "梧棲",
+   "summary": "梧棲區莊姓男子不滿2名男子上門催討水費，持磚頭砸傷其中1人頭部，再潑灑高濃度硫酸，另1人全身約22%灼傷、左眼失明。莊男以重傷害現行犯被捕，台中地院依傷害、重傷害罪判處9年6月，可上訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中疑債務糾紛爆衝突！2人遭攻擊「1人被潑硫酸」緊急送醫",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250802/3007985.htm"
+    },
+    {
+     "title": "台中男陪上門討債 慘遭98％高濃度硫酸狠潑…雙眼幾乎瞎掉",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9563927"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250808a",
+   "title": "台中男闖寶雲寺「持刀挾持女員工」對峙！　柔道國手警英勇制伏",
+   "date": "2025-07-31",
+   "place": "西屯",
+   "summary": "吳姓男子晚間闖入西屯區市政路一間寺院，持水果刀挾持女員工，要求見檢察官；警方安排通話時趁隙以柔道將他制伏，女員工未受傷，吳男依妨害自由、恐嚇罪嫌移送並羈押。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男闖寶雲寺「持刀挾持女員工」對峙！　柔道國手警英勇制伏",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250808/3011296.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250726a",
+   "title": "住戶吵架撂人談判！整排豪車派出所外「車聚戰聲」　台中警急驅離",
+   "date": "2025-07-25",
+   "place": "北區",
+   "summary": "北區一棟大樓2名住戶積怨已久，晚間相約在大樓談判，其中一方找來11名友人助陣；警方將2人帶回派出所，對方友人開多輛豪車聚集在派出所外，經查驗身分後驅離，未發生衝突。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "住戶吵架撂人談判！整排豪車派出所外「車聚戰聲」　台中警急驅離",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250726/3003465.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250713a",
+   "title": "火力強大！ 台中查獲暴力討債集團持有突擊步槍300餘發子彈",
+   "date": "2025-07-13",
+   "place": "台中",
+   "summary": "刑事警察大隊破獲以廖姓男子為首的暴力集團，受託處理工程與債務糾紛時以暴力威脅討債、強拆工程鷹架變賣；警方逮捕6人，查扣M4突擊步槍、300多顆改造子彈及毒品，依槍砲、恐嚇取財等罪嫌移送並聲押。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "火力強大！ 台中查獲暴力討債集團持有突擊步槍300餘發子彈",
+     "outlet": "tcpttw.com",
+     "url": "https://www.tcpttw.com/other/other_local/2025/07/13/181507/"
+    }
+   ]
+  },
+  {
+   "id": "z-20250711a",
+   "title": "台中女子當庭攻擊3名女律師 喊「直播殺死你」",
+   "date": "2025-07-11",
+   "place": "西區",
+   "summary": "1名林姓女子因與家人的財產訴訟不滿對造律師，多次辱罵、攻擊3名女律師：在台中地院外尾隨律師潑灑液體、拉扯頭髮，上訴後又在台中高分院當庭恐嚇要殺害律師並直播；檢方依傷害、強制、恐嚇等罪起訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中女打官司！瘋狂攻擊3律師　當庭喊「直播殺死你」還呼巴掌",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250711/2994290.htm"
+    },
+    {
+     "title": "台中驚傳3名女律師遭攻擊痛毆「殺掉律師直播」 司法院關切重視",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20250711inv007"
+    }
+   ]
+  },
+  {
+   "id": "z-20250708a",
+   "title": "台中男想賒帳遭拒　遭檳榔攤員工持刀刺傷！",
+   "date": "2025-07-08",
+   "place": "西區",
+   "summary": "西區五權西六街1名熟客想在檳榔攤賒帳被拒，雙方口角，店員持刀刺傷他的手臂，男子意識清楚送醫。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中男想賒帳遭拒　遭檳榔攤員工持刀刺傷！",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250708/2992574.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251208a",
+   "title": "空氣槍抵頭、開山刀架頸！台中街頭驚傳1061萬現金搶案",
+   "date": "2025-07-06",
+   "place": "西屯",
+   "summary": "劉姓、楊姓男子接獲不明人士通報，在西屯區一處豪宅社區埋伏，持空氣槍與開山刀搶走被害人1061萬元現金，警方30小時內逮捕2人；台中地院依攜帶兇器強盜罪各判8年4月。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "空氣槍抵頭、開山刀架頸！台中街頭驚傳1061萬現金搶案",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/mirrordaily_33838"
+    },
+    {
+     "title": "台中驚傳巨額現金搶案！他剛領完1061萬 當街遭2男洗劫一空",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9190850"
+    }
+   ]
+  },
+  {
+   "id": "z-20250705a",
+   "title": "女逛台中東協廣場！金項鍊被硬扯搶走　勇保全飛撲壓制逮搶匪",
+   "date": "2025-07-04",
+   "place": "中區",
+   "summary": "1名印尼籍女子晚間在中區東協廣場逛街時，金項鍊被許姓男子從背後扯走，附近保全追上將他壓制；許男依搶奪罪嫌移送並建請羈押。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "女逛台中東協廣場！金項鍊被硬扯搶走　勇保全飛撲壓制逮惡匪",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250705/2990697.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250702a",
+   "title": "台中市府地政局2官員被盯上！出門上班遭圍毆　教唆者判2年",
+   "date": "2025-07-02",
+   "place": "大里",
+   "summary": "自辦重劃會王姓理事長不滿市府地政局1名科長與大里地政事務所主任，以15萬元找人教訓，2人在出門上班時遭毆打受傷；台中地院判處王男2年。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中市府地政局2官員被盯上！出門上班遭圍毆　教唆者判2年",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250702/2988928.htm"
+    },
+    {
+     "title": "台中重劃案染黑！理事長花15萬找打手，2官員出門上班被圍毆「全程錄影」，教唆者下場曝光",
+     "outlet": "businesstoday.com.tw",
+     "url": "https://www.businesstoday.com.tw/article/category/183027/post/202507090059/"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250701a",
+   "title": "摩鐵暴力討債！台中男趁機落跑「被拖回猛踹」頭重創陷昏迷",
+   "date": "2025-07-01",
+   "place": "太平",
+   "summary": "數名男子到太平區一家汽車旅館討債，1名男子趁機逃跑後被拖回、遭踹頭，顱內出血陷入昏迷。動手的楊姓男子被依殺人未遂罪羈押起訴，台中地院改依重傷害未遂罪判處3年6月，可上訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "摩鐵暴力討債！台中32歲男趁機落跑「被拖回猛踹」頭重創陷昏迷",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%91%A9%E9%90%B5%E6%9A%B4%E5%8A%9B%E8%A8%8E%E5%82%B5-%E5%8F%B0%E4%B8%AD32%E6%AD%B2%E7%94%B7%E8%B6%81%E6%A9%9F%E8%90%BD%E8%B7%91-%E8%A2%AB%E6%8B%96%E5%9B%9E%E7%8C%9B%E8%B8%B9-%E9%A0%AD%E9%87%8D%E5%89%B5%E9%99%B7%E6%98%8F%E8%BF%B7-081300585.html"
+    },
+    {
+     "title": "台中刺青男幫討債…摩鐵狠踹頭釀昏迷 重傷害未遂判3年半",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9193747"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250628a",
+   "title": "討600萬債務不成！豐原茶行遭二度潑漆「一片血紅」",
+   "date": "2025-06-28",
+   "place": "豐原",
+   "summary": "豐原區一間茶行連續2天凌晨遭人潑紅漆、持球棒砸店，同夥還拍片上網；警方初步調查與債務糾紛有關，已鎖定特定對象。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "影/討600萬債務不成！豐原茶行遭二度潑漆「一片血紅」",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%BD%B1-%E8%A8%8E600%E8%90%AC%E5%82%B5%E5%8B%99%E4%B8%8D%E6%88%90-%E8%B1%90%E5%8E%9F%E8%8C%B6%E8%A1%8C%E9%81%AD%E4%BA%8C%E5%BA%A6%E6%BD%91%E6%BC%86-%E7%89%87%E8%A1%80%E7%B4%85-034325567.html"
+    },
+    {
+     "title": "台中豐原某茶行連2天遭潑漆、球棒砸店　警鎖定對象追查",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250629/2986902.htm"
+    },
+    {
+     "title": "金錢糾紛找上門 台中2男凌晨潑漆棍砸茶行",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/498821"
+    },
+    {
+     "title": "台中潑漆3煞遭逮沒在怕！半夜回被害茶行遛烏龜　再到警局拍照",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250702/2988830.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250627a",
+   "title": "衝突畫面曝！台中婦衝拿旗竿攻擊罷免志工　藍委籲支持者冷靜",
+   "date": "2025-06-27",
+   "place": "北區",
+   "summary": "北區中清路、五權路口上午罷免團體舉辦宣傳時，1名鄧姓婦人搶奪旗桿攻擊志工，2名志工受傷；雙方互告，全案移送地檢署。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "衝突畫面曝！台中婦衝拿旗竿攻擊罷免志工　藍委籲支持者冷靜",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250627/2986199.htm"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250619a",
+   "title": "台中警匪追逐「民車被撞」！通緝犯車上有長短槍5把",
+   "date": "2025-06-19",
+   "place": "霧峰",
+   "summary": "警方在一中商圈埋伏追緝1名陳姓通緝犯，陳男駕車衝出停車場逃逸並撞上民車，在霧峰區被攔下，車上查獲長短槍5把；陳男鼻部受傷。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中警匪追逐「民車被撞」！通緝犯車上有長短槍5把",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250619/2981712.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250618a",
+   "title": "台中男凌晨「扛瓦斯桶砸車」　刀刺超商顧客落網",
+   "date": "2025-06-18",
+   "place": "大里",
+   "summary": "大里區益民路凌晨1名陳姓男子拿瓦斯桶砸路邊汽車，接著進入超商持刀刺傷結帳客人背部；警方在他住處將他逮捕，依毀損、傷害罪嫌移送，檢察官指示先強制就醫。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男凌晨「扛瓦斯桶砸車」　刀刺超商顧客落網",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250618/2980429.htm"
+    },
+    {
+     "title": "台中男持瓦斯桶砸車、隨機砍人 受害者背部插刀送醫無生命危險",
+     "outlet": "公視",
+     "url": "https://news.pts.org.tw/article/756698"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250614a",
+   "title": "台中好市多停車糾紛！男「逆向搶位」被按喇叭　他竟亮球棒恐嚇",
+   "date": "2025-06-14",
+   "place": "南屯",
+   "summary": "南屯區好市多停車場1名田姓男子逆向搶停車位，被其他駕駛按喇叭後拿出球棒恐嚇；警方通知田男到案，依恐嚇罪嫌函送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中好市多停車糾紛！惡煞「逆向搶位」被按喇叭　他竟亮球棒恐嚇",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/424127/"
+    },
+    {
+     "title": "好市多停車遭「逆向搶位＋球棒恐嚇」 駕駛嘲：首次感覺住台中",
+     "outlet": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/local/20250615/F3ED45682104C271B31A7230BF9B758D"
+    }
+   ]
+  },
+  {
+   "id": "z-20250609a",
+   "title": "不用球棒改衝撞？台中精品店遭「倒車砸店」 碎玻璃掉滿地",
+   "date": "2025-06-09",
+   "place": "北屯",
+   "summary": "北屯區太原路一家服飾精品店上午遭1輛租賃轎車倒車撞入，大門玻璃、裝潢及商品毀損，駕駛逃逸；警方鎖定特定對象偵辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "不用球棒改衝撞？台中精品店遭「倒車砸店」 碎玻璃掉滿地",
+     "outlet": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/local/20250609/7DDEFB90B248AF17DED396B73BBE42CB"
+    }
+   ]
+  },
+  {
+   "id": "z-20250525a",
+   "title": "不還錢就剁手指！台中討債集團毆打逼簽800萬本票　11人落網",
+   "date": "2025-05-25",
+   "place": "台中",
+   "summary": "陳姓男子成立公司替人討債，以球棒、熱熔膠條多次毆打2名被害人，逼他們簽下800萬元本票；警方逮捕陳男等11人，依組織犯罪、恐嚇取財、傷害等罪嫌移送，檢方複訊後諭知5萬至10萬元交保。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "不還錢就剁手指！台中討債集團毆打逼簽800萬本票　11人落網",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250525/2966623.htm"
+    },
+    {
+     "title": "稱「欠800萬賭債」 恐嚇不還錢剁手指 台中警偵破暴力討債逮11人",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2881135"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250522a",
+   "title": "金錢豹前廚師持刀砍人5刀一審不受理 台中高分院逆轉改判2年10月",
+   "date": "2025-05-22",
+   "place": "台中",
+   "summary": "呂姓廚師不滿常被同事辱罵，凌晨在酒店後方停車場持刀刺傷同事5刀；一審不受理，台中高分院改依殺人未遂罪判處2年10月，可上訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "金錢豹前廚師持刀砍人5刀一審不受理 台中高分院逆轉改判2年10月",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20250523inv001"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250519a",
+   "title": "台中娃娃機店遭槍擊！他因買賣糾紛開8槍洩憤　警火速逮人",
+   "date": "2025-05-17",
+   "place": "霧峰",
+   "summary": "霧峰區一家娃娃機店清晨遭連開約8槍，2部機台玻璃破裂；楊姓男子供稱向台主買的監視器無法使用又聯絡不上對方，才開槍洩憤，依恐嚇、毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中娃娃機店遭槍擊！他因買賣糾紛開8槍洩憤　警火速逮人",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250519/2963135.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250515a",
+   "title": "台中行車糾紛變街頭鬥毆！　駕駛下車互毆、石頭砸車窗",
+   "date": "2025-05-15",
+   "place": "梧棲",
+   "summary": "梧棲區中華路、文昌路口晚間2輛汽車的駕駛因行車糾紛下車互毆，有人拿石塊砸破對方擋風玻璃，1人受傷送醫。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中行車糾紛變街頭鬥毆！　駕駛下車互毆、石頭砸車窗",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250515/2961334.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20261104a",
+   "title": "最有禮貌搶匪！台中男抽號排隊 叫號後恐嚇櫃台：搶銀行給我1萬",
+   "date": "2025-05-05",
+   "place": "西屯",
+   "summary": "范姓男子到西屯區一家銀行抽號碼牌排隊，輪到時恐嚇行員「我要搶銀行，給我1萬塊」，襄理按下警鈴，員警到場逮人；台中地院依恐嚇取財未遂罪判處5月，可易科罰金。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "最有禮貌搶匪！台中男抽號排隊 叫號後恐嚇櫃台：搶銀行給我1萬",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261104002819-260402"
+    }
+   ]
+  },
+  {
+   "id": "z-20250429a",
+   "title": "台中男持刀追砍救護車！駕駛狂倒車急喊：你幹嘛　驚悚畫面曝",
+   "date": "2025-04-29",
+   "place": "北屯",
+   "summary": "北屯區凌晨1名情緒不穩的男子持刀揮向友人，又追趕到場的救護車；員警到場制止並查扣2把刀，依恐嚇及違反醫療法罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男持刀追砍救護車！駕駛狂倒車急喊：你幹嘛　驚悚畫面曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250429/2951780.htm"
+    },
+    {
+     "title": "獨／台中男持刀追趕救護車「猛拍車窗」　救護人員直衝派出所",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250429/2951571.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250428a",
+   "title": "台中男一夜賭輸2300萬！還3成遭爆打 抓到摩鐵凌虐丟包",
+   "date": "2025-04-28",
+   "place": "西屯",
+   "summary": "1名男子在西屯區一處賭場一夜輸掉2300萬元，依約付出3成後，對方翻臉索討全額，以球棒毆打並把他帶到南投一家汽車旅館凌虐後丟包；警方查獲賴姓主嫌等人，依傷害、妨害自由罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男一夜賭輸2300萬！還3成遭爆打 抓到摩鐵凌虐丟包",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2853181"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250427a",
+   "title": "為1萬2談判台中18人街頭大亂鬥！驚見狼牙棒西瓜刀　1人重度昏迷",
+   "date": "2025-04-27",
+   "place": "大雅",
+   "summary": "大雅區凌晨兩方人馬為1萬2千元欠款談判破局，約18人持刀棍互毆，6人受傷、其中1人重度昏迷；檢方依聚眾鬥毆、殺人未遂罪起訴7人。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "為1萬2談判台中18人街頭大亂鬥！驚見狼牙棒西瓜刀　1人重度昏迷",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250427/2950425.htm"
+    },
+    {
+     "title": "台中大雅群架鬥毆6傷警方帶回18人偵辦",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202504270024.aspx"
+    },
+    {
+     "title": "台中討債18人大亂鬥！20歲男剛下車...竟被自己人撞成植物人",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251220/3087289.htm"
+    },
+    {
+     "title": "台中大雅群毆亂鬥 他助陣竟被自己人誤認…慘遭猛撞成植物人",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9215758"
+    },
+    {
+     "title": "台中大雅18人大亂鬥只為1.2萬債務 1人慘被同夥誤傷成植物人",
+     "outlet": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/local/20251221/78811D56FDB606ACD6D61D10E31AF6D5"
+    }
+   ],
+   "injured": 6
+  },
+  {
+   "id": "z-20261202b",
+   "title": "喊「錢掉了」扯斷金項鍊嗆打死婦　 台中百斤男二審逆轉重判",
+   "date": "2025-04-26",
+   "place": "東區",
+   "summary": "賴姓男子在東區一家選物販賣店外，趁1名婦人倒垃圾時謊稱「錢掉了」，扯斷她的金項鍊，婦人追趕拉扯時被他推擠並恐嚇；一審依搶奪未遂罪判處6月，台中高分院改依準強盜未遂罪判處2年10月，可上訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "喊「錢掉了」扯斷金項鍊嗆打死55歲婦　 台中百斤男二審逆轉重判",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/ampnews/1948416"
+    }
+   ]
+  },
+  {
+   "id": "z-20250425a",
+   "title": "台中烏日驚悚鬥毆！機車行老闆當街怒咬客人耳朵…遭強制送醫",
+   "date": "2025-04-25",
+   "place": "烏日",
+   "summary": "烏日區一家機車行下午老闆與客人泡茶時突然動手毆打客人，並咬傷對方耳朵，老闆被強制送醫。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中烏日驚悚鬥毆！機車行老闆當街怒咬客人耳朵…遭強制送醫",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1646172"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250419a",
+   "title": "台中男吃深夜肉羹名店！為排隊互毆　客人淡定邊看邊吃畫面曝",
+   "date": "2025-04-19",
+   "place": "北區",
+   "summary": "北區中清路一家肉羹店凌晨2名互不相識的酒客因排隊順序口角扭打，2人都有擦傷；雙方不提告，警方依社維法移送裁罰。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男吃深夜肉羹名店！為排隊互毆　客人淡定邊看邊吃畫面曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250419/2946117.htm"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250411a",
+   "title": "台中豐原驚傳搶案！黑衣男持刀割斷背帶奪包　民眾嚇傻報警",
+   "date": "2025-04-11",
+   "place": "豐原",
+   "summary": "豐原區圓環北路上午1名民眾在路邊整理車上物品時，被1名男子從後方持刀割斷背包背帶搶走包包，男子駕車逃逸；警方鎖定車輛追緝。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中豐原驚傳搶案！黑衣男持刀割斷背帶奪包　民眾嚇傻報警",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250411/2941253.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20260704a",
+   "title": "警政署長之子台中火鍋店抓賊動私刑　球棒毆打、熱湯燙手判緩刑",
+   "date": "2025-04",
+   "place": "西區",
+   "summary": "警政署長之子、火鍋店實際負責人張姓男子發現有男子闖入店內行竊，未報警而與洪姓友人將他控制在西區店內1個多小時，以球棒毆打、熱湯澆燙；2人重新起訴後坦承並和解賠償，法院判處緩刑。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "警政署長之子台中火鍋店抓賊動私刑　球棒毆打、熱湯燙手判緩刑",
+     "outlet": "NOWnews",
+     "url": "https://www.nownews.com/news/6853249"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "q-r202504b",
+   "title": "大雅男子向街友借火被拒 遭3人圍毆致死",
+   "date": "2025-04",
+   "place": "大雅",
+   "summary": "大雅一名男子酒後向街友借火點菸被拒，與友人3人圍毆該名街友致死。",
+   "sources": [
+    {
+     "title": "台中驚悚命案！街友拒借火點菸 遭3打1痛扁「求饒仍打死」",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2965553"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20250327a",
+   "title": "台中梧棲驚傳銀樓搶案！1人受傷　警方全面追捕中",
+   "date": "2025-03-27",
+   "place": "梧棲",
+   "summary": "梧棲區台灣大道一間銀樓傍晚遭搶，店內人員追出時受傷，搶匪逃逸，警方追緝中。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中梧棲驚傳銀樓搶案！1人受傷　警方全面追捕中",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250327/2933034.htm"
+    },
+    {
+     "title": "快訊／台中梧棲銀樓搶案！2男試戴項鍊佯稱抽菸 奪門後駕車逃",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/480265"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250326a",
+   "title": "台中文心秀泰附近網紅持鋸隨機砍人 2男受傷",
+   "date": "2025-03-26",
+   "place": "南屯",
+   "summary": "南屯區文心南路中午1名孟姓男子向路人問路後不滿對方回答，持自拍棒打人，又到附近工地拿鋸子砍傷工人，2人受傷；孟男躲進店家廁所被警方逮捕，戒護送醫後依強制、傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "【快訊】台中爆隨機砍人「2男受傷」 犯嫌遭逮捕",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20250326edi025"
+    },
+    {
+     "title": "台中鬧區商場外砍人　兇嫌影像曝光！鐵鋸丟花圃躲廁所被逮",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250326/2932114.htm"
+    },
+    {
+     "title": "台中隨機砍人兇嫌竟是網紅「夢戈」　IG擁2萬粉勵志人設全破滅",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250327/2932634.htm"
+    },
+    {
+     "title": "勵志人設全崩壞！網紅「夢戈」台中砍人遭逮 法院裁定收押",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2822919"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250320a",
+   "title": "#台中 男酒後叫囂！遭鄰居持刀怒砍亡",
+   "date": "2025-03-20",
+   "place": "龍井",
+   "summary": "龍井區周姓男子不滿鄰居酒後叫囂，持刀刺中對方胸口，鄰居倒地身亡。國民法庭一審依殺人罪判處13年6月，周男上訴二審，主張改依傷害致死罪論處。",
+   "fear": [
+    "G",
+    "D"
+   ],
+   "sources": [
+    {
+     "title": "#台中 男酒後叫囂！遭鄰居持刀怒砍亡",
+     "outlet": "facebook.com",
+     "url": "https://www.facebook.com/ETtoday/posts/%E5%8F%B0%E4%B8%AD-%E7%94%B7%E9%85%92%E5%BE%8C%E5%8F%AB%E5%9B%82%E9%81%AD%E9%84%B0%E5%B1%85%E6%8C%81%E5%88%80%E6%80%92%E7%A0%8D%E4%BA%A1%E5%BD%B1%E7%89%87%E6%8E%88%E6%AC%8A%E6%B0%91%E7%9C%BE-%E6%8F%90%E4%BE%9B/1078792630946488/"
+    },
+    {
+     "title": "台中狠男「開山刀刺死鄰居」判13年半　上訴求輕判：沒有想殺他",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260511/3164099.htm"
+    }
+   ],
+   "deaths": 1
+  },
+  {
+   "id": "z-20250324a",
+   "title": "台中8嫌持空氣槍闖宿舍！6分鐘搶14萬KTV分贓　7收押1交保",
+   "date": "2025-03-15",
+   "place": "大里",
+   "summary": "大里區8名男子疑因不滿欠債，凌晨持2把空氣槍闖入5名越南籍男子的租屋處，6分鐘內搶走14萬元；8人依加重強盜罪嫌移送，7人收押、1人交保。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中8嫌持空氣槍闖宿舍！6分鐘搶14萬KTV分贓　7收押1交保",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250324/2930720.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250314a",
+   "title": "【警察】男拒捕撞警狂逃！東勢警街頭連開3槍追捕　負傷勇擒通緝犯",
+   "date": "2025-03-14",
+   "place": "東勢",
+   "summary": "東勢區員警巡邏時發現1名張姓通緝犯，要求他下車受檢時對方倒車企圖衝撞，員警朝車輪開3槍；張男下車後轉身逃跑，員警追捕時跌倒、膝蓋受傷，仍將他逮捕。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "男拒捕撞警狂逃！東勢警街頭連開3槍追捕　負傷勇擒通緝犯",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250314/2925250.htm"
+    },
+    {
+     "title": "快訊／台中東勢街頭驚傳槍聲！警追通緝犯遭衝撞　連開3槍",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250314/2925159.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250304a",
+   "title": "火氣大！台中2轎車爭道互不相讓　駕駛下車怒持球棒猛砸",
+   "date": "2025-03-04",
+   "place": "西區",
+   "summary": "西區五權西路、五權路口上午2名駕駛爭道，葉姓男子下車持球棒砸對方車窗，對方手指被碎玻璃割傷；葉男依傷害、毀損罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "火氣大！台中2轎車爭道互不相讓　駕駛下車怒持球棒猛砸",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250304/2919191.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250702b",
+   "title": "台中男「觀察燈光半年」帶刀進屋強盜　女遭束帶控制勒索30萬",
+   "date": "2025-03",
+   "place": "北屯",
+   "summary": "林姓男子觀察北屯區一戶住家作息約半年，戴頭套闖入，屋主返家後被他持美工刀威嚇、以束帶綑綁，索討30萬元；屋主趁機向男友求救，警方到場逮人，台中地院依強盜罪判刑。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男「觀察燈光半年」帶刀進屋強盜　女遭束帶控制勒索30萬",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250702/2989087.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250223a",
+   "title": "台中平頭男連開10多槍「還有共犯」！落網畫面曝光",
+   "date": "2025-02-23",
+   "place": "太平",
+   "summary": "太平區1名蔡姓男子凌晨持槍在租屋處朝外連開10多槍，路面與鄰近雨遮多處被貫穿；蔡男逃到雲林後落網，涉嫌藏匿他的林姓男子也被逮，2人移送地檢署。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中平頭男連開10多槍「還有共犯」！落網畫面曝光",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250223/2914025.htm"
+    },
+    {
+     "title": "快訊／抓到了！台中平頭男「心情不好」狂射10多槍　逃13小時落網",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250223/2913914.htm"
+    },
+    {
+     "title": "獨／台中平頭男亂開10多槍　鄰居驚魂：我探頭看就死了！",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250223/2913857.htm"
+    },
+    {
+     "title": "獨／台中10多聲槍響！平頭男朝屋外猛轟　女住戶窗台被變馬蜂窩",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250223/2913830.htm"
+    },
+    {
+     "title": "台中清晨傳槍響！男朝屋外連開逾10槍逃逸 雲林落網",
+     "outlet": "Life生活網",
+     "url": "https://life.tw/"
+    },
+    {
+     "title": "台中男對馬路「狂轟11槍」嚇壞鄰居　朋友載他散心滅證雙雙遭聲押",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250224/2914599.htm"
+    },
+    {
+     "title": "台中莽男「抱怨電話壓不住抑鬱」　連轟11槍...槍彈全被他丟了",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250224/2914145.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250217a",
+   "title": "台中怪男隨機攻擊！超商狂揍女客14拳　等紅燈又打女騎士",
+   "date": "2025-02-17",
+   "place": "西區",
+   "summary": "翁姓男子上午在超商揮拳毆打正在結帳的女客，下午又在西區三民路、民權路口攻擊停等紅燈的女騎士，被巡邏員警制止逮捕，依傷害罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中怪男隨機攻擊！超商狂揍女客14拳　等紅燈又打女騎士",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250218/2910646.htm"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "z-20250128a",
+   "title": "台中男持瓦片恐嚇300年大廟「錢交出來！」　取走7600元判7月",
+   "date": "2025-01-28",
+   "place": "梧棲",
+   "summary": "顏姓男子在梧棲區浩天宮持瓦片恐嚇廟方人員，取走抽屜內7600元，被民眾追趕後落網；台中地院依恐嚇取財罪判處7月，可易科罰金。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男持瓦片恐嚇300年大廟「錢交出來！」　取走7600元判7月",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250128/2880432.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250125a",
+   "title": "台中搶案！婦人ATM領2萬遭搶走　嫌犯特徵曝",
+   "date": "2025-01-25",
+   "place": "中區",
+   "summary": "中區台灣大道一家銀行的ATM傍晚發生搶案，1名婦人剛領出2萬元，包包隨即被1名男子搶走；警方成立專案小組追緝。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "快訊／台中搶案！婦人ATM領2萬遭搶走　嫌犯特徵曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250125/2899325.htm"
+    }
+   ]
+  },
+  {
+   "id": "z-20250121a",
+   "title": "台中男載友回家「哪裡下車」爆衝突互毆　掏武士刀傷人被逮",
+   "date": "2025-01-21",
+   "place": "北區",
+   "summary": "北區凌晨1名陳姓男子開車載酒醉友人回家，雙方因下車地點爭吵扭打，陳男拿出武士刀揮砍，友人手部2處撕裂傷；陳男依傷害、違反槍砲條例罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男載友回家「哪裡下車」爆衝突互毆　掏武士刀傷人被逮",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250121/2896513.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250118a",
+   "title": "台中餐酒館凌晨鬥毆　 1句「看X小」引爆大亂鬥...5人被逮",
+   "date": "2025-01-18",
+   "place": "中區",
+   "summary": "中區建國路一家餐酒館凌晨有兩群年輕人因一句玩笑話被誤認為挑釁而互毆，1名男子手、眼受傷送醫，無大礙；警方將涉案的5人帶回偵辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中餐酒館凌晨鬥毆　 1句「看X小」引爆大亂鬥...5人被逮",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250118/2894709.htm"
+    },
+    {
+     "title": "台中餐酒館上演肉搏戰！2人馬「看X小」引亂鬥　5人遭逮慘了",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/390743/"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250114a",
+   "title": "警察來了繼續打「我們在勸架」　台中4.8星摩鐵KTV內4人互毆",
+   "date": "2025-01-14",
+   "place": "西屯",
+   "summary": "西屯區七期一家汽車旅館KTV清晨有兩組互不相識的酒客在包廂外走道碰撞後互毆，警方到場時雙方仍在拉扯，4人全被帶回派出所偵辦。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "警察來了繼續打「我們在勸架」　台中4.8星摩鐵KTV內4人互毆",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250114/2892030.htm"
+    },
+    {
+     "title": "影／七期摩鐵包廂狹路相逢…4酒客吵架互毆全進派出所",
+     "outlet": "聯合新聞網",
+     "url": "https://video.udn.com/news/1299951"
+    }
+   ]
+  },
+  {
+   "id": "z-20250110a",
+   "title": "台中綁架越籍移工囚禁宜蘭　烏日警攻堅救出肉票...5匪收押",
+   "date": "2025-01-09",
+   "place": "烏日",
+   "summary": "張姓男子等5人從宜蘭到台中擄走1名越南籍男子，帶回宜蘭囚禁毆打，並向其家人勒贖；烏日警方北上攻堅救出被害人，5人依擄人勒贖罪嫌移送並羈押。檢方查出被害人也是詐騙集團成員、雙方因人頭帳戶起糾紛，已將5人起訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中綁架越籍移工囚禁宜蘭　烏日警攻堅救出肉票...5匪收押",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250110/2889945.htm"
+    },
+    {
+     "title": "台中移工遭綁票毆打！4台1越嫌押宜蘭索百萬贖金 全羈押禁見",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2746845"
+    },
+    {
+     "title": "5煞台中綁架勒贖400萬！收錢拒放人　肉票也被收押起訴原因曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250422/2947756.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20250108a",
+   "title": "台中深夜鬥毆！男遭圍毆「險被擄走」",
+   "date": "2025-01-08",
+   "place": "北區",
+   "summary": "北區中清路、文武街口凌晨發生鬥毆，1名男子被7、8人從一棟大樓抬到馬路上圍毆，對方還試圖把他塞進車內帶走，男子頭部受傷送醫；警方通知涉案人到案說明。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "新／台中深夜鬥毆！男遭圍毆「險被擄走」",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1591620"
+    },
+    {
+     "title": "快訊／台中驚爆街頭強擄！白衣男遭惡煞痛打　險被塞進後車廂",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250108/2888159.htm"
+    },
+    {
+     "title": "台中街頭爆擄人！白衣男遭惡煞圍毆「頭破血流」　險被塞車廂帶離",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/388276/"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20241223a",
+   "title": "開車被閃燈不爽「路怒症上身」　台中男攔車持刀砍傷乘客　遭警當街制伏",
+   "date": "2024-12-23",
+   "place": "南屯",
+   "summary": "南屯區1名黃姓男子開車時被後車閃燈心生不滿，攔車持刀砍傷對方車上1名乘客，員警巡邏經過當場將他制伏，依殺人未遂、傷害等罪嫌移送。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "開車被閃燈不爽「路怒症上身」　台中男攔車持刀砍傷乘客　遭警當街制伏",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1583285"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "q-r202412a",
+   "title": "大里金屬廠移工酒後持刀殺害同鄉室友",
+   "date": "2024-12",
+   "place": "大里",
+   "summary": "大里一家金屬製造廠，一名泰籍移工涉嫌酒後持刀殺害平時不睦的同鄉室友。",
+   "sources": [
+    {
+     "title": "新仇舊帳埋殺機！台中移工酒後狠捅同鄉室友 肝破裂大出血亡",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/2852442"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-dm67",
+   "title": "「打火機燒肛門」活活虐死！台中男領薪遭老闆囚禁虐殺…恐怖酷刑曝光",
+   "date": "2024-11-24",
+   "place": "梧棲",
+   "summary": "梧棲一處招待所發生命案，一名男子遇害身亡，警方偵辦中。",
+   "sources": [
+    {
+     "title": "「打火機燒肛門」活活虐死！台中男領薪遭老闆囚禁虐殺…恐怖酷刑曝光",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E6%89%93%E7%81%AB%E6%A9%9F%E7%87%92%E8%82%9B%E9%96%80-%E6%B4%BB%E6%B4%BB%E8%99%90%E6%AD%BB-%E5%8F%B0%E4%B8%AD%E7%94%B7%E9%A0%98%E8%96%AA%E9%81%AD%E8%80%81%E9%97%86%E5%9B%9A%E7%A6%81%E8%99%90%E6%AE%BA-%E6%81%90%E6%80%96%E9%85%B7%E5%88%91%E6%9B%9D%E5%85%89-061500930.html"
+    },
+    {
+     "title": "不滿員工討薪水！台中博弈老闆夥友燒他肛門、餵毒致死 下場曝光",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9657563"
+    },
+    {
+     "title": "台中男燒肛門、餵毒虐死討薪員工！喊冤辯稱「見他吸毒才教訓」",
+     "outlet": "NOWnews",
+     "url": "https://www.nownews.com/news/6764395"
+    },
+    {
+     "title": "台中男欠債沒還…被帶到住處「下半身遭凌虐」死了！現場7人全被逮",
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/lifestyle/5281968"
+    },
+    {
+     "title": "手腳上銬火燒肛門耳朵！博弈員工帶女友領薪...竟被老闆殘虐喪命",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20260729/3209517.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20251227c",
+   "title": "台中 虛幣糾紛擄人凌虐 主嫌一審判13年",
+   "date": "2024-11",
+   "place": "北區",
+   "summary": "楊姓、彭姓男子等10多人因600萬元泰達幣交易糾紛，將4名男子強押到北區招待所、會館及旅館輪流拘禁，施暴凌虐並錄影；台中地院一審判處彭男13年、楊男12年8月，其餘共犯2年2月至12年2月。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中 虛幣糾紛擄人凌虐 主嫌一審判13年",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20251227000523-260107"
+    }
+   ],
+   "injured": 4
+  },
+  {
+   "id": "q-106",
+   "title": "七期豪宅男子遭拘禁凌虐致死 主嫌一審判無期",
+   "date": "2024-10-20",
+   "place": "西屯",
+   "summary": "七期一處豪宅，一名男子因債務糾紛遭拘禁凌虐約 48 小時致死；3 人被羈押起訴，國民法庭一審判主嫌無期徒刑、2 名同夥 12 年與 13 年 6 月，可上訴。",
+   "fear": [
+    "G",
+    "D"
+   ],
+   "sources": [
+    {
+     "title": "台中七期重劃區命案！27歲男疑遭凌虐致死 全身多處瘀青",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20241020edi005"
+    },
+    {
+     "title": "台中七期豪宅驚傳命案 27歲男遇惡煞疑遭凌虐致死",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/4836450"
+    },
+    {
+     "title": "台中七期豪宅虐死27歲男 3煞收押、1未成年裁定收容",
+     "outlet": "中天新聞網",
+     "url": "https://ctinews.com/news/items/8knJd7Vdao"
+    },
+    {
+     "title": "台中七期豪宅虐殺案…狠以「十大酷刑」虐死人 男「抄佛經」無效判無期",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9255466"
+    }
+   ],
+   "deaths": 1
+  },
+  {
+   "id": "q-r20240923a",
+   "title": "霧峰討債衝突 1死1傷",
+   "date": "2024-09-23",
+   "place": "霧峰",
+   "summary": "霧峰一名男子遭兩人上門討債，持水果刀攻擊對方，造成1死1傷。",
+   "sources": [
+    {
+     "title": "差19歲姊弟戀鬧掰…2男幫討債「1死1傷」！32歲男遭反手上銬送醫",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20240923/2822003.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-r20240911a",
+   "title": "西屯工業區情殺 男子持刀殺害移工",
+   "date": "2024-09-11",
+   "place": "西屯",
+   "summary": "西屯工業區一名男子疑不滿妻子與移工交往，涉嫌持刀殺害該名泰籍移工。",
+   "sources": [
+    {
+     "title": "台中爆情殺案！23歲嫩妻偷吃泰籍移工 綠帽夫一刀捅死小王",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%88%86%E6%83%85%E6%AE%BA%E6%A1%88-23%E6%AD%B2%E5%AB%A9%E5%A6%BB%E5%81%B7%E5%90%83%E6%B3%B0%E7%B1%8D%E7%A7%BB%E5%B7%A5-%E7%B6%A0%E5%B8%BD%E5%A4%AB-%E5%88%80%E6%8D%85%E6%AD%BB%E5%B0%8F%E7%8E%8B-045351787.html"
+    },
+    {
+     "title": "台中爆兇殺！外籍移工有女友還偷吃人妻 人夫怒持刀刺死他",
+     "outlet": "知新聞",
+     "url": "https://www.knews.com.tw/news/97493CAA10593BBB0401E96E47B3C28C"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20250326b",
+   "title": "台中男近距離槍擊宮廟主委！打給好友「告別再投案」一審判9年",
+   "date": "2024-08-24",
+   "place": "西屯",
+   "summary": "張姓男子持槍朝西屯區一間宮廟主委近距離開槍，主委腳部中2槍；張男被依殺人未遂等罪起訴，台中地院一審判處9年。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男近距離槍擊宮廟主委！打給好友「告別再投案」一審判9年",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250326/2931644.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251109a",
+   "title": "台中「超狂素人」與保全互毆遭判45天　法官駁回上訴全案確定",
+   "date": "2024-05-31",
+   "place": "台中",
+   "summary": "曾參選台中市長的陳姓女子在自家社區與保全因外送餐點擺放位置起口角互毆，雙方互告傷害；台中地院判處陳女拘役45天、保全拘役35天，陳女上訴遭駁回確定。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中「超狂素人」與保全互毆遭判45天　法官駁回上訴全案確定",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251109/3064476.htm"
+    },
+    {
+     "title": "台中超狂素人毆打保全遭判拘役45天！上訴遭駁回定讞",
+     "outlet": "pinview.com.tw",
+     "url": "https://www.pinview.com.tw/News/51135.html"
+    }
+   ]
+  },
+  {
+   "id": "z-20240521a",
+   "title": "台中捷運隨機砍人案 洪男判刑",
+   "date": "2024-05-21",
+   "place": "台中",
+   "summary": "洪姓男子在台中捷運車廂內持刀隨機攻擊乘客，造成1名乘客與1名少年受傷。檢方依殺人未遂、恐嚇危害公眾安全罪起訴，台中地院一審判處10年，可上訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中捷運砍人案 洪男涉殺人未遂一審判10年",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202412260024.aspx"
+    },
+    {
+     "title": "台中捷運隨機殺人案判10年理由曝光！ 庭長斥洪嫌「手段凶殘」造成社會恐慌",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20241226edi045"
+    },
+    {
+     "title": "台中捷運隨機斬人︱狂男被判囚10年 曾稱為社會「看到自己」犯案",
+     "outlet": "stheadline.com",
+     "url": "https://www.stheadline.com/china-taiwan/3414035/%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E9%9A%A8%E6%A9%9F%E6%96%AC%E4%BA%BA%E7%8B%82%E7%94%B7%E8%A2%AB%E5%88%A4%E5%9B%9A10%E5%B9%B4-%E6%9B%BE%E7%A8%B1%E7%82%BA%E7%A4%BE%E6%9C%83%E7%9C%8B%E5%88%B0%E8%87%AA%E5%B7%B1%E7%8A%AF%E6%A1%88"
+    },
+    {
+     "title": "20歲男模仿鄭捷台中捷運砍人 懺悔「活著就有希望」判囚9年9個月",
+     "outlet": "hk01.com",
+     "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60271233/20%E6%AD%B2%E7%94%B7%E6%A8%A1%E4%BB%BF%E9%84%AD%E6%8D%B7%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E7%A0%8D%E4%BA%BA-%E6%87%BA%E6%82%94-%E6%B4%BB%E8%91%97%E5%B0%B1%E6%9C%89%E5%B8%8C%E6%9C%9B-%E5%88%A4%E5%9B%9A9%E5%B9%B49%E5%80%8B%E6%9C%88"
+    },
+    {
+     "title": "台中捷運砍人案定讞！ 洪嫌判刑9年9月確定",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E7%A0%8D%E4%BA%BA%E6%A1%88%E5%AE%9A%E8%AE%9E-%E6%B4%AA%E5%AB%8C%E5%88%A4%E5%88%919%E5%B9%B49%E6%9C%88%E7%A2%BA%E5%AE%9A-104603294.html"
+    },
+    {
+     "title": "台中捷運隨機砍人案洪淨判刑9年9月定讞",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202508290054.aspx"
+    }
+   ],
+   "injured": 2
+  },
+  {
+   "id": "q-h20240329a",
+   "title": "快訊／霧峰傳命案！30歲工人「腹部中1刀」慘死 同事行兇後投案",
+   "date": "2024-03-29",
+   "place": "霧峰",
+   "summary": "霧峰發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／霧峰傳命案！30歲工人「腹部中1刀」慘死 同事行兇後投案",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20240329/2709688.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20251227b",
+   "title": "台中建設公司股東檳榔攤開槍 一審判8年　反遭4人打瞎",
+   "date": "2024-02-25",
+   "place": "大甲",
+   "summary": "林姓建設公司股東在大甲區一間檳榔攤與員工口角，回家拿兩把制式手槍返回開槍，被在場4人制伏毆打，左眼失明。林男一審依槍砲、傷害等罪判處8年，另被判賠16萬元；動手的4人也依傷害致重傷罪判刑。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中建設公司股東起口角開槍射員工 一審判8年賠16萬",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9228839"
+    },
+    {
+     "title": "獨家》台中檳榔攤遭開槍畫面曝！建設股東尋仇1挑4 反遭打瞎命危",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20260904002672-260402"
+    },
+    {
+     "title": "台中大甲男檳榔攤帶雙槍尋仇！反被4人圍毆致重傷失明",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%A4%A7%E7%94%B2%E7%94%B7%E6%AA%B3%E6%A6%94%E6%94%A4%E5%B8%B6%E9%9B%99%E6%A7%8D%E5%B0%8B%E4%BB%87-%E5%8F%8D%E8%A2%AB4%E4%BA%BA%E5%9C%8D%E6%AF%86%E8%87%B4%E9%87%8D%E5%82%B7%E5%A4%B1%E6%98%8E-074743335.html"
+    },
+    {
+     "title": "獨家／台中醉男衝檳榔攤開2槍 遭打趴滿地血左眼瞎",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/582462"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20251112a",
+   "title": "台中富商遭入室搶劫600萬　被餵藥燒炭險滅口！雙煞1起訴1在逃",
+   "date": "2024",
+   "place": "西屯",
+   "summary": "謝姓、胡姓男子闖入西屯區一棟透天厝，持刀控制屋主並洗劫大量現金，之後逼他喝下加藥飲料、在屋內點燃木炭，企圖滅口；謝男依加重強盜、殺人未遂等罪被起訴，胡男仍在逃。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中富商遭入室搶劫600萬　被餵藥燒炭險滅口！雙煞1起訴1在逃",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20251112/3065987.htm"
+    },
+    {
+     "title": "雙煞入室搶劫600萬！台中富商差點被滅口…1人重判12年半、1人逃亡中",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1895577"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260607a",
+   "title": "台中男帶280萬現金遭覬覦...西屯區停車場3人強盜下場曝光",
+   "date": "2024",
+   "place": "西屯",
+   "summary": "林姓男子等3人得知1名男子將攜帶280萬元現金，在西屯區一處停車場持槍型物、木棒恐嚇並打傷他，搶走現金；一審依結夥三人以上攜帶兇器強盜罪判處3人7年8月至7年10月，案件上訴二審。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男帶280萬現金遭覬覦...西屯區停車場3人強盜下場曝光",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9550663"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "z-20260608a",
+   "title": "逢甲豆漿店喝酒喧嘩遭店員制止 男子撂人持棒砸店和解賠償獲免關",
+   "date": "2024",
+   "place": "西屯",
+   "summary": "羅姓、許姓男子在西屯區逢甲商圈一家豆漿店酗酒喧嘩，被店員勸阻後找人持球棒砸店；台中高分院依聚眾施強暴罪改判5人5至6月，得易科罰金確定。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "逢甲豆漿店喝酒喧嘩遭店員制止 惡徒撂人持棒砸店和解賠償獲免關",
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7321/9552517"
+    }
+   ]
+  },
+  {
+   "id": "z-20250118b",
+   "title": "假車禍真尋仇！台中3男「收10萬委託費」持狼牙棒毆人濺血下場曝",
+   "date": "2023-11-18",
+   "place": "北區",
+   "summary": "施姓男子等3人收取10萬元委託費尋仇，在北區天津路故意追撞1輛轎車，再持狼牙棒、鋁棒圍毆下車查看的駕駛，駕駛骨折送醫。台中地院依重傷害未遂罪判處3人4年1月至4年3月。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "假車禍真尋仇！台中暴戾3煞「收10萬委託費」持狼牙棒毆人濺血下場曝",
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%81%87%E8%BB%8A%E7%A6%8D%E7%9C%9F%E5%B0%8B%E4%BB%87-%E5%8F%B0%E4%B8%AD%E6%9A%B4%E6%88%BE3%E7%85%9E-%E6%94%B610%E8%90%AC%E5%A7%94%E8%A8%97%E8%B2%BB-%E6%8C%81%E7%8B%BC%E7%89%99%E6%A3%92%E6%AF%86%E4%BA%BA%E6%BF%BA%E8%A1%80%E4%B8%8B%E5%A0%B4%E6%9B%9D-020800602.html"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "q-h20230908a",
+   "title": "台中KTV凌晨「2人遭砍」！　18歲男大量失血送醫不治",
+   "date": "2023-09-08",
+   "place": "梧棲",
+   "summary": "梧棲發生命案，一名男子遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中18歲男幫出頭反遭砍死！3少年殺人罪轉送少年法庭",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20230908/2578659.htm"
+    },
+    {
+     "title": "快訊／台中KTV凌晨「2人遭砍」！ 18歲男大量失血送醫不治",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20230908/2578013.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "z-20250825a",
+   "title": "台中男對露營客拍照不肯刪　遭5人圍毆「手機折斷丟山谷」",
+   "date": "2023",
+   "place": "北屯",
+   "summary": "鄭姓男子等5人在北屯區中正露營區，不滿1名路人拍攝他們又拒絕刪除，持鋁棒圍毆對方，並把對方手機折斷丟進山谷；檢方依傷害罪起訴。",
+   "fear": [
+    "G"
+   ],
+   "sources": [
+    {
+     "title": "台中男對露營客拍照不肯刪　慘遭5人圍毆「手機折斷丟山谷」",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20250825/3021819.htm"
+    }
+   ],
+   "injured": 1
+  },
+  {
+   "id": "q-h20221209a",
+   "title": "台中花毯節30歲男遭虐「頭部重傷」棄屍公墓　2嫌落網",
+   "date": "2022-12-09",
+   "place": "新社",
+   "summary": "新社發生命案，一名男子遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中花毯節30歲男遭虐「頭部重傷」棄屍公墓 2嫌落網",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20221209/2397561.htm"
+    },
+    {
+     "title": "台中驚傳「殺人棄屍公墓」 30多歲男被虐爆頭慘死",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20221209/2397507.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220929a",
+   "title": "快訊／台中男失聯2小時「陳屍河床」！腹部中數刀倒臥雜草叢",
+   "date": "2022-09-29",
+   "place": "東區",
+   "summary": "東區發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中男失聯2小時「陳屍河床」！腹部中數刀倒臥雜草叢",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220929/2348445.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220802a",
+   "title": "台中清水街頭凌晨25人大亂鬥　18歲男遭砍喪命！",
+   "date": "2022-08-02",
+   "place": "清水",
+   "summary": "清水發生命案，一名男子遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中清水街頭凌晨25人大亂鬥 18歲男遭砍喪命！",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220802/2307112.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220725a",
+   "title": "快訊／台中滷味攤老闆遭3槍爆頭不治 警曝2嫌犯案動機",
+   "date": "2022-07-25",
+   "place": "潭子",
+   "summary": "潭子發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中滷味攤老闆遭3槍爆頭不治 警曝2嫌犯案動機",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220725/2301291.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220623a",
+   "title": "快訊／吃早餐慘丟命！台中第二市場名滷肉飯店鬥毆 男活活遭打死",
+   "date": "2022-06-23",
+   "place": "台中",
+   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／吃早餐慘丟命！台中第二市場名滷肉飯店鬥毆 男活活遭打死",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220623/2278977.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220613a",
+   "title": "台中男疑債務糾紛遭私刑活活打死 2嫌無保請回檢方提抗告",
+   "date": "2022-06-13",
+   "place": "台中",
+   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中男疑債務糾紛遭私刑活活打死 2嫌無保請回檢方提抗告",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220613/2271961.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220417a",
+   "title": "台中男刺死外送員！報警喊「我殺人了」…鄰居：他吃政府飯好幾年",
+   "date": "2022-04-17",
+   "place": "太平",
+   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中男刺死外送員！報警喊「我殺人了」…鄰居：他吃政府飯好幾年",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220417/2231827.htm"
+    },
+    {
+     "title": "台中男1刀刺死鄰居：我殺人了！ 疑一句話動殺機",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220417/2231403.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220416a",
+   "title": "台中晚間驚傳兇殺案　1人遭刺送醫不治",
+   "date": "2022-04-16",
+   "place": "太平",
+   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中晚間驚傳兇殺案 1人遭刺送醫不治",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220416/2231322.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220404a",
+   "title": "台中38歲男想認識她16歲女兒 悍母氣炸撂乾弟把他活活打死",
+   "date": "2022-04-04",
+   "place": "大里",
+   "summary": "大里發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中38歲男想認識她16歲女兒 悍母氣炸撂乾弟把他活活打死",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220404/2222419.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220331a",
+   "title": "快訊／台中殘障公廁驚見女屍！身中多刀血流滿地 警封鎖調查",
+   "date": "2022-03-31",
+   "place": "台中",
+   "summary": "台中發生命案，一名女子遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中殘障公廁驚見女屍！身中多刀血流滿地 警封鎖調查",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220331/2220031.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220126a",
+   "title": "行兇畫面曝！台中槍手突起身亮槍抵友頭　他下秒癱軟倒地亡",
+   "date": "2022-01-26",
+   "place": "東區",
+   "summary": "東區發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "行兇畫面曝！台中槍手突起身亮槍抵友頭 他下秒癱軟倒地亡",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220126/2178834.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20220126b",
+   "title": "長期遭欺壓+債務糾紛　台中男2槍擊斃大哥！3小時就落網",
+   "date": "2022-01-26",
+   "place": "東區",
+   "summary": "東區發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "長期遭欺壓+債務糾紛　台中男2槍擊斃大哥！3小時就落網",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220126/2178795.htm"
+    },
+    {
+     "title": "台中驚悚槍擊案 死者胞弟、同居人駁斥「小弟殺大哥」：他亂講！",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220127/2179602.htm"
+    },
+    {
+     "title": "快訊／台中槍擊案男遭爆頭亡！ 逃逸殺手宣稱要投案但未現身",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220126/2178574.htm"
+    },
+    {
+     "title": "超商外遭開槍爆頭！台中男送醫不治 槍手步行逃逸警追緝中",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220126/2178548.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20211029a",
+   "title": "大甲派遣粗工遭老闆娘等11人押往山區虐殺",
+   "date": "2021-10-29",
+   "place": "大甲",
+   "summary": "大甲一名派遣粗工，被承包老闆娘與多名同事押上車載往外埔山區以棍棒毆打，運往彰化途中身亡；警方查獲時嫌犯仍與遺體同處一室，8人收押。",
+   "sources": [
+    {
+     "title": "台中粗工男到班首日被虐死　母親悲痛點出原因　蛇蠍闆娘5萬元交保",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20211030/2113044.htm"
+    },
+    {
+     "title": "台中粗工悲慘身世曝！蛇蠍闆娘「糾眾虐殺」　監視器拍下最後一餐",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20211030/2112931.htm"
+    },
+    {
+     "title": "獨／台中20歲粗工遭亂棒虐殺！最後1嫌落網收押　阿姨淚曝殺機",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20211102/2114685.htm"
+    },
+    {
+     "title": "台中22歲男遭虐殺！老闆娘教唆兒子犯案 3女在遺體旁滑手機",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20211029/2112561.htm"
+    },
+    {
+     "title": "台中男遭虐殺！老闆娘教唆員工犯案3女遺體旁淡定滑手機",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1019328"
+    },
+    {
+     "title": "22歲男慘遭闆娘母子「破頭斷魂」！警破門驚見3女圍屍體旁 ...",
+     "outlet": "中天新聞網",
+     "url": "https://ctinews.com/news/items/q9WPpLYmWm"
+    },
+    {
+     "title": "台中20歲男遭10人虐殺老闆娘教唆原因曝光",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD20%E6%AD%B2%E7%94%B7%E9%81%AD10%E4%BA%BA%E8%99%90%E6%AE%BA-%E8%80%81%E9%97%86%E5%A8%98%E6%95%99%E5%94%86%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-125100388.html"
+    },
+    {
+     "title": "闆娘教唆9人圍毆！台中男上班首日被逼喝尿、活活打死 殘暴下場曝",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20220920/2341705.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20210714a",
+   "title": "西屯人力仲介宿舍 男子酒後持刀殺害同事",
+   "date": "2021-07-14",
+   "place": "西屯",
+   "summary": "西屯一處人力仲介宿舍，兩名臨時工酒後起衝突，一人持刀攻擊另一人致死，行兇後持刀與警方對峙遭制伏。",
+   "sources": [
+    {
+     "title": "台中醉男揮刀殺同事！5月就曾遭警逮捕　臉書「血腥留言」曝光",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210715/2031506.htm"
+    },
+    {
+     "title": "影／持刀對峙警狂吼「救命」！台中醉男刺殺同事⋯清醒喊：被下符咒",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210715/2031164.htm"
+    },
+    {
+     "title": "快訊／台中命案！男子酒後刺殺同事濺血　持刀跟警對峙",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210715/2031112.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20210506a",
+   "title": "11刀砍死好友！台中男「扮目擊者」報警…1原因認了殺人：睡不著",
+   "date": "2021-05-06",
+   "place": "東勢",
+   "summary": "東勢發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "11刀砍死好友！台中男「扮目擊者」報警…1原因認了殺人：睡不著",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210506/1975467.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20210214a",
+   "title": "初三台中爆命案！白車留驚悚血掌印 男胸中2刀倒臥路旁命危",
+   "date": "2021-02-14",
+   "place": "北屯",
+   "summary": "北屯發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／雪白車身悚留「血掌印」！台中男身中2刀亡 警研判輕生",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210214/1919529.htm"
+    },
+    {
+     "title": "初三台中爆命案！白車留驚悚血掌印 男胸中2刀倒臥路旁命危",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/LoLaMM"
+    },
+    {
+     "title": "台中男胸中2刀身亡 身旁白車驚現血掌印 警研判輕生",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20210214000419-260402"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20210213a",
+   "title": "台中角頭遭刺4刀斃命！警逮2嫌到案　推稱：只開車、沒動手",
+   "date": "2021-02-13",
+   "place": "南屯",
+   "summary": "南屯發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中角頭遭刺4刀斃命！警逮2嫌到案　推稱：只開車、沒動手",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210213/1919440.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20210213b",
+   "title": "快訊／台中初二賭博兇殺！清晨亂刀砍1男 臟器外露濺血亡",
+   "date": "2021-02-13",
+   "place": "南屯",
+   "summary": "南屯發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中初二賭博兇殺！清晨亂刀砍1男 臟器外露濺血亡",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210213/1919294.htm"
+    },
+    {
+     "title": "大年初二賭博釀殺機！台中男清晨遭刺「臟器外露」爆血亡",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%A4%A7%E5%B9%B4%E5%88%9D%E4%BA%8C%E8%B3%AD%E5%8D%9A%E9%87%80%E6%AE%BA%E6%A9%9F-%E5%8F%B0%E4%B8%AD%E7%94%B7%E6%B8%85%E6%99%A8%E9%81%AD%E5%88%BA-%E8%87%9F%E5%99%A8%E5%A4%96%E9%9C%B2-%E7%88%86%E8%A1%80%E4%BA%A1-004053993.html"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20210201a",
+   "title": "台中「浴血球場」狂射11槍互毆！　「撂6打9」慘遭反擊1死5傷",
+   "date": "2021-02-01",
+   "place": "大雅",
+   "summary": "大雅發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中「浴血球場」狂射11槍互毆！ 「撂6打9」慘遭反擊1死5傷",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210201/1912174.htm"
+    },
+    {
+     "title": "台中6打9槍戰遭反殺1死5傷 疑「球組仔」簽賭欠債",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210202/1912237.htm"
+    },
+    {
+     "title": "台中「浴血球場」狂射11槍互毆！ 「撂6打9」慘遭反擊1死5傷",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210202/1912174.htm"
+    },
+    {
+     "title": "台中浴血球場！6打9狂開11槍 慘遭反擊釀1死5傷",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%B5%B4%E8%A1%80%E7%90%83%E5%A0%B4-6%E6%89%939%E7%8B%82%E9%96%8B11%E6%A7%8D-%E6%85%98%E9%81%AD%E5%8F%8D%E6%93%8A%E9%87%801%E6%AD%BB5%E5%82%B7-011600748.html"
+    },
+    {
+     "title": "撂6人打9人-鐵皮籃球場鬥毆濺血-1死5傷-中視新聞-20210202 - 中視全球資訊網",
+     "outlet": "ctv.com.tw",
+     "url": "https://www.ctv.com.tw/Article/%E6%92%826%E4%BA%BA%E6%89%939%E4%BA%BA-%E9%90%B5%E7%9A%AE%E7%B1%83%E7%90%83%E5%A0%B4%E9%AC%A5%E6%AF%86%E6%BF%BA%E8%A1%80-1%E6%AD%BB5%E5%82%B7-%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9E-20210202"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20210126a",
+   "title": "不甘酒後被毆打　台中女燒死男街友…跑8公里外報案",
+   "date": "2021-01-26",
+   "place": "太平",
+   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "不甘酒後被毆打 台中女燒死男街友…跑8公里外報案",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20210126/1907830.htm"
+    },
+    {
+     "title": "狠燒死街友逃8公里報案 台中女見「悽慘死狀」才認罪",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/LenkLz"
+    },
+    {
+     "title": "狠燒死街友逃8公里報案 台中女見「悽慘死狀」才認罪",
+     "outlet": "TVBS",
+     "url": "https://news.tvbs.com.tw/local/1455099"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20200906a",
+   "title": "酒店放哨追債！台中5煞強擄2男山區虐打1死1殘　索命防火巷曝光",
+   "date": "2020-09-06",
+   "place": "南屯",
+   "summary": "南屯發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "酒店放哨追債！台中5煞強擄2男山區虐打1死1殘 索命防火巷曝光",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20200906/1802558.htm"
+    },
+    {
+     "title": "快訊／台中2男踏出金錢豹…遭群煞擄走痛毆！1人慘死、另1人遭丟包",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20200906/1802461.htm"
+    },
+    {
+     "title": "快訊／台中2男踏出金錢豹…遭群煞擄走痛毆！1人慘死、另1人遭丟包",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/3YZgQv"
+    },
+    {
+     "title": "快訊／台中2男踏出金錢豹遭擄走 載到南投群毆1死1傷",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/225686"
+    },
+    {
+     "title": "殘虐討債1死1殘！中警聲明5煞未強擄 金錢豹：無異狀會配合調查",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20200906/1802680.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20200503a",
+   "title": "台中菜農遭砍9刀噴血慘死！警方調查逆轉「報案人涉重嫌」…弟弟：他有欠債",
+   "date": "2020-05-03",
+   "place": "東勢",
+   "summary": "東勢發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中菜農遭砍9刀噴血慘死！警方調查逆轉「報案人涉重嫌」…弟弟：他有欠債",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20200503/1705745.htm"
+    },
+    {
+     "title": "台中雞農遭砍9刀慘死 弟弟曝內幕",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/6lajDB"
+    },
+    {
+     "title": "台中雞農遭砍9刀斃命！「報案人」涉重嫌 檢今將聲請羈押",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/736497"
+    },
+    {
+     "title": "台中雞農遭砍9刀慘死 弟弟曝內幕",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E9%9B%9E%E8%BE%B2%E9%81%AD%E7%A0%8D9%E5%88%80%E6%85%98%E6%AD%BB-%E5%BC%9F%E5%BC%9F%E6%9B%9D%E5%85%A7%E5%B9%95-025015896.html"
+    },
+    {
+     "title": "雞農慘死菜園 報案友人身染血涉重嫌",
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/49136/"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20200429a",
+   "title": "台中牙醫保護員工遭刺殺…「9cm刀整把刺入」慘死！兇手爸只願拿一間房賠",
+   "date": "2020-04-29",
+   "place": "南區",
+   "summary": "南區發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中牙醫保護員工遭刺殺…「9cm刀整把刺入」慘死！兇手爸只願拿一間房賠",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20200429/1702921.htm"
+    },
+    {
+     "title": "台中牙醫護員工遭「9cm刀整把刺入」慘死 兇手父「多筆房產」只願拿一間賠",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%89%99%E9%86%AB%E8%AD%B7%E5%93%A1%E5%B7%A5%E9%81%AD-9cm%E5%88%80%E6%95%B4%E6%8A%8A%E5%88%BA%E5%85%A5-%E6%85%98%E6%AD%BB-%E5%85%87%E6%89%8B%E7%88%B6-%E5%A4%9A%E7%AD%86%E6%88%BF%E7%94%A2-070547042.html"
+    },
+    {
+     "title": "台中牙醫遭砍亡凶嫌逃死！遺孀悲痛陳情總統 蔡英文親筆回信了",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20200513/1712843.htm"
+    },
+    {
+     "title": "牙醫遭刺死案遺孀陳情 總統親筆回信允改進司法制度",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/firstnews/202005135002.aspx"
+    },
+    {
+     "title": "台中牙醫遭砍喪命…遺孀陳情 蔡英文親筆回信！",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E4%B8%AD%E7%89%99%E9%86%AB%E9%81%AD%E7%A0%8D%E5%96%AA%E5%91%BD-%E9%81%BA%E5%AD%80%E9%99%B3%E6%83%85-%E8%94%A1%E8%8B%B1%E6%96%87%E8%A6%AA%E7%AD%86%E5%9B%9E%E4%BF%A1-013710426.html"
+    },
+    {
+     "title": "台中牙醫被殺兇嫌逃死蔡英文親筆回信家屬承諾改進司法制度",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v2/amp/article/mV2mKn"
+    },
+    {
+     "title": "台中牙醫遭亂刀砍死！遺孀質疑司法輕縱精障殺人犯：盼司法做出改革",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20200511/1711839.htm"
+    },
+    {
+     "title": "精障殺人犯輕縱？ 牙醫遺孀︰司法天平向殺人犯傾斜政府應 ...",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/3162066"
+    },
+    {
+     "title": "台中牙醫遭砍殺身亡 遺孀盼司法改革",
+     "outlet": "中天新聞網",
+     "url": "https://ctinews.com/news/items/bKxrz6OAx9"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20191125a",
+   "title": "快訊／台中強盜殺人！約交易天珠 3匪狠殺劫貨藝品商慘死...警1小時抓4嫌",
+   "date": "2019-11-25",
+   "place": "北屯",
+   "summary": "北屯發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中強盜殺人！約交易天珠 3匪狠殺劫貨藝品商慘死...警1小時抓4嫌",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20191125/1587753.htm"
+    },
+    {
+     "title": "3匪當街搶天珠藝品商慘死 警1小時內逮人",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20191125soc018"
+    },
+    {
+     "title": "影／台中天珠藝品商遭劫殺！血染白車 兇嫌「藏新鐵鏟」疑預謀殺人+載到山區埋屍",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20191126/1588451.htm"
+    },
+    {
+     "title": "搶天珠殺珠寶商 4嫌落網車內藏新鐵鏟",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/1652Q9"
+    },
+    {
+     "title": "搶天珠殺珠寶商 4嫌落網車內藏新鐵鏟",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E6%90%B6%E5%A4%A9%E7%8F%A0%E6%AE%BA%E7%8F%A0%E5%AF%B6%E5%95%86-4%E5%AB%8C%E8%90%BD%E7%B6%B2%E8%BB%8A%E5%85%A7%E8%97%8F%E6%96%B0%E9%90%B5%E9%8F%9F-160705474.html"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20191024a",
+   "title": "醉友「不顧反對」挑逗摸摸發出聲！台中男氣炸打死他　遺體旁激戰女友",
+   "date": "2019-10-24",
+   "place": "台中",
+   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "醉友「不顧反對」挑逗摸摸發出聲！台中男氣炸打死他 遺體旁激戰女友",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20191024/1563950.htm"
+    },
+    {
+     "title": "友挑逗摸摸「發出嗯啊聲」！台中男氣炸打死他 遺體旁激戰女友",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/wj591E"
+    },
+    {
+     "title": "友挑逗摸摸「發出嗯啊聲」！台中男氣炸打死他 遺體旁激戰女友",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%8B%E6%8C%91%E9%80%97%E6%91%B8%E6%91%B8-%E7%99%BC%E5%87%BA%E5%97%AF%E5%95%8A%E8%81%B2-%E5%8F%B0%E4%B8%AD%E7%94%B7%E6%B0%A3%E7%82%B8%E6%89%93%E6%AD%BB%E4%BB%96-%E9%81%BA%E9%AB%94%E6%97%81%E6%BF%80%E6%88%B0%E5%A5%B3%E5%8F%8B-104238590.html"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20190728b",
+   "title": "台中男開賓士路上猛開3槍！警4小追上「包圍槍戰」…他當場斃命",
+   "date": "2019-07-28",
+   "place": "太平",
+   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "快訊／台中男開賓士路上猛開3槍！警4小追上「包圍槍戰」…他當場斃命",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190728/1500522.htm"
+    },
+    {
+     "title": "台中》盧稱太平槍擊是個案 市民狠批治安差",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/paper/1306821"
+    },
+    {
+     "title": "太平槍擊案》檢方相驗︰自戕或被擊斃須進一步解剖",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2867221"
+    },
+    {
+     "title": "太平槍擊案 投檢相驗嫌犯判自戕",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/paper/1307134"
+    },
+    {
+     "title": "【太平槍擊案】嫌犯起底「道上孤鳥」單親爸 檢警相驗飲彈自戕",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%A4%AA%E5%B9%B3%E6%A7%8D%E6%93%8A%E6%A1%88-%E5%AB%8C%E7%8A%AF%E8%B5%B7%E5%BA%95-%E9%81%93%E4%B8%8A%E5%AD%A4%E9%B3%A5-%E5%96%AE%E8%A6%AA%E7%88%B8-%E6%AA%A2%E8%AD%A6%E7%9B%B8%E9%A9%97%E9%A3%B2%E5%BD%88%E8%87%AA%E6%88%95-093743269.html"
+    },
+    {
+     "title": "太平槍擊案》專案小組透露︰傷口小初步研判是自戕",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2867239"
+    },
+    {
+     "title": "自由時報報導",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2866863"
+    },
+    {
+     "title": "台中賓士男視訊淚求幫照顧雙胞胎女兒　開3槍逃4小時包圍戰中斃命",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190729/1500550.htm"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20190518a",
+   "title": "台中沙鹿歹徒持槍闖茶館！1男身中多槍身亡　用餐夫妻無辜受波及送醫",
+   "date": "2019-05-18",
+   "place": "沙鹿",
+   "summary": "沙鹿一處茶館發生槍擊，一名男子中彈身亡，另有 2 人受傷。",
+   "sources": [
+    {
+     "title": "快訊／台中沙鹿歹徒持槍闖茶館！1男身中多槍身亡 用餐夫妻無辜受波及送醫",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190518/1447465.htm"
+    },
+    {
+     "title": "步槍掃射茶館 10槍斃1男",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/focus/paper/1289710"
+    },
+    {
+     "title": "沙鹿茶館命案建物急拆光！ 民俗學者：曝曬淨地",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2906434"
+    },
+    {
+     "title": "沙鹿風大茶館槍擊命案後拆光「曬地」 民俗專家曝原因：只有凶宅沒有凶地",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/3RNLjP"
+    },
+    {
+     "title": "沙鹿槍擊命案！地主急拆凶宅茶館 民俗專家：曬地除煞慰靈",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/597569"
+    },
+    {
+     "title": "沙鹿茶館槍擊案 建物拆成停車場 | 中華日報|中華新聞雲",
+     "outlet": "中華日報",
+     "url": "https://www.cdns.com.tw/articles/5721"
+    },
+    {
+     "title": "沙鹿風大茶館槍擊命案後拆光「曬地」 民俗專家曝原因：只有凶宅沒有凶地",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190905/1529029.htm"
+    },
+    {
+     "title": "沙鹿槍擊命案共犯僅17歲 警：猶如狙殺翁奇楠「少年殺手」翻版",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2800757"
+    },
+    {
+     "title": "沙鹿槍擊死者起底！與槍手關係是「兒時玩伴」 還曾一起行騙",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190522/1449994.htm"
+    },
+    {
+     "title": "茶館命案史男身上彈孔累累 中檢動用X光偵防車協助解剖",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2797427"
+    },
+    {
+     "title": "沙鹿茶館「長短槍狂轟奪1命」　檢出動X光車相驗「清點中彈數」",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190521/1449589.htm"
+    },
+    {
+     "title": "看準警不會臨檢茶館 雙煞大白天當眾掃射",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/paper/1289648"
+    },
+    {
+     "title": "沙鹿死神畫面曝！槍手行兇僅1分鐘 短褲女驚呆、路人躲變電箱",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190519/1448022.htm"
+    },
+    {
+     "title": "1顆子彈打中心臟！沙鹿茶館恐怖槍擊案相驗 2煞猛轟死者下半身",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190519/1447911.htm"
+    },
+    {
+     "title": "沙鹿茶館驚傳行刑式槍擊命案 資深警：宛如耕讀園翻版",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2794539"
+    },
+    {
+     "title": "沙鹿茶館掃射槍擊命案 警尋獲接應2嫌逃逸車輛",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2794510"
+    },
+    {
+     "title": "沙鹿茶館命案 主嫌疑欠死者百餘萬債務惹殺機",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2795929"
+    },
+    {
+     "title": "茶館命案 槍手是死者童年玩伴",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/paper/1289851"
+    },
+    {
+     "title": "台中茶館槍擊案 警方尋獲疑似作案車輛",
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/201905180171.aspx"
+    },
+    {
+     "title": "台中茶館槍擊案釀1死2傷 歹徒逃逸後燒車滅證 | 風大茶館 | 沙鹿 | 新唐人电视台",
+     "outlet": "新唐人",
+     "url": "https://www.ntdtv.com/b5/2019/05/18/a102581601.html"
+    },
+    {
+     "title": "雙煞持槍闖茶館瘋狂掃射 轟斃1男波及1對夫婦",
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20190518001421-260402"
+    },
+    {
+     "title": "茶館槍擊命案／死者滿身彈孔 兇嫌疑持「烏茲衝鋒槍」掃射",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/544597"
+    },
+    {
+     "title": "沙鹿茶館槍擊命案 共犯「年僅16歲」警追藏鏡人",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E6%B2%99%E9%B9%BF%E8%8C%B6%E9%A4%A8%E6%A7%8D%E6%93%8A%E5%91%BD%E6%A1%88-%E5%85%B1%E7%8A%AF-%E5%B9%B4%E5%83%8516%E6%AD%B2-%E8%AD%A6%E8%BF%BD%E8%97%8F%E9%8F%A1%E4%BA%BA-025742553.html"
+    },
+    {
+     "title": "沙鹿茶館槍擊案1死2傷 警方鎖定「2槍手認識死者」並予境管",
+     "outlet": "ETtoday",
+     "url": "https://www.ettoday.net/news/20190518/1447688.htm"
+    },
+    {
+     "title": "黑道處死行動 疑用M4A1突擊步槍逞凶",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/paper/1289650"
+    },
+    {
+     "title": "黑道處死行動疑用M4A1突擊步槍逞凶",
+     "outlet": "自由時報",
+     "url": "https://features.ltn.com.tw/english/article/paper/1289650"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20190105a",
+   "title": "台中驚傳擄人撕票！ 救難隊員今早被發現埋屍公墓",
+   "date": "2019-01-05",
+   "place": "沙鹿",
+   "summary": "沙鹿發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中驚傳擄人撕票！ 救難隊員今早被發現埋屍公墓",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2662634"
+    },
+    {
+     "title": "台中驚傳擄人撕票！救難隊員遇難 埋屍南投公墓",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/480583"
+    },
+    {
+     "title": "台中傳擄人撕票！救難隊員遭埋屍公墓",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%82%B3%E6%93%84%E4%BA%BA%E6%92%95%E7%A5%A8-%E6%95%91%E9%9B%A3%E9%9A%8A%E5%93%A1%E9%81%AD%E5%9F%8B%E5%B1%8D%E5%85%AC%E5%A2%93-033043653.html"
+    },
+    {
+     "title": "台中民間救難隊員被擄走 南投第九公墓發現屍體",
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20190105soc002"
+    },
+    {
+     "title": "捲多角畸戀 運將被埋在公墓廢塚 涉案至少2人",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2663238"
+    },
+    {
+     "title": "運將捲多角畸戀 被拖去公墓廢塚埋了",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/paper/1259249"
+    },
+    {
+     "title": "賭城天天報_運將捲多角畸戀 被拖去公墓廢塚埋",
+     "outlet": "lvcdn.com",
+     "url": "https://www.lvcdn.com/news/taiwan/20190107/23118.html"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
+   ]
+  },
+  {
+   "id": "q-h20181226a",
+   "title": "台中機場槍殺案 警方鎖定蔡姓嫌犯追查",
+   "date": "2018-12-26",
+   "place": "太平",
+   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
+   "sources": [
+    {
+     "title": "台中機場槍殺案 警方鎖定蔡姓嫌犯追查",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2653741"
+    },
+    {
+     "title": "台中機場前行刑式槍擊案 兇嫌逃亡10天凌晨父親家中落網",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/2660422"
+    },
+    {
+     "title": "台中機場旁槍擊案 凶嫌跪別父親後投案",
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/paper/1258787"
+    },
+    {
+     "title": "台中機場前行刑式槍擊 凶嫌投案淚別父母",
+     "outlet": "Yahoo 新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%A9%9F%E5%A0%B4%E5%89%8D%E8%A1%8C%E5%88%91%E5%BC%8F%E6%A7%8D%E6%93%8A-%E5%87%B6%E5%AB%8C%E6%8A%95%E6%A1%88%E6%B7%9A%E5%88%A5%E7%88%B6%E6%AF%8D-105923721.html"
+    },
+    {
+     "title": "台中機場附近槍擊案嫌犯逃亡十天投案",
+     "outlet": "peponews.tw",
+     "url": "https://www.peponews.tw/2019/01/03/386/"
+    },
+    {
+     "title": "台中機場前行刑式槍擊凶嫌投案淚別父母",
+     "outlet": "民視新聞",
+     "url": "https://www.ftvnews.com.tw/news/detail/2019103C08M1"
+    },
+    {
+     "title": "台中機場旁行刑式槍擊殺人案 逃亡10天凶嫌落網",
+     "outlet": "Newtalk 新聞",
+     "url": "https://newtalk.tw/news/view/2019-01-03/189150"
+    },
+    {
+     "title": "台中機場前行刑式槍擊案 凶嫌3號凌晨落網",
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/146637"
+    },
+    {
+     "title": "行刑式開5槍斃命…台中機場槍擊案 兇嫌「堂弟」今晨落網",
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/479495"
+    },
+    {
+     "title": "台中機場前行刑式槍擊凶嫌投案淚別父母",
+     "outlet": "民視新聞",
+     "url": "https://finance.ftvnews.com.tw/news/detail/2019103C08M1"
+    },
+    {
+     "title": "影／台中機場外連開5槍奪命 「沙鹿槍手」躲10天父親家落網",
+     "outlet": "LINE TODAY（轉載）",
+     "url": "https://today.line.me/tw/v3/article/z0gJ27"
+    }
+   ],
+   "deaths": 1,
+   "fear": [
+    "G",
+    "D"
    ]
   }
  ]

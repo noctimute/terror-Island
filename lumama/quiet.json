@@ -1890,41 +1890,6 @@
    "deaths": 1
   },
   {
-   "id": "q-dm231",
-   "title": "台中驚悚命案 21歲男遭刀刺死",
-   "date": "2025-10-24",
-   "place": "大雅",
-   "summary": "大雅路邊發生命案，一名男子遇害身亡，警方偵辦中。",
-   "sources": [
-    {
-     "title": "台中驚悚命案 21歲男遭刀刺死",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E9%A9%9A%E6%82%9A%E5%91%BD%E6%A1%88-21%E6%AD%B2%E7%94%B7%E9%81%AD%E5%88%80%E5%88%BA%E6%AD%BB-081447637.html"
-    },
-    {
-     "title": "移工宿舍衝突釀命案！32歲越籍男持刀刺死同鄉遭羈押禁見",
-     "outlet": "CTWANT",
-     "url": "https://www.ctwant.com/article/453760/"
-    },
-    {
-     "title": "台中驚悚命案 21歲男遭刀刺死",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/GgzarOP"
-    },
-    {
-     "title": "台中驚悚命案 21歲男遭刀刺死 |",
-     "outlet": "太報",
-     "url": "https://www.taisounds.com/news/content/0/221356"
-    },
-    {
-     "title": "台中大雅移工命案 越籍男持刀砍死同鄉遭聲押禁見",
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7315/9095144"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-dm218",
    "title": "快訊／台中女陳屍地下室！全身僵硬死亡多時 女兒發現急報案",
    "date": "2025-10-03",
@@ -1940,21 +1905,6 @@
      "title": "台中科博館旁驚傳命案！5旬婦倒臥地下室 女兒發現報警",
      "outlet": "Yahoo 新聞",
      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%A7%91%E5%8D%9A%E9%A4%A8%E6%97%81%E9%A9%9A%E5%82%B3%E5%91%BD%E6%A1%88-5%E6%97%AC%E5%A9%A6%E5%80%92%E8%87%A5%E5%9C%B0%E4%B8%8B%E5%AE%A4-%E5%A5%B3%E5%85%92%E7%99%BC%E7%8F%BE%E5%A0%B1%E8%AD%A6-032900429.html"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-r202510a",
-   "title": "霧峰山區殺人棄屍 同事借款糾紛",
-   "date": "2025-10",
-   "place": "霧峰",
-   "summary": "霧峰一名男子涉嫌因借款糾紛殺害同事、棄屍山區產業道路，遺體被釣客聞屍臭發現。",
-   "sources": [
-    {
-     "title": "同事借25萬裝死！台中男狠綁、保鮮膜封眼 勒斃棄屍剩白骨",
-     "outlet": "TVBS",
-     "url": "https://news.tvbs.com.tw/local/3107644"
     }
    ],
    "deaths": 1
@@ -2125,21 +2075,6 @@
    "deaths": 1
   },
   {
-   "id": "q-r20250906a",
-   "title": "潭子街頭移工持刀殺人 1死",
-   "date": "2025-09-06",
-   "place": "潭子",
-   "summary": "潭子潭興路深夜發生街頭持刀殺人案，一名男子身亡，一名移工涉案。",
-   "sources": [
-    {
-     "title": "惡霸住院竟遭亂刀殺死「已回歸正常生活」家屬盼不要國審",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20260530/3174701.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-dm200",
    "title": "快訊／19歲基隆女南漂台中討生活！「失聯1天」陳屍套房…已有屍斑",
    "date": "2025-09-03",
@@ -2260,51 +2195,6 @@
      "title": "男子潭子石牌公園輕生 妻子趕到送醫仍不治",
      "outlet": "自由時報",
      "url": "https://news.ltn.com.tw/news/society/breakingnews/5147989"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-dm179",
-   "title": "快訊／埋伏超商外襲擊！台中57歲男手腳多處遭刺傷重不治 兇嫌落網",
-   "date": "2025-08-04",
-   "place": "豐原",
-   "summary": "豐原一處超商發生命案，一名男子遇害身亡，警方偵辦中。",
-   "sources": [
-    {
-     "title": "快訊／埋伏超商外襲擊！台中57歲男手腳多處遭刺傷重不治 兇嫌落網",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E8%B6%85%E5%95%86%E8%B3%BC%E7%89%A9%E9%81%AD%E5%9F%8B%E4%BC%8F%E6%94%BB%E6%93%8A-%E5%8F%B0%E4%B8%AD%E7%94%B7%E5%85%A8%E8%BA%AB%E5%88%BA%E5%82%B7%E5%91%BD%E5%8D%B1%E6%90%B6%E6%95%91%E4%B8%AD-%E8%AD%A6%E5%85%A8%E5%8A%9B%E8%BF%BD%E7%B7%9D%E5%85%87%E5%AB%8C-034600239.html"
-    },
-    {
-     "title": "魂斷超商！台中57歲男子結帳後遇刺 傷重不治",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/5131495"
-    },
-    {
-     "title": "台中57歲男超商購物被砍死 41歲凶嫌投案！控死者性騷女友",
-     "outlet": "壹蘋新聞網",
-     "url": "https://news.nextapple.com/local/20250804/CA885F33F00AB326943A1937DEC9E0C2"
-    },
-    {
-     "title": "快訊／豐原超商驚傳凶殺！57歲男遭埋伏猛刺身亡 砍人嫌犯自行投案",
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/story/20250804edi036"
-    },
-    {
-     "title": "快訊／豐原超商砍死啦啦隊女神老闆 主嫌收押禁見",
-     "outlet": "TVBS",
-     "url": "https://news.tvbs.com.tw/local/2951457"
-    },
-    {
-     "title": "「我剛在超商砍人了！」台中豐原超商爆命案 男行兇後自動投案 -",
-     "outlet": "上報",
-     "url": "https://www.upmedia.mg/tw/focus/society/236633"
-    },
-    {
-     "title": "台中豐原超商命案死者身分曝光！竟是啦啦隊女神河智媛、禹洙漢老闆",
-     "outlet": "Newtalk 新聞",
-     "url": "https://newtalk.tw/news/view/2025-08-04/985799"
     }
    ],
    "deaths": 1
@@ -2640,21 +2530,6 @@
      "title": "生活費靠啃老！台中兒竟為200元掐死母 冷血不送醫還拒認罪",
      "outlet": "TVBS",
      "url": "https://news.tvbs.com.tw/local/3137202"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-r202504b",
-   "title": "大雅男子向街友借火被拒 遭3人圍毆致死",
-   "date": "2025-04",
-   "place": "大雅",
-   "summary": "大雅一名男子酒後向街友借火點菸被拒，與友人3人圍毆該名街友致死。",
-   "sources": [
-    {
-     "title": "台中驚悚命案！街友拒借火點菸 遭3打1痛扁「求饒仍打死」",
-     "outlet": "TVBS",
-     "url": "https://news.tvbs.com.tw/local/2965553"
     }
    ],
    "deaths": 1
@@ -3399,21 +3274,6 @@
    "deaths": 1
   },
   {
-   "id": "q-r202412a",
-   "title": "大里金屬廠移工酒後持刀殺害同鄉室友",
-   "date": "2024-12",
-   "place": "大里",
-   "summary": "大里一家金屬製造廠，一名泰籍移工涉嫌酒後持刀殺害平時不睦的同鄉室友。",
-   "sources": [
-    {
-     "title": "新仇舊帳埋殺機！台中移工酒後狠捅同鄉室友 肝破裂大出血亡",
-     "outlet": "TVBS",
-     "url": "https://news.tvbs.com.tw/local/2852442"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-121",
    "title": "旱溪堤防 男子陳屍",
    "date": "2024-11-24",
@@ -3478,44 +3338,6 @@
     }
    ],
    "deaths": 1
-  },
-  {
-   "id": "q-dm67",
-   "title": "「打火機燒肛門」活活虐死！台中男領薪遭老闆囚禁虐殺…恐怖酷刑曝光",
-   "date": "2024-11-24",
-   "place": "梧棲",
-   "summary": "梧棲一處招待所發生命案，一名男子遇害身亡，警方偵辦中。",
-   "sources": [
-    {
-     "title": "「打火機燒肛門」活活虐死！台中男領薪遭老闆囚禁虐殺…恐怖酷刑曝光",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E6%89%93%E7%81%AB%E6%A9%9F%E7%87%92%E8%82%9B%E9%96%80-%E6%B4%BB%E6%B4%BB%E8%99%90%E6%AD%BB-%E5%8F%B0%E4%B8%AD%E7%94%B7%E9%A0%98%E8%96%AA%E9%81%AD%E8%80%81%E9%97%86%E5%9B%9A%E7%A6%81%E8%99%90%E6%AE%BA-%E6%81%90%E6%80%96%E9%85%B7%E5%88%91%E6%9B%9D%E5%85%89-061500930.html"
-    },
-    {
-     "title": "不滿員工討薪水！台中博弈老闆夥友燒他肛門、餵毒致死 下場曝光",
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7321/9657563"
-    },
-    {
-     "title": "台中男燒肛門、餵毒虐死討薪員工！喊冤辯稱「見他吸毒才教訓」",
-     "outlet": "NOWnews",
-     "url": "https://www.nownews.com/news/6764395"
-    },
-    {
-     "title": "台中男欠債沒還…被帶到住處「下半身遭凌虐」死了！現場7人全被逮",
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/5281968"
-    },
-    {
-     "title": "手腳上銬火燒肛門耳朵！博弈員工帶女友領薪...竟被老闆殘虐喪命",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20260729/3209517.htm"
-    }
-   ],
-   "deaths": 1,
-   "fear": [
-    "D"
-   ]
   },
   {
    "id": "q-r20241124a",
@@ -3763,39 +3585,6 @@
      "title": "獨居悲歌！台中7旬保全3日沒到班 陳屍房間「惡臭腐爛」",
      "outlet": "TVBS",
      "url": "https://news.tvbs.com.tw/local/2666464"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-106",
-   "title": "七期豪宅男子遭拘禁凌虐致死 主嫌一審判無期",
-   "date": "2024-10-20",
-   "place": "西屯",
-   "summary": "七期一處豪宅，一名男子因債務糾紛遭拘禁凌虐約 48 小時致死；3 人被羈押起訴，國民法庭一審判主嫌無期徒刑、2 名同夥 12 年與 13 年 6 月，可上訴。",
-   "fear": [
-    "D"
-   ],
-   "sources": [
-    {
-     "title": "台中七期重劃區命案！27歲男疑遭凌虐致死 全身多處瘀青",
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/story/20241020edi005"
-    },
-    {
-     "title": "台中七期豪宅驚傳命案 27歲男遇惡煞疑遭凌虐致死",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/4836450"
-    },
-    {
-     "title": "台中七期豪宅虐死27歲男 3煞收押、1未成年裁定收容",
-     "outlet": "中天新聞網",
-     "url": "https://ctinews.com/news/items/8knJd7Vdao"
-    },
-    {
-     "title": "台中七期豪宅虐殺案…狠以「十大酷刑」虐死人 男「抄佛經」無效判無期",
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7315/9255466"
     }
    ],
    "deaths": 1
@@ -4059,21 +3848,6 @@
    "deaths": 1
   },
   {
-   "id": "q-r20240923a",
-   "title": "霧峰討債衝突 1死1傷",
-   "date": "2024-09-23",
-   "place": "霧峰",
-   "summary": "霧峰一名男子遭兩人上門討債，持水果刀攻擊對方，造成1死1傷。",
-   "sources": [
-    {
-     "title": "差19歲姊弟戀鬧掰…2男幫討債「1死1傷」！32歲男遭反手上銬送醫",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20240923/2822003.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-r20240918a",
    "title": "逢甲商圈日租套房 男性住客陳屍",
    "date": "2024-09-18",
@@ -4084,26 +3858,6 @@
      "title": "陳屍日租套房 逢甲命案死者「29歲消防員」",
      "outlet": "太報",
      "url": "https://www.taisounds.com/news/content/96/148052"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-r20240911a",
-   "title": "西屯工業區情殺 男子持刀殺害移工",
-   "date": "2024-09-11",
-   "place": "西屯",
-   "summary": "西屯工業區一名男子疑不滿妻子與移工交往，涉嫌持刀殺害該名泰籍移工。",
-   "sources": [
-    {
-     "title": "台中爆情殺案！23歲嫩妻偷吃泰籍移工 綠帽夫一刀捅死小王",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%88%86%E6%83%85%E6%AE%BA%E6%A1%88-23%E6%AD%B2%E5%AB%A9%E5%A6%BB%E5%81%B7%E5%90%83%E6%B3%B0%E7%B1%8D%E7%A7%BB%E5%B7%A5-%E7%B6%A0%E5%B8%BD%E5%A4%AB-%E5%88%80%E6%8D%85%E6%AD%BB%E5%B0%8F%E7%8E%8B-045351787.html"
-    },
-    {
-     "title": "台中爆兇殺！外籍移工有女友還偷吃人妻 人夫怒持刀刺死他",
-     "outlet": "知新聞",
-     "url": "https://www.knews.com.tw/news/97493CAA10593BBB0401E96E47B3C28C"
     }
    ],
    "deaths": 1
@@ -4407,21 +4161,6 @@
      "title": "逢甲大學旁飯店驚傳命案！女子遲遲未退房⋯房務一看已死亡",
      "outlet": "三立新聞網",
      "url": "https://www.setn.com/news/1470964"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20240329a",
-   "title": "快訊／霧峰傳命案！30歲工人「腹部中1刀」慘死 同事行兇後投案",
-   "date": "2024-03-29",
-   "place": "霧峰",
-   "summary": "霧峰發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／霧峰傳命案！30歲工人「腹部中1刀」慘死 同事行兇後投案",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20240329/2709688.htm"
     }
    ],
    "deaths": 1
@@ -4882,26 +4621,6 @@
    "deaths": 2
   },
   {
-   "id": "q-h20230908a",
-   "title": "台中KTV凌晨「2人遭砍」！　18歲男大量失血送醫不治",
-   "date": "2023-09-08",
-   "place": "梧棲",
-   "summary": "梧棲發生命案，一名男子遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中18歲男幫出頭反遭砍死！3少年殺人罪轉送少年法庭",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20230908/2578659.htm"
-    },
-    {
-     "title": "快訊／台中KTV凌晨「2人遭砍」！ 18歲男大量失血送醫不治",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20230908/2578013.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20230904a",
    "title": "預計今天要回診...台中41歲男陳屍家中　鄰居聞惡臭報警",
    "date": "2023-09-04",
@@ -5262,26 +4981,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20221209a",
-   "title": "台中花毯節30歲男遭虐「頭部重傷」棄屍公墓　2嫌落網",
-   "date": "2022-12-09",
-   "place": "新社",
-   "summary": "新社發生命案，一名男子遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中花毯節30歲男遭虐「頭部重傷」棄屍公墓 2嫌落網",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20221209/2397561.htm"
-    },
-    {
-     "title": "台中驚傳「殺人棄屍公墓」 30多歲男被虐爆頭慘死",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20221209/2397507.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20221207a",
    "title": "成功嶺新訓中心新兵清晨無呼吸心跳 送醫不治",
    "date": "2022-12-07",
@@ -5612,21 +5311,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20220929a",
-   "title": "快訊／台中男失聯2小時「陳屍河床」！腹部中數刀倒臥雜草叢",
-   "date": "2022-09-29",
-   "place": "東區",
-   "summary": "東區發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中男失聯2小時「陳屍河床」！腹部中數刀倒臥雜草叢",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220929/2348445.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20220925a",
    "title": "台中女陳屍公寓浴室　友聯絡不上「報案破門」驚見遺體發黑",
    "date": "2022-09-25",
@@ -5672,21 +5356,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20220802a",
-   "title": "台中清水街頭凌晨25人大亂鬥　18歲男遭砍喪命！",
-   "date": "2022-08-02",
-   "place": "清水",
-   "summary": "清水發生命案，一名男子遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中清水街頭凌晨25人大亂鬥 18歲男遭砍喪命！",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220802/2307112.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20220729a",
    "title": "潭子滷味攤槍擊案嫌犯 陳屍太平山區",
    "date": "2022-07-29",
@@ -5702,21 +5371,6 @@
      "title": "潭子滷味攤槍擊案 兇手陳屍太平山區",
      "outlet": "news.st-media.com.tw",
      "url": "https://news.st-media.com.tw/news/17817"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20220725a",
-   "title": "快訊／台中滷味攤老闆遭3槍爆頭不治 警曝2嫌犯案動機",
-   "date": "2022-07-25",
-   "place": "潭子",
-   "summary": "潭子發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中滷味攤老闆遭3槍爆頭不治 警曝2嫌犯案動機",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220725/2301291.htm"
     }
    ],
    "deaths": 1
@@ -5782,36 +5436,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20220623a",
-   "title": "快訊／吃早餐慘丟命！台中第二市場名滷肉飯店鬥毆 男活活遭打死",
-   "date": "2022-06-23",
-   "place": "台中",
-   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／吃早餐慘丟命！台中第二市場名滷肉飯店鬥毆 男活活遭打死",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220623/2278977.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20220613a",
-   "title": "台中男疑債務糾紛遭私刑活活打死 2嫌無保請回檢方提抗告",
-   "date": "2022-06-13",
-   "place": "台中",
-   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中男疑債務糾紛遭私刑活活打死 2嫌無保請回檢方提抗告",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220613/2271961.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20220613b",
    "title": "快訊／台中堆高車司機慘被恐怖斷頭亡 勞檢處勒令停工開罰",
    "date": "2022-06-13",
@@ -5857,41 +5481,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20220417a",
-   "title": "台中男刺死外送員！報警喊「我殺人了」…鄰居：他吃政府飯好幾年",
-   "date": "2022-04-17",
-   "place": "太平",
-   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中男刺死外送員！報警喊「我殺人了」…鄰居：他吃政府飯好幾年",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220417/2231827.htm"
-    },
-    {
-     "title": "台中男1刀刺死鄰居：我殺人了！ 疑一句話動殺機",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220417/2231403.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20220416a",
-   "title": "台中晚間驚傳兇殺案　1人遭刺送醫不治",
-   "date": "2022-04-16",
-   "place": "太平",
-   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中晚間驚傳兇殺案 1人遭刺送醫不治",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220416/2231322.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20220411a",
    "title": "台中男裹白被單慘死 小40歲嫩妻狂說謊藏驚人隱情",
    "date": "2022-04-11",
@@ -5922,21 +5511,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20220404a",
-   "title": "台中38歲男想認識她16歲女兒 悍母氣炸撂乾弟把他活活打死",
-   "date": "2022-04-04",
-   "place": "大里",
-   "summary": "大里發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中38歲男想認識她16歲女兒 悍母氣炸撂乾弟把他活活打死",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220404/2222419.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20220401a",
    "title": "太平男要不到錢 持刀殺害母親",
    "date": "2022-04-01",
@@ -5947,21 +5521,6 @@
      "title": "要不到錢50刀砍死母親！自稱「國父」...台中啃老男被起訴",
      "outlet": "ETtoday",
      "url": "https://www.ettoday.net/news/20220606/2266741.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20220331a",
-   "title": "快訊／台中殘障公廁驚見女屍！身中多刀血流滿地 警封鎖調查",
-   "date": "2022-03-31",
-   "place": "台中",
-   "summary": "台中發生命案，一名女子遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中殘障公廁驚見女屍！身中多刀血流滿地 警封鎖調查",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220331/2220031.htm"
     }
    ],
    "deaths": 1
@@ -6202,51 +5761,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20220126a",
-   "title": "行兇畫面曝！台中槍手突起身亮槍抵友頭　他下秒癱軟倒地亡",
-   "date": "2022-01-26",
-   "place": "東區",
-   "summary": "東區發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "行兇畫面曝！台中槍手突起身亮槍抵友頭 他下秒癱軟倒地亡",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220126/2178834.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20220126b",
-   "title": "長期遭欺壓+債務糾紛　台中男2槍擊斃大哥！3小時就落網",
-   "date": "2022-01-26",
-   "place": "東區",
-   "summary": "東區發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "長期遭欺壓+債務糾紛　台中男2槍擊斃大哥！3小時就落網",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220126/2178795.htm"
-    },
-    {
-     "title": "台中驚悚槍擊案 死者胞弟、同居人駁斥「小弟殺大哥」：他亂講！",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220127/2179602.htm"
-    },
-    {
-     "title": "快訊／台中槍擊案男遭爆頭亡！ 逃逸殺手宣稱要投案但未現身",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220126/2178574.htm"
-    },
-    {
-     "title": "超商外遭開槍爆頭！台中男送醫不治 槍手步行逃逸警追緝中",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220126/2178548.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20211231a",
    "title": "丟包畫面曝！台中女遭弟刺殺　送醫途中猛滑落機車…慘被丟路邊亡",
    "date": "2021-12-31",
@@ -6382,56 +5896,6 @@
      "title": "打莫德納後同日死亡台中2男接種第二劑後雙雙不治",
      "outlet": "autos.yahoo.com.tw",
      "url": "https://autos.yahoo.com.tw/news/%E6%89%93%E8%8E%AB%E5%BE%B7%E7%B4%8D%E5%BE%8C%E5%90%8C%E6%97%A5%E6%AD%BB%E4%BA%A1-%E5%8F%B0%E4%B8%AD2%E7%94%B7%E6%8E%A5%E7%A8%AE%E7%AC%AC%E4%BA%8C%E5%8A%91%E5%BE%8C-%E9%9B%99%E9%9B%99%E4%B8%8D%E6%B2%BB-020243859.html"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20211029a",
-   "title": "大甲派遣粗工遭老闆娘等11人押往山區虐殺",
-   "date": "2021-10-29",
-   "place": "大甲",
-   "summary": "大甲一名派遣粗工，被承包老闆娘與多名同事押上車載往外埔山區以棍棒毆打，運往彰化途中身亡；警方查獲時嫌犯仍與遺體同處一室，8人收押。",
-   "sources": [
-    {
-     "title": "台中粗工男到班首日被虐死　母親悲痛點出原因　蛇蠍闆娘5萬元交保",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20211030/2113044.htm"
-    },
-    {
-     "title": "台中粗工悲慘身世曝！蛇蠍闆娘「糾眾虐殺」　監視器拍下最後一餐",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20211030/2112931.htm"
-    },
-    {
-     "title": "獨／台中20歲粗工遭亂棒虐殺！最後1嫌落網收押　阿姨淚曝殺機",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20211102/2114685.htm"
-    },
-    {
-     "title": "台中22歲男遭虐殺！老闆娘教唆兒子犯案 3女在遺體旁滑手機",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20211029/2112561.htm"
-    },
-    {
-     "title": "台中男遭虐殺！老闆娘教唆員工犯案3女遺體旁淡定滑手機",
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/1019328"
-    },
-    {
-     "title": "22歲男慘遭闆娘母子「破頭斷魂」！警破門驚見3女圍屍體旁 ...",
-     "outlet": "中天新聞網",
-     "url": "https://ctinews.com/news/items/q9WPpLYmWm"
-    },
-    {
-     "title": "台中20歲男遭10人虐殺老闆娘教唆原因曝光",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD20%E6%AD%B2%E7%94%B7%E9%81%AD10%E4%BA%BA%E8%99%90%E6%AE%BA-%E8%80%81%E9%97%86%E5%A8%98%E6%95%99%E5%94%86%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-125100388.html"
-    },
-    {
-     "title": "闆娘教唆9人圍毆！台中男上班首日被逼喝尿、活活打死 殘暴下場曝",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20220920/2341705.htm"
     }
    ],
    "deaths": 1
@@ -6872,31 +6336,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20210714a",
-   "title": "西屯人力仲介宿舍 男子酒後持刀殺害同事",
-   "date": "2021-07-14",
-   "place": "西屯",
-   "summary": "西屯一處人力仲介宿舍，兩名臨時工酒後起衝突，一人持刀攻擊另一人致死，行兇後持刀與警方對峙遭制伏。",
-   "sources": [
-    {
-     "title": "台中醉男揮刀殺同事！5月就曾遭警逮捕　臉書「血腥留言」曝光",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210715/2031506.htm"
-    },
-    {
-     "title": "影／持刀對峙警狂吼「救命」！台中醉男刺殺同事⋯清醒喊：被下符咒",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210715/2031164.htm"
-    },
-    {
-     "title": "快訊／台中命案！男子酒後刺殺同事濺血　持刀跟警對峙",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210715/2031112.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20210623a",
    "title": "台中疑遭虐死男童27日滿4歲 生父PO文泣：怎麼這麼殘忍對小孩子",
    "date": "2021-06-23",
@@ -7155,21 +6594,6 @@
     }
    ],
    "deaths": 3
-  },
-  {
-   "id": "q-h20210506a",
-   "title": "11刀砍死好友！台中男「扮目擊者」報警…1原因認了殺人：睡不著",
-   "date": "2021-05-06",
-   "place": "東勢",
-   "summary": "東勢發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "11刀砍死好友！台中男「扮目擊者」報警…1原因認了殺人：睡不著",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210506/1975467.htm"
-    }
-   ],
-   "deaths": 1
   },
   {
    "id": "q-h20210503a",
@@ -7682,66 +7106,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20210214a",
-   "title": "初三台中爆命案！白車留驚悚血掌印 男胸中2刀倒臥路旁命危",
-   "date": "2021-02-14",
-   "place": "北屯",
-   "summary": "北屯發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／雪白車身悚留「血掌印」！台中男身中2刀亡 警研判輕生",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210214/1919529.htm"
-    },
-    {
-     "title": "初三台中爆命案！白車留驚悚血掌印 男胸中2刀倒臥路旁命危",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/LoLaMM"
-    },
-    {
-     "title": "台中男胸中2刀身亡 身旁白車驚現血掌印 警研判輕生",
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20210214000419-260402"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20210213a",
-   "title": "台中角頭遭刺4刀斃命！警逮2嫌到案　推稱：只開車、沒動手",
-   "date": "2021-02-13",
-   "place": "南屯",
-   "summary": "南屯發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中角頭遭刺4刀斃命！警逮2嫌到案　推稱：只開車、沒動手",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210213/1919440.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20210213b",
-   "title": "快訊／台中初二賭博兇殺！清晨亂刀砍1男 臟器外露濺血亡",
-   "date": "2021-02-13",
-   "place": "南屯",
-   "summary": "南屯發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中初二賭博兇殺！清晨亂刀砍1男 臟器外露濺血亡",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210213/1919294.htm"
-    },
-    {
-     "title": "大年初二賭博釀殺機！台中男清晨遭刺「臟器外露」爆血亡",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%A4%A7%E5%B9%B4%E5%88%9D%E4%BA%8C%E8%B3%AD%E5%8D%9A%E9%87%80%E6%AE%BA%E6%A9%9F-%E5%8F%B0%E4%B8%AD%E7%94%B7%E6%B8%85%E6%99%A8%E9%81%AD%E5%88%BA-%E8%87%9F%E5%99%A8%E5%A4%96%E9%9C%B2-%E7%88%86%E8%A1%80%E4%BA%A1-004053993.html"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20210202a",
    "title": "遍地血跡！台中健身房23人大亂鬥1死6傷 警逮19人4人在逃",
    "date": "2021-02-02",
@@ -7762,66 +7126,6 @@
      "title": "台中槍擊械鬥1死6傷警方：疑健身房私人糾紛衍生23人大亂鬥",
      "outlet": "自由時報",
      "url": "https://news.ltn.com.tw/news/society/breakingnews/3429381"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20210201a",
-   "title": "台中「浴血球場」狂射11槍互毆！　「撂6打9」慘遭反擊1死5傷",
-   "date": "2021-02-01",
-   "place": "大雅",
-   "summary": "大雅發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中「浴血球場」狂射11槍互毆！ 「撂6打9」慘遭反擊1死5傷",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210201/1912174.htm"
-    },
-    {
-     "title": "台中6打9槍戰遭反殺1死5傷 疑「球組仔」簽賭欠債",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210202/1912237.htm"
-    },
-    {
-     "title": "台中「浴血球場」狂射11槍互毆！ 「撂6打9」慘遭反擊1死5傷",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210202/1912174.htm"
-    },
-    {
-     "title": "台中浴血球場！6打9狂開11槍 慘遭反擊釀1死5傷",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%B5%B4%E8%A1%80%E7%90%83%E5%A0%B4-6%E6%89%939%E7%8B%82%E9%96%8B11%E6%A7%8D-%E6%85%98%E9%81%AD%E5%8F%8D%E6%93%8A%E9%87%801%E6%AD%BB5%E5%82%B7-011600748.html"
-    },
-    {
-     "title": "撂6人打9人-鐵皮籃球場鬥毆濺血-1死5傷-中視新聞-20210202 - 中視全球資訊網",
-     "outlet": "ctv.com.tw",
-     "url": "https://www.ctv.com.tw/Article/%E6%92%826%E4%BA%BA%E6%89%939%E4%BA%BA-%E9%90%B5%E7%9A%AE%E7%B1%83%E7%90%83%E5%A0%B4%E9%AC%A5%E6%AF%86%E6%BF%BA%E8%A1%80-1%E6%AD%BB5%E5%82%B7-%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9E-20210202"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20210126a",
-   "title": "不甘酒後被毆打　台中女燒死男街友…跑8公里外報案",
-   "date": "2021-01-26",
-   "place": "太平",
-   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "不甘酒後被毆打 台中女燒死男街友…跑8公里外報案",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20210126/1907830.htm"
-    },
-    {
-     "title": "狠燒死街友逃8公里報案 台中女見「悽慘死狀」才認罪",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/LenkLz"
-    },
-    {
-     "title": "狠燒死街友逃8公里報案 台中女見「悽慘死狀」才認罪",
-     "outlet": "TVBS",
-     "url": "https://news.tvbs.com.tw/local/1455099"
     }
    ],
    "deaths": 1
@@ -8497,41 +7801,6 @@
    "deaths": 2
   },
   {
-   "id": "q-h20200906a",
-   "title": "酒店放哨追債！台中5煞強擄2男山區虐打1死1殘　索命防火巷曝光",
-   "date": "2020-09-06",
-   "place": "南屯",
-   "summary": "南屯發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "酒店放哨追債！台中5煞強擄2男山區虐打1死1殘 索命防火巷曝光",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20200906/1802558.htm"
-    },
-    {
-     "title": "快訊／台中2男踏出金錢豹…遭群煞擄走痛毆！1人慘死、另1人遭丟包",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20200906/1802461.htm"
-    },
-    {
-     "title": "快訊／台中2男踏出金錢豹…遭群煞擄走痛毆！1人慘死、另1人遭丟包",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/3YZgQv"
-    },
-    {
-     "title": "快訊／台中2男踏出金錢豹遭擄走 載到南投群毆1死1傷",
-     "outlet": "東森新聞",
-     "url": "https://news.ebc.net.tw/news/society/225686"
-    },
-    {
-     "title": "殘虐討債1死1殘！中警聲明5煞未強擄 金錢豹：無異狀會配合調查",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20200906/1802680.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20200903a",
    "title": "生日隔天被挖出！台中女童「塑膠袋包屍」慘死 警攻心防過程曝",
    "date": "2020-09-03",
@@ -8747,41 +8016,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20200503a",
-   "title": "台中菜農遭砍9刀噴血慘死！警方調查逆轉「報案人涉重嫌」…弟弟：他有欠債",
-   "date": "2020-05-03",
-   "place": "東勢",
-   "summary": "東勢發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中菜農遭砍9刀噴血慘死！警方調查逆轉「報案人涉重嫌」…弟弟：他有欠債",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20200503/1705745.htm"
-    },
-    {
-     "title": "台中雞農遭砍9刀慘死 弟弟曝內幕",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/6lajDB"
-    },
-    {
-     "title": "台中雞農遭砍9刀斃命！「報案人」涉重嫌 檢今將聲請羈押",
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/736497"
-    },
-    {
-     "title": "台中雞農遭砍9刀慘死 弟弟曝內幕",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E9%9B%9E%E8%BE%B2%E9%81%AD%E7%A0%8D9%E5%88%80%E6%85%98%E6%AD%BB-%E5%BC%9F%E5%BC%9F%E6%9B%9D%E5%85%A7%E5%B9%95-025015896.html"
-    },
-    {
-     "title": "雞農慘死菜園 報案友人身染血涉重嫌",
-     "outlet": "CTWANT",
-     "url": "https://www.ctwant.com/article/49136/"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20200430a",
    "title": "全家福照曝！沙鹿男殺妻1死1命危…2稚兒哭喊「媽媽」　她曾放閃：都你寵我",
    "date": "2020-04-30",
@@ -8797,61 +8031,6 @@
      "title": "沙鹿夫殺妻全家福曝光 妻臉書放閃 夫IG竟沒合照",
      "outlet": "LINE TODAY（轉載）",
      "url": "https://today.line.me/tw/v3/article/GLjXKY"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20200429a",
-   "title": "台中牙醫保護員工遭刺殺…「9cm刀整把刺入」慘死！兇手爸只願拿一間房賠",
-   "date": "2020-04-29",
-   "place": "南區",
-   "summary": "南區發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中牙醫保護員工遭刺殺…「9cm刀整把刺入」慘死！兇手爸只願拿一間房賠",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20200429/1702921.htm"
-    },
-    {
-     "title": "台中牙醫護員工遭「9cm刀整把刺入」慘死 兇手父「多筆房產」只願拿一間賠",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E7%89%99%E9%86%AB%E8%AD%B7%E5%93%A1%E5%B7%A5%E9%81%AD-9cm%E5%88%80%E6%95%B4%E6%8A%8A%E5%88%BA%E5%85%A5-%E6%85%98%E6%AD%BB-%E5%85%87%E6%89%8B%E7%88%B6-%E5%A4%9A%E7%AD%86%E6%88%BF%E7%94%A2-070547042.html"
-    },
-    {
-     "title": "台中牙醫遭砍亡凶嫌逃死！遺孀悲痛陳情總統 蔡英文親筆回信了",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20200513/1712843.htm"
-    },
-    {
-     "title": "牙醫遭刺死案遺孀陳情 總統親筆回信允改進司法制度",
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/firstnews/202005135002.aspx"
-    },
-    {
-     "title": "台中牙醫遭砍喪命…遺孀陳情 蔡英文親筆回信！",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E4%B8%AD%E7%89%99%E9%86%AB%E9%81%AD%E7%A0%8D%E5%96%AA%E5%91%BD-%E9%81%BA%E5%AD%80%E9%99%B3%E6%83%85-%E8%94%A1%E8%8B%B1%E6%96%87%E8%A6%AA%E7%AD%86%E5%9B%9E%E4%BF%A1-013710426.html"
-    },
-    {
-     "title": "台中牙醫被殺兇嫌逃死蔡英文親筆回信家屬承諾改進司法制度",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v2/amp/article/mV2mKn"
-    },
-    {
-     "title": "台中牙醫遭亂刀砍死！遺孀質疑司法輕縱精障殺人犯：盼司法做出改革",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20200511/1711839.htm"
-    },
-    {
-     "title": "精障殺人犯輕縱？ 牙醫遺孀︰司法天平向殺人犯傾斜政府應 ...",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/3162066"
-    },
-    {
-     "title": "台中牙醫遭砍殺身亡 遺孀盼司法改革",
-     "outlet": "中天新聞網",
-     "url": "https://ctinews.com/news/items/bKxrz6OAx9"
     }
    ],
    "deaths": 1
@@ -8917,41 +8096,6 @@
      "title": "【尋屍美魔女1】女兒夢到母「被壓在地上砍」 女經理恐遭分屍",
      "outlet": "CTWANT",
      "url": "https://www.ctwant.com/article/36245/"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20191125a",
-   "title": "快訊／台中強盜殺人！約交易天珠 3匪狠殺劫貨藝品商慘死...警1小時抓4嫌",
-   "date": "2019-11-25",
-   "place": "北屯",
-   "summary": "北屯發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中強盜殺人！約交易天珠 3匪狠殺劫貨藝品商慘死...警1小時抓4嫌",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20191125/1587753.htm"
-    },
-    {
-     "title": "3匪當街搶天珠藝品商慘死 警1小時內逮人",
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/story/20191125soc018"
-    },
-    {
-     "title": "影／台中天珠藝品商遭劫殺！血染白車 兇嫌「藏新鐵鏟」疑預謀殺人+載到山區埋屍",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20191126/1588451.htm"
-    },
-    {
-     "title": "搶天珠殺珠寶商 4嫌落網車內藏新鐵鏟",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/1652Q9"
-    },
-    {
-     "title": "搶天珠殺珠寶商 4嫌落網車內藏新鐵鏟",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E6%90%B6%E5%A4%A9%E7%8F%A0%E6%AE%BA%E7%8F%A0%E5%AF%B6%E5%95%86-4%E5%AB%8C%E8%90%BD%E7%B6%B2%E8%BB%8A%E5%85%A7%E8%97%8F%E6%96%B0%E9%90%B5%E9%8F%9F-160705474.html"
     }
    ],
    "deaths": 1
@@ -9332,31 +8476,6 @@
    "deaths": 3
   },
   {
-   "id": "q-h20191024a",
-   "title": "醉友「不顧反對」挑逗摸摸發出聲！台中男氣炸打死他　遺體旁激戰女友",
-   "date": "2019-10-24",
-   "place": "台中",
-   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "醉友「不顧反對」挑逗摸摸發出聲！台中男氣炸打死他 遺體旁激戰女友",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20191024/1563950.htm"
-    },
-    {
-     "title": "友挑逗摸摸「發出嗯啊聲」！台中男氣炸打死他 遺體旁激戰女友",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/wj591E"
-    },
-    {
-     "title": "友挑逗摸摸「發出嗯啊聲」！台中男氣炸打死他 遺體旁激戰女友",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%8B%E6%8C%91%E9%80%97%E6%91%B8%E6%91%B8-%E7%99%BC%E5%87%BA%E5%97%AF%E5%95%8A%E8%81%B2-%E5%8F%B0%E4%B8%AD%E7%94%B7%E6%B0%A3%E7%82%B8%E6%89%93%E6%AD%BB%E4%BB%96-%E9%81%BA%E9%AB%94%E6%97%81%E6%BF%80%E6%88%B0%E5%A5%B3%E5%8F%8B-104238590.html"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20191023a",
    "title": "潭子婦「頭部四肢全是傷」陳屍住處！　警帶回同住兒調查釐清",
    "date": "2019-10-23",
@@ -9567,56 +8686,6 @@
    "deaths": 1
   },
   {
-   "id": "q-h20190728b",
-   "title": "台中男開賓士路上猛開3槍！警4小追上「包圍槍戰」…他當場斃命",
-   "date": "2019-07-28",
-   "place": "太平",
-   "summary": "台中發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "快訊／台中男開賓士路上猛開3槍！警4小追上「包圍槍戰」…他當場斃命",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190728/1500522.htm"
-    },
-    {
-     "title": "台中》盧稱太平槍擊是個案 市民狠批治安差",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/paper/1306821"
-    },
-    {
-     "title": "太平槍擊案》檢方相驗︰自戕或被擊斃須進一步解剖",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2867221"
-    },
-    {
-     "title": "太平槍擊案 投檢相驗嫌犯判自戕",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/paper/1307134"
-    },
-    {
-     "title": "【太平槍擊案】嫌犯起底「道上孤鳥」單親爸 檢警相驗飲彈自戕",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%A4%AA%E5%B9%B3%E6%A7%8D%E6%93%8A%E6%A1%88-%E5%AB%8C%E7%8A%AF%E8%B5%B7%E5%BA%95-%E9%81%93%E4%B8%8A%E5%AD%A4%E9%B3%A5-%E5%96%AE%E8%A6%AA%E7%88%B8-%E6%AA%A2%E8%AD%A6%E7%9B%B8%E9%A9%97%E9%A3%B2%E5%BD%88%E8%87%AA%E6%88%95-093743269.html"
-    },
-    {
-     "title": "太平槍擊案》專案小組透露︰傷口小初步研判是自戕",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2867239"
-    },
-    {
-     "title": "自由時報報導",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2866863"
-    },
-    {
-     "title": "台中賓士男視訊淚求幫照顧雙胞胎女兒　開3槍逃4小時包圍戰中斃命",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190729/1500550.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
    "id": "q-h20190728c",
    "title": "早上出門即失聯 男子遺體晚間在台中港尋獲",
    "date": "2019-07-28",
@@ -9762,146 +8831,6 @@
      "title": "台中移工垂釣赫見「長髮紋眉女屍」 拔腿衝消防隊求援",
      "outlet": "ETtoday",
      "url": "https://www.ettoday.net/news/20190520/1448531.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20190518a",
-   "title": "台中沙鹿歹徒持槍闖茶館！1男身中多槍身亡　用餐夫妻無辜受波及送醫",
-   "date": "2019-05-18",
-   "place": "沙鹿",
-   "summary": "沙鹿一處茶館發生槍擊，一名男子中彈身亡，另有 2 人受傷。",
-   "sources": [
-    {
-     "title": "快訊／台中沙鹿歹徒持槍闖茶館！1男身中多槍身亡 用餐夫妻無辜受波及送醫",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190518/1447465.htm"
-    },
-    {
-     "title": "步槍掃射茶館 10槍斃1男",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/focus/paper/1289710"
-    },
-    {
-     "title": "沙鹿茶館命案建物急拆光！ 民俗學者：曝曬淨地",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2906434"
-    },
-    {
-     "title": "沙鹿風大茶館槍擊命案後拆光「曬地」 民俗專家曝原因：只有凶宅沒有凶地",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/3RNLjP"
-    },
-    {
-     "title": "沙鹿槍擊命案！地主急拆凶宅茶館 民俗專家：曬地除煞慰靈",
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/597569"
-    },
-    {
-     "title": "沙鹿茶館槍擊案 建物拆成停車場 | 中華日報|中華新聞雲",
-     "outlet": "中華日報",
-     "url": "https://www.cdns.com.tw/articles/5721"
-    },
-    {
-     "title": "沙鹿風大茶館槍擊命案後拆光「曬地」 民俗專家曝原因：只有凶宅沒有凶地",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190905/1529029.htm"
-    },
-    {
-     "title": "沙鹿槍擊命案共犯僅17歲 警：猶如狙殺翁奇楠「少年殺手」翻版",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2800757"
-    },
-    {
-     "title": "沙鹿槍擊死者起底！與槍手關係是「兒時玩伴」 還曾一起行騙",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190522/1449994.htm"
-    },
-    {
-     "title": "茶館命案史男身上彈孔累累 中檢動用X光偵防車協助解剖",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2797427"
-    },
-    {
-     "title": "沙鹿茶館「長短槍狂轟奪1命」　檢出動X光車相驗「清點中彈數」",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190521/1449589.htm"
-    },
-    {
-     "title": "看準警不會臨檢茶館 雙煞大白天當眾掃射",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/paper/1289648"
-    },
-    {
-     "title": "沙鹿死神畫面曝！槍手行兇僅1分鐘 短褲女驚呆、路人躲變電箱",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190519/1448022.htm"
-    },
-    {
-     "title": "1顆子彈打中心臟！沙鹿茶館恐怖槍擊案相驗 2煞猛轟死者下半身",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190519/1447911.htm"
-    },
-    {
-     "title": "沙鹿茶館驚傳行刑式槍擊命案 資深警：宛如耕讀園翻版",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2794539"
-    },
-    {
-     "title": "沙鹿茶館掃射槍擊命案 警尋獲接應2嫌逃逸車輛",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2794510"
-    },
-    {
-     "title": "沙鹿茶館命案 主嫌疑欠死者百餘萬債務惹殺機",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2795929"
-    },
-    {
-     "title": "茶館命案 槍手是死者童年玩伴",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/paper/1289851"
-    },
-    {
-     "title": "台中茶館槍擊案 警方尋獲疑似作案車輛",
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/asoc/201905180171.aspx"
-    },
-    {
-     "title": "台中茶館槍擊案釀1死2傷 歹徒逃逸後燒車滅證 | 風大茶館 | 沙鹿 | 新唐人电视台",
-     "outlet": "新唐人",
-     "url": "https://www.ntdtv.com/b5/2019/05/18/a102581601.html"
-    },
-    {
-     "title": "雙煞持槍闖茶館瘋狂掃射 轟斃1男波及1對夫婦",
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20190518001421-260402"
-    },
-    {
-     "title": "茶館槍擊命案／死者滿身彈孔 兇嫌疑持「烏茲衝鋒槍」掃射",
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/544597"
-    },
-    {
-     "title": "沙鹿茶館槍擊命案 共犯「年僅16歲」警追藏鏡人",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E6%B2%99%E9%B9%BF%E8%8C%B6%E9%A4%A8%E6%A7%8D%E6%93%8A%E5%91%BD%E6%A1%88-%E5%85%B1%E7%8A%AF-%E5%B9%B4%E5%83%8516%E6%AD%B2-%E8%AD%A6%E8%BF%BD%E8%97%8F%E9%8F%A1%E4%BA%BA-025742553.html"
-    },
-    {
-     "title": "沙鹿茶館槍擊案1死2傷 警方鎖定「2槍手認識死者」並予境管",
-     "outlet": "ETtoday",
-     "url": "https://www.ettoday.net/news/20190518/1447688.htm"
-    },
-    {
-     "title": "黑道處死行動 疑用M4A1突擊步槍逞凶",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/paper/1289650"
-    },
-    {
-     "title": "黑道處死行動疑用M4A1突擊步槍逞凶",
-     "outlet": "自由時報",
-     "url": "https://features.ltn.com.tw/english/article/paper/1289650"
     }
    ],
    "deaths": 1
@@ -10382,116 +9311,6 @@
      "title": "快訊／台中清水1男疑摩鐵「開槍自盡」亡 事故原因待釐清",
      "outlet": "ETtoday",
      "url": "https://www.ettoday.net/news/20190120/1361156.htm"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20190105a",
-   "title": "台中驚傳擄人撕票！ 救難隊員今早被發現埋屍公墓",
-   "date": "2019-01-05",
-   "place": "沙鹿",
-   "summary": "沙鹿發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中驚傳擄人撕票！ 救難隊員今早被發現埋屍公墓",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2662634"
-    },
-    {
-     "title": "台中驚傳擄人撕票！救難隊員遇難 埋屍南投公墓",
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/480583"
-    },
-    {
-     "title": "台中傳擄人撕票！救難隊員遭埋屍公墓",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E5%82%B3%E6%93%84%E4%BA%BA%E6%92%95%E7%A5%A8-%E6%95%91%E9%9B%A3%E9%9A%8A%E5%93%A1%E9%81%AD%E5%9F%8B%E5%B1%8D%E5%85%AC%E5%A2%93-033043653.html"
-    },
-    {
-     "title": "台中民間救難隊員被擄走 南投第九公墓發現屍體",
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/story/20190105soc002"
-    },
-    {
-     "title": "捲多角畸戀 運將被埋在公墓廢塚 涉案至少2人",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2663238"
-    },
-    {
-     "title": "運將捲多角畸戀 被拖去公墓廢塚埋了",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/paper/1259249"
-    },
-    {
-     "title": "賭城天天報_運將捲多角畸戀 被拖去公墓廢塚埋",
-     "outlet": "lvcdn.com",
-     "url": "https://www.lvcdn.com/news/taiwan/20190107/23118.html"
-    }
-   ],
-   "deaths": 1
-  },
-  {
-   "id": "q-h20181226a",
-   "title": "台中機場槍殺案 警方鎖定蔡姓嫌犯追查",
-   "date": "2018-12-26",
-   "place": "太平",
-   "summary": "太平發生命案，一人遇害身亡，警方偵辦。",
-   "sources": [
-    {
-     "title": "台中機場槍殺案 警方鎖定蔡姓嫌犯追查",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2653741"
-    },
-    {
-     "title": "台中機場前行刑式槍擊案 兇嫌逃亡10天凌晨父親家中落網",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/2660422"
-    },
-    {
-     "title": "台中機場旁槍擊案 凶嫌跪別父親後投案",
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/paper/1258787"
-    },
-    {
-     "title": "台中機場前行刑式槍擊 凶嫌投案淚別父母",
-     "outlet": "Yahoo 新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E6%A9%9F%E5%A0%B4%E5%89%8D%E8%A1%8C%E5%88%91%E5%BC%8F%E6%A7%8D%E6%93%8A-%E5%87%B6%E5%AB%8C%E6%8A%95%E6%A1%88%E6%B7%9A%E5%88%A5%E7%88%B6%E6%AF%8D-105923721.html"
-    },
-    {
-     "title": "台中機場附近槍擊案嫌犯逃亡十天投案",
-     "outlet": "peponews.tw",
-     "url": "https://www.peponews.tw/2019/01/03/386/"
-    },
-    {
-     "title": "台中機場前行刑式槍擊凶嫌投案淚別父母",
-     "outlet": "民視新聞",
-     "url": "https://www.ftvnews.com.tw/news/detail/2019103C08M1"
-    },
-    {
-     "title": "台中機場旁行刑式槍擊殺人案 逃亡10天凶嫌落網",
-     "outlet": "Newtalk 新聞",
-     "url": "https://newtalk.tw/news/view/2019-01-03/189150"
-    },
-    {
-     "title": "台中機場前行刑式槍擊案 凶嫌3號凌晨落網",
-     "outlet": "東森新聞",
-     "url": "https://news.ebc.net.tw/news/society/146637"
-    },
-    {
-     "title": "行刑式開5槍斃命…台中機場槍擊案 兇嫌「堂弟」今晨落網",
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/479495"
-    },
-    {
-     "title": "台中機場前行刑式槍擊凶嫌投案淚別父母",
-     "outlet": "民視新聞",
-     "url": "https://finance.ftvnews.com.tw/news/detail/2019103C08M1"
-    },
-    {
-     "title": "影／台中機場外連開5槍奪命 「沙鹿槍手」躲10天父親家落網",
-     "outlet": "LINE TODAY（轉載）",
-     "url": "https://today.line.me/tw/v3/article/z0gJ27"
     }
    ],
    "deaths": 1
