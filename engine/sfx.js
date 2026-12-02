@@ -160,6 +160,17 @@ const ISLAND = {
     noise({ dur: 0.8, vol: 0.14, type: "bandpass", freq: 3200, f1: 2600, q: 1.5 });
     for (const at of [0.95, 1.12]) tone({ type: "sine", f0: 150, f1: 90, at, dur: 0.12, vol: 0.25 });
   },
+  // 治安島: two bat thwacks, a windscreen shattering, then a police siren whooping past
+  order() {
+    for (const at of [0, 0.22]) {
+      tone({ type: "sine", f0: 180, f1: 70, at, dur: 0.1, vol: 0.3 });
+      noise({ at, dur: 0.05, vol: 0.2, type: "lowpass", freq: 900 });
+    }
+    noise({ at: 0.45, dur: 0.35, vol: 0.18, type: "highpass", freq: 4000 });
+    for (let i = 0; i < 6; i++) tone({ type: "triangle", f0: 2500 + Math.random() * 2500, at: 0.5 + Math.random() * 0.35, dur: 0.05, vol: 0.05 });
+    tone({ type: "sawtooth", f0: 650, f1: 1250, at: 0.9, dur: 0.45, vol: 0.05 });
+    tone({ type: "sawtooth", f0: 1250, f1: 650, at: 1.35, dur: 0.45, vol: 0.05 });
+  },
   // 火燒山島: brush crackling, a low whoosh of flame, then a helicopter's rotor thumping past
   dakeng() {
     for (let i = 0; i < 9; i++) noise({ at: Math.random() * 0.5, dur: 0.03, vol: 0.2, freq: 1500 + Math.random() * 3000, q: 6 });

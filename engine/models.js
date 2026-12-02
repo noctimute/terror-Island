@@ -1322,6 +1322,71 @@ export const MODELS = {
     return { mist: 3, mistY: 0.2 };
   },
 
+  // 治安島：a night street where a gang with baseball bats is smashing a car splashed with red paint, a shop's rolling
+  // shutter full of bullet holes, yellow police tape and a patrol car whose light bar never stops flashing
+  orderisle(p, rng) {
+    // the street with lane marks
+    p.box(0, 0.02, 0.45, 3.0, 0.03, 0.75, 0x34343a);
+    for (let i = 0; i < 6; i++) p.box(-1.25 + i * 0.5, 0.04, 0.45, 0.25, 0.01, 0.04, C.white);
+    // the shop: a concrete front with a grey rolling shutter, bullet holes, a dead sign
+    const sh = p.sub(-0.55, 0, -0.6);
+    sh.box(0, 0.5, 0, 1.1, 1.0, 0.45, 0x8d8a84);
+    sh.box(0, 0.36, 0.23, 0.86, 0.66, 0.02, 0x9aa0a4);
+    for (let k = 0; k < 11; k++) sh.box(0, 0.06 + k * 0.06, 0.245, 0.86, 0.008, 0.005, 0x6d7378);
+    for (let k = 0; k < 7; k++) sh.cyl(-0.3 + rng() * 0.6, 0.2 + rng() * 0.4, 0.25, 0.035, 0.01, 0.035, C.black, { rx: Math.PI / 2 });
+    sh.box(0, 0.84, 0.24, 0.7, 0.16, 0.03, 0x2a2a30);
+    sh.box(-0.1, 0.84, 0.26, 0.4, 0.08, 0.01, 0x553333);
+    // a street lamp
+    p.cyl(0.9, 0.5, -0.55, 0.03, 1.0, 0.03, C.metal);
+    p.box(0.8, 1.0, -0.55, 0.22, 0.03, 0.05, C.metal);
+    p.sphere(0.7, 0.97, -0.55, 0.08, 0.05, 0.08, C.lamp, { glow: true });
+    // the car: windows smashed, red paint splashed over the bonnet and the road
+    const car = p.sub(-0.2, 0, 0.4, 0.15);
+    car.rbox(0, 0.14, 0, 0.7, 0.2, 0.34, 0x3d4a5c);
+    car.rbox(-0.05, 0.3, 0, 0.36, 0.14, 0.3, 0x2d3644);
+    for (const z of [-0.155, 0.155]) car.box(-0.05, 0.31, z, 0.3, 0.1, 0.01, 0x9fb3c4, { glow: true });
+    for (const [x, z] of [[-0.22, 0.17], [0.22, 0.17], [-0.22, -0.17], [0.22, -0.17]]) car.cyl(x, 0.06, z, 0.12, 0.05, 0.12, C.black, { rx: Math.PI / 2 });
+    for (let k = 0; k < 6; k++) car.sphere(0.12 + rng() * 0.2, 0.245, -0.12 + rng() * 0.24, 0.06 + rng() * 0.06, 0.01, 0.05 + rng() * 0.05, 0xb3121a);
+    for (let k = 0; k < 7; k++) p.sphere(-0.2 + (rng() - 0.3) * 0.8, 0.036, 0.4 + (rng() - 0.5) * 0.6, 0.05 + rng() * 0.12, 0.005, 0.05 + rng() * 0.1, 0xb3121a);
+    // glittering glass on the road
+    const glint = [];
+    for (let k = 0; k < 8; k++) {
+      const g = p.dyn(-0.45 + rng() * 0.5, 0.04, 0.15 + rng() * 0.55);
+      glint.push({ m: g.box(0, 0, 0, 0.03, 0.005, 0.03, C.pale, { glow: true, own: true, ry: rng() * 3 }), ph: rng() * 6 });
+    }
+    // three thugs swinging bats at the car
+    const swings = [];
+    [[-0.75, 0.25, 1.2], [0.35, 0.2, -1.6], [-0.25, 0.85, 3.1]].forEach(([x, z, ry], i) => {
+      const f = p.sub(x, 0, z, ry);
+      f.rbox(0, 0.18, 0, 0.2, 0.3, 0.14, [0x1d1d22, 0x2b2430, 0x1f2a24][i]);
+      f.sphere(0, 0.43, 0, 0.22, 0.22, 0.2, 0xe6cdb4);
+      f.box(0, 0.5, -0.01, 0.23, 0.08, 0.2, 0x111111);
+      f.box(0, 0.44, 0.1, 0.18, 0.04, 0.02, 0x111111);
+      const arm = f.dyn(0.12, 0.3, 0.02);
+      arm.cyl(0, 0, 0.12, 0.04, 0.2, 0.04, 0xe6cdb4, { rx: Math.PI / 2 });
+      arm.cyl(0, 0.14, 0.24, 0.035, 0.42, 0.035, 0xc9a274, { rx: 0.3 });
+      swings.push({ n: arm.node, ph: i * 1.7 });
+    });
+    // yellow police tape on two posts, and the patrol car pulling up
+    for (const x of [0.75, 1.25]) p.cyl(x, 0.18, 0.05, 0.03, 0.36, 0.03, 0xff7a1a);
+    p.box(1.0, 0.3, 0.05, 0.5, 0.05, 0.01, 0xffd23f, { glow: true });
+    const pc = p.sub(1.0, 0, 0.6, -0.3);
+    pc.rbox(0, 0.14, 0, 0.62, 0.18, 0.32, C.white);
+    pc.box(0, 0.15, 0, 0.63, 0.05, 0.33, 0x2c6db5);
+    pc.rbox(-0.04, 0.28, 0, 0.32, 0.12, 0.28, C.white);
+    for (const [x, z] of [[-0.2, 0.17], [0.2, 0.17], [-0.2, -0.17], [0.2, -0.17]]) pc.cyl(x, 0.06, z, 0.11, 0.05, 0.11, C.black, { rx: Math.PI / 2 });
+    const red = p.dyn(0.97, 0.38, 0.55).box(0, 0, 0, 0.12, 0.05, 0.08, C.blood, { glow: true, own: true });
+    const blue = p.dyn(1.07, 0.38, 0.65).box(0, 0, 0, 0.12, 0.05, 0.08, 0x3a7bff, { glow: true, own: true });
+    p.anim((t) => {
+      swings.forEach((s) => (s.n.rotation.x = -0.6 - Math.max(0, Math.sin(t * 5 + s.ph)) * 1.4));
+      const on = Math.sin(t * 8) > 0;
+      red.material.userData.flick = on ? 1 : 0.1;
+      blue.material.userData.flick = on ? 0.1 : 1;
+      glint.forEach((g) => (g.m.material.userData.flick = Math.sin(t * 3 + g.ph) > 0.6 ? 1 : 0.2));
+    });
+    return { mist: 3, mistY: 0.2 };
+  },
+
   // 火燒山島：a hill burning up from the cemetery at its foot, half charred and half still green, a water-bucket helicopter circling
   wildfireisle(p, rng) {
     // the hill: stacked flattened domes, scorched on the west face
